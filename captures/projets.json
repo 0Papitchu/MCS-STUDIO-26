@@ -1,0 +1,292 @@
+[
+  {
+    "slug": "saniform",
+    "nom": "SaniForm IFSI",
+    "univers": "TECH-IA",
+    "annee": 2026,
+    "phrase": "SaaS multi-établissements pour instituts de formation sanitaire : élèves, présences, notes, facturation, exports comptables et SOLSTISS.",
+    "stack": [
+      "React",
+      "TypeScript",
+      "Node",
+      "SQLite",
+      "Docker",
+      "Gemini"
+    ],
+    "github": "0Papitchu/EDU-MANAGER2 (privé)",
+    "note": "Écrans de démo issus du kit marketing (données fictives). Vidéos de démo dans EDUMANAGER/marketing/video/out.",
+    "desktop": [
+      "saniform-dashboard.png",
+      "saniform-facturation.png",
+      "saniform-landing.png",
+      "saniform-presences.png"
+    ]
+  },
+  {
+    "slug": "skillbar",
+    "nom": "SkillBar",
+    "univers": "TECH-IA",
+    "annee": 2026,
+    "phrase": "Marketplace de « skills » IA atomiques : forger, tester et déployer des outils IA depuis le clavier.",
+    "stack": [
+      "React",
+      "TypeScript",
+      "Vite",
+      "Claude API",
+      "Vercel"
+    ],
+    "live": "https://skillbar-app.vercel.app",
+    "github": "0Papitchu/SKILL-BAR-29-01-26 (privé)",
+    "desktop": [
+      "skillbar-desktop-1.png",
+      "skillbar-desktop-2.png",
+      "skillbar-desktop-3.png",
+      "skillbar-desktop-4.png"
+    ],
+    "mobile": "skillbar-mobile.png"
+  },
+  {
+    "slug": "knowly",
+    "nom": "Knowly — Learn Everywhere",
+    "univers": "TECH-IA",
+    "annee": 2026,
+    "phrase": "Plateforme d'apprentissage gamifiée (IA, code, anglais), en web et en app mobile Expo.",
+    "stack": [
+      "React",
+      "Vite",
+      "Tailwind",
+      "shadcn/ui",
+      "Expo",
+      "Express"
+    ],
+    "live": "https://replit.com/@randradesilva75/KNOWLY",
+    "github": "0Papitchu/KNOWLY--LEAR--EVERYWHERE, 0Papitchu/Replit-KNOWLY (privés)",
+    "note": "Captures de la version web lancée en local.",
+    "desktop": [
+      "knowly-web-desktop-1.png",
+      "knowly-web-desktop-2.png",
+      "knowly-web-desktop-3.png",
+      "knowly-web-desktop-4.png"
+    ],
+    "mobile": "knowly-web-mobile.png"
+  },
+  {
+    "slug": "tech-pack-generator",
+    "nom": "TechPack.AI",
+    "univers": "TECH-IA",
+    "annee": 2026,
+    "phrase": "Génère des tech packs vêtement prêts pour la production à partir d'une idée, avec l'IA.",
+    "stack": [
+      "React",
+      "Vite",
+      "Gemini"
+    ],
+    "github": "0Papitchu/TECH-PACK-GENERATOR (privé)",
+    "note": "Seul l'écran d'accueil est capturé (la génération demande une clé API).",
+    "desktop": [
+      "tech-pack-generator-desktop-1.png"
+    ],
+    "mobile": "tech-pack-generator-mobile.png"
+  },
+  {
+    "slug": "aura-shop",
+    "nom": "Aura — Organic Technology",
+    "univers": "TECH-IA",
+    "annee": 2026,
+    "phrase": "Site e-commerce éditorial pour une marque d'objets tech au design organique.",
+    "stack": [
+      "React",
+      "TypeScript",
+      "Vite",
+      "Gemini"
+    ],
+    "github": "0Papitchu/PORTOFLIO-AURA-SHOP",
+    "desktop": [
+      "aura-shop-desktop-1.png",
+      "aura-shop-desktop-2.png",
+      "aura-shop-desktop-3.png",
+      "aura-shop-desktop-4.png"
+    ],
+    "mobile": "aura-shop-mobile.png"
+  },
+  {
+    "slug": "maestro-paris",
+    "nom": "Maestro Paris",
+    "univers": "DESIGN",
+    "annee": 2026,
+    "phrase": "Site e-commerce streetwear parisien : collections, boutique, univers ski.",
+    "stack": [
+      "Next.js",
+      "React",
+      "Tailwind",
+      "Radix UI",
+      "Vercel"
+    ],
+    "live": "https://maestro-paris-pz4u.vercel.app",
+    "github": "0Papitchu/Maestro-Paris (privé)",
+    "desktop": [
+      "maestro-paris-desktop-1.png",
+      "maestro-paris-desktop-2.png",
+      "maestro-paris-desktop-3.png",
+      "maestro-paris-desktop-4.png"
+    ],
+    "mobile": "maestro-paris-mobile.png"
+  },
+  {
+    "slug": "fashionai",
+    "nom": "AI Fashion Neural Studio",
+    "univers": "TECH-IA",
+    "annee": 2025,
+    "phrase": "Site immersif 3D pour une création de mode assistée par IA.",
+    "stack": [
+      "React",
+      "Three.js",
+      "GSAP",
+      "Framer Motion",
+      "Vite"
+    ],
+    "github": "0Papitchu/FashionAi (privé)",
+    "desktop": [
+      "fashionai-desktop-1.png"
+    ],
+    "mobile": "fashionai-mobile.png"
+  },
+  {
+    "slug": "fash-ai",
+    "nom": "FASH AI — studio créatif",
+    "univers": "TECH-IA",
+    "annee": 2025,
+    "phrase": "Portfolio d'agence IA pour marques de luxe : films, campagnes, galerie interactive.",
+    "stack": [
+      "React",
+      "TypeScript",
+      "Vite",
+      "Tailwind"
+    ],
+    "github": "0Papitchu/ai-visions-gallery, 0Papitchu/portfolioBolt (privés)",
+    "desktop": [
+      "ai-visions-gallery-desktop-1.png",
+      "ai-visions-gallery-desktop-2.png",
+      "ai-visions-gallery-desktop-3.png",
+      "portfolio-bolt-desktop-1.png",
+      "portfolio-bolt-desktop-2.png",
+      "portfolio-bolt-desktop-3.png",
+      "portfolio-bolt-desktop-4.png"
+    ],
+    "mobile": "ai-visions-gallery-mobile.png"
+  },
+  {
+    "slug": "runway",
+    "nom": "mc. Maison Carole — Défilé",
+    "univers": "DESIGN",
+    "annee": 2026,
+    "phrase": "Défilé virtuel et collection Maison Carole, avec fiches produit interactives.",
+    "stack": [
+      "React",
+      "Vite"
+    ],
+    "github": "0Papitchu/RUNWAY-WEBSITE-222 (privé)",
+    "desktop": [
+      "runway-desktop-1.png"
+    ],
+    "mobile": "runway-mobile.png"
+  },
+  {
+    "slug": "south-side-paris",
+    "nom": "South Side Paris",
+    "univers": "DESIGN",
+    "phrase": "Collection streetwear : visuels produits et mises en scène.",
+    "stack": [
+      "Design textile",
+      "Photoshop/IA"
+    ],
+    "desktop": [
+      "south-side-paris-1.png",
+      "south-side-paris-2.png",
+      "south-side-paris-3.png"
+    ]
+  },
+  {
+    "slug": "bags-2026",
+    "nom": "Bags 2026",
+    "univers": "DESIGN",
+    "annee": 2026,
+    "phrase": "Série de sacs (Flower, Stüssy) avec rendus et vidéos produit.",
+    "stack": [
+      "Design produit",
+      "IA générative"
+    ],
+    "note": "Vidéos : CLOTHES DESIGN/2026/*.mp4",
+    "desktop": [
+      "bags-2026-1.png",
+      "bags-2026-2.png"
+    ]
+  },
+  {
+    "slug": "adidas-tracksuit",
+    "nom": "Adidas — Type of Print Tracksuit",
+    "univers": "DESIGN",
+    "phrase": "Étude d'imprimés pour survêtement.",
+    "stack": [
+      "Design textile"
+    ],
+    "desktop": [
+      "adidas-tracksuit-1.png",
+      "adidas-tracksuit-2.png"
+    ]
+  },
+  {
+    "slug": "hoodie",
+    "nom": "Hoodie",
+    "univers": "DESIGN",
+    "phrase": "Série de hoodies : graphismes et maquettes.",
+    "stack": [
+      "Design textile"
+    ],
+    "desktop": [
+      "hoodie-1.png",
+      "hoodie-2.png"
+    ]
+  },
+  {
+    "slug": "winter-ski",
+    "nom": "Winter Ski",
+    "univers": "DESIGN",
+    "phrase": "Capsule ski : visuels et films de campagne.",
+    "stack": [
+      "Design",
+      "Vidéo"
+    ],
+    "note": "Vidéos lourdes dans CLOTHES DESIGN/WINTER SKI (Timeline 1.mov ~680 Mo).",
+    "desktop": [
+      "winter-ski-1.png",
+      "winter-ski-2.png"
+    ]
+  },
+  {
+    "slug": "maison-carole",
+    "nom": "Maison Carole — site",
+    "univers": "DESIGN",
+    "phrase": "Maquettes du site maisoncarole.fr.",
+    "stack": [
+      "Web design"
+    ],
+    "desktop": [
+      "maison-carole-1.png",
+      "maison-carole-2.png"
+    ]
+  },
+  {
+    "slug": "tech-pack",
+    "nom": "Tech packs",
+    "univers": "DESIGN",
+    "phrase": "Fiches techniques vêtement (hoodie, sweatpants).",
+    "stack": [
+      "Tech pack"
+    ],
+    "note": "PDF dans CLOTHES DESIGN/Tech Pack.",
+    "desktop": [
+      "tech-pack-1.png"
+    ]
+  }
+]

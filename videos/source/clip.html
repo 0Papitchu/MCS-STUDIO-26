@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8" />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600;800&family=JetBrains+Mono:wght@500&display=block" rel="stylesheet" />
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  :root { --a: #7c5cff; --b: #22d3ee; --ink: #f5f7ff; --muted: rgba(245,247,255,.62); }
+  html, body { overflow: hidden; background: #05060a; }
+  body { font-family: Inter, sans-serif; color: var(--ink); -webkit-font-smoothing: antialiased; }
+  #stage { position: relative; overflow: hidden; background: #05060a; }
+  .abs { position: absolute; }
+  .bg { inset: 0; background:
+      radial-gradient(60% 55% at 80% 15%, color-mix(in srgb, var(--a) 45%, transparent), transparent 70%),
+      radial-gradient(55% 50% at 10% 90%, color-mix(in srgb, var(--b) 35%, transparent), transparent 70%),
+      linear-gradient(135deg, #07080d, #0b0d18 55%, #05060a); }
+  .grid { inset: -10%; opacity: .35;
+    background-image: linear-gradient(rgba(255,255,255,.06) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.06) 1px, transparent 1px);
+    background-size: 80px 80px; -webkit-mask-image: radial-gradient(ellipse at 50% 50%, #000 25%, transparent 70%); }
+  .ring { border-radius: 50%; border: 3px solid var(--b); left: 50%; top: 50%; width: 400px; height: 400px; margin: -200px 0 0 -200px; opacity: 0; }
+
+  .kicker { font-family: "JetBrains Mono", monospace; font-size: 26px; letter-spacing: .2em; text-transform: uppercase; color: var(--b); }
+  .title { font-family: "Space Grotesk", sans-serif; font-weight: 700; letter-spacing: -.045em; line-height: .92; }
+  .title .ch { display: inline-block; will-change: transform; }
+  .tline { overflow: hidden; display: block; padding-bottom: .08em; }
+  .grad { background: linear-gradient(90deg, var(--a), var(--b)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+
+  .frame { border-radius: 22px; overflow: hidden; background: #111; box-shadow: 0 60px 120px -20px rgba(0,0,0,.8), 0 0 0 1px rgba(255,255,255,.1); }
+  .frame .bar { height: 44px; background: #16171f; display: flex; align-items: center; gap: 10px; padding: 0 18px; }
+  .frame .bar i { width: 13px; height: 13px; border-radius: 50%; background: #3a3b45; display: block; }
+  .frame .bar i:nth-child(1) { background: #ff5f57; } .frame .bar i:nth-child(2) { background: #febc2e; } .frame .bar i:nth-child(3) { background: #28c840; }
+  .frame .bar span { margin-left: 16px; font: 500 17px "JetBrains Mono", monospace; color: rgba(255,255,255,.45); }
+  .frame img { display: block; width: 100%; height: calc(100% - 44px); object-fit: cover; object-position: top center; }
+  .card { border-radius: 18px; overflow: hidden; box-shadow: 0 40px 90px -20px rgba(0,0,0,.85), 0 0 0 1px rgba(255,255,255,.12); }
+  .card img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: top center; }
+  .phone { border-radius: 54px; padding: 14px; background: #0d0e14; box-shadow: 0 50px 100px -20px rgba(0,0,0,.9), 0 0 0 2px rgba(255,255,255,.14); }
+  .phone img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: top center; border-radius: 42px; }
+
+  .full { inset: 0; overflow: hidden; }
+  .full img { width: 100%; height: 100%; object-fit: cover; object-position: top center; transform-origin: 50% 30%; }
+  .shade { inset: 0; background: linear-gradient(180deg, rgba(5,6,10,.25), rgba(5,6,10,.6) 45%, rgba(5,6,10,.94) 80%); }
+  .tag { font-family: "Space Grotesk", sans-serif; font-weight: 700; letter-spacing: -.035em; line-height: 1.02; }
+  .tag .ln { display: block; overflow: hidden; } .tag .ln > span { display: inline-block; }
+
+  .chip { display: inline-block; font: 600 30px Inter, sans-serif; padding: 14px 26px; border-radius: 999px; margin: 0 14px 18px 0;
+    background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.18); }
+  .sig { font: 500 24px "JetBrains Mono", monospace; letter-spacing: .18em; color: var(--muted); text-transform: uppercase; }
+  .url { font: 600 30px Inter, sans-serif; color: var(--b); }
+  .flash { inset: 0; background: #fff; opacity: 0; }
+  .wipe { inset: 0; background: linear-gradient(120deg, var(--a), var(--b)); clip-path: circle(0% at 50% 50%); }
+</style>
+</head>
+<body>
+<div id="stage"></div>
+<script src="node_modules/gsap/dist/gsap.min.js"></script>
+<script>
+const P = {
+  saniform: { name: ["SaniForm", "IFSI"], kicker: "Tech-IA · SaaS · 2026", a: "#0ea5e9", b: "#14b8a6", host: "saniform.app",
+    tag: ["Toute l'école,", "un seul outil."], stack: ["React", "TypeScript", "Node", "SQLite", "Docker", "Gemini"], url: "SaaS formation sanitaire",
+    d: ["saniform-dashboard", "saniform-presences", "saniform-facturation", "saniform-landing"], m: null, focus: "30% 35%" },
+  skillbar: { name: ["SkillBar"], kicker: "Tech-IA · Marketplace IA · 2026", a: "#6d5cff", b: "#38bdf8", host: "skillbar-app.vercel.app",
+    tag: ["Stop chatting.", "Start executing."], stack: ["React", "TypeScript", "Claude API", "Vercel"], url: "skillbar-app.vercel.app",
+    d: ["skillbar-desktop-1", "skillbar-desktop-2", "skillbar-desktop-3", "skillbar-desktop-4"], m: "skillbar-mobile", focus: "50% 40%" },
+  knowly: { name: ["Knowly"], kicker: "Tech-IA · EdTech · 2026", a: "#6c47ff", b: "#22c55e", host: "knowly.app",
+    tag: ["Apprendre partout,", "pour de vrai."], stack: ["React", "Vite", "Tailwind", "Expo", "Express"], url: "Web + app mobile",
+    d: ["knowly-web-desktop-1", "knowly-web-desktop-2", "knowly-web-desktop-3", "knowly-web-desktop-4"], m: "knowly-web-mobile", focus: "28% 38%" },
+  aura: { name: ["Aura"], kicker: "Tech-IA · E-commerce · 2026", a: "#c8a27a", b: "#e7dccb", host: "aura.shop",
+    tag: ["Quiet", "living."], stack: ["React", "TypeScript", "Vite", "Gemini"], url: "Boutique éditoriale",
+    d: ["aura-shop-desktop-1", "aura-shop-desktop-2", "aura-shop-desktop-3", "aura-shop-desktop-4"], m: "aura-shop-mobile", focus: "50% 45%" },
+  techpack: { name: ["TechPack", ".AI"], kicker: "Tech-IA · Mode × IA · 2026", a: "#d4a017", b: "#f5e1a4", host: "techpack.ai",
+    tag: ["Du croquis", "à l'usine."], stack: ["React", "Vite", "Gemini"], url: "Tech packs générés par IA",
+    d: ["tech-pack-generator-desktop-1", "tech-pack-generator-desktop-1", "tech-pack-generator-desktop-1", "tech-pack-generator-desktop-1"], m: "tech-pack-generator-mobile", focus: "50% 45%" },
+  fashionai: { name: ["Fashion", "Neural Studio"], kicker: "Tech-IA · 3D · 2025", a: "#3b5bff", b: "#7dd3fc", host: "fashion-neural.studio",
+    tag: ["La mode,", "en trois dimensions."], stack: ["React", "Three.js", "GSAP", "Framer Motion"], url: "Expérience WebGL",
+    d: ["fashionai-desktop-1", "fashionai-desktop-1", "fashionai-desktop-1", "fashionai-desktop-1"], m: "fashionai-mobile", focus: "50% 55%" },
+  fashai: { name: ["FASH AI"], kicker: "Tech-IA · Studio créatif · 2025", a: "#a1a1aa", b: "#f4f4f5", host: "fash.ai",
+    tag: ["L'IA au service", "du luxe."], stack: ["React", "TypeScript", "Vite", "Tailwind"], url: "Films · campagnes · galerie",
+    d: ["portfolio-bolt-desktop-1", "portfolio-bolt-desktop-2", "ai-visions-gallery-desktop-3", "portfolio-bolt-desktop-3"], m: "ai-visions-gallery-mobile", focus: "50% 45%" },
+};
+const q = new URLSearchParams(location.search);
+const p = P[q.get("p") || "skillbar"];
+const V = q.get("v") === "v";             // vertical 1080x1920
+const W = V ? 1080 : 1920, H = V ? 1920 : 1080;
+document.documentElement.style.setProperty("--a", p.a); document.documentElement.style.setProperty("--b", p.b);
+const st = document.getElementById("stage"); st.style.width = W + "px"; st.style.height = H + "px";
+const img = (n) => `img/${n}.jpg`;
+const el = (html) => { const t = document.createElement("template"); t.innerHTML = html.trim(); const n = t.content.firstChild; st.appendChild(n); return n; };
+const split = (s, g) => [...s].map(c => `<span class="ch${g ? " grad" : ""}">${c === " " ? "&nbsp;" : c}</span>`).join("");
+
+// --- décor
+const bg = el(`<div class="abs bg"></div>`), grid = el(`<div class="abs grid"></div>`);
+const ring = el(`<div class="abs ring"></div>`), ring2 = el(`<div class="abs ring"></div>`);
+
+// --- scène 1 : titre cinétique
+const tSize = V ? 170 : 210;
+const s1 = el(`<div class="abs" style="left:${V ? 80 : 140}px; right:${V ? 80 : 140}px; top:0; bottom:0; display:flex; flex-direction:column; justify-content:center; gap:34px">
+  <div class="kicker">${p.kicker}</div>
+  <div class="title" style="font-size:${tSize}px">${p.name.map((l, i) => `<span class="tline"><span>${split(l, i)}</span></span>`).join("")}</div>
+</div>`);
+
+// --- scène 2 : navigateur + punch zoom
+const fw = V ? 980 : 1500, fh = Math.round(fw * 900 / 1440) + 44;
+const frame = el(`<div class="abs frame" style="width:${fw}px; height:${fh}px; left:${(W - fw) / 2}px; top:${(H - fh) / 2 + (V ? 120 : 30)}px">
+  <div class="bar"><i></i><i></i><i></i><span>${p.host}</span></div><img src="${img(p.d[0])}"></div>`);
+const s2cap = el(`<div class="abs kicker" style="left:${V ? 50 : (W - fw) / 2}px; top:${V ? 360 : 70}px">01 — ${p.name.join(" ")}</div>`);
+
+// --- scène 3 : cartes qui explosent + mobile
+const cw = V ? 760 : 820, ch = Math.round(cw * 900 / 1440);
+const cards = [1, 2, 3].map((k, i) => el(`<div class="abs card" style="width:${cw}px; height:${ch}px; left:${(W - cw) / 2}px; top:${(H - ch) / 2}px"><img src="${img(p.d[k])}"></div>`));
+const pw = V ? 400 : 330, ph = Math.round(pw * 844 / 390);
+const phone = p.m ? el(`<div class="abs phone" style="width:${pw}px; height:${ph}px; left:${V ? (W - pw) / 2 : W - pw - 170}px; top:${V ? H - ph - 90 : (H - ph) / 2}px"><img src="${img(p.m)}"></div>`) : null;
+
+// --- scène 4 : plein cadre + accroche
+const wipe = el(`<div class="abs wipe"></div>`);
+const full = el(`<div class="abs full"><img src="${img(p.d[V ? 0 : 1] )}"></div>`);
+const shade = el(`<div class="abs shade"></div>`);
+const tag = el(`<div class="abs tag" style="left:${V ? 70 : 140}px; right:${V ? 70 : 140}px; bottom:${V ? 260 : 130}px; font-size:${V ? 120 : 140}px">
+  ${p.tag.map((l, i) => `<span class="ln"><span class="${i ? "grad" : ""}">${l}</span></span>`).join("")}</div>`);
+
+// --- scène 5 : stack + signature
+const flash = el(`<div class="abs flash"></div>`);
+const s5 = el(`<div class="abs" style="left:${V ? 80 : 140}px; right:${V ? 80 : 140}px; top:0; bottom:0; display:flex; flex-direction:column; justify-content:center; gap:40px">
+  <div class="title" style="font-size:${V ? 130 : 150}px">${p.name.map((l, i) => `<span class="${i ? "grad" : ""}">${l}</span>`).join(" ")}</div>
+  <div class="url">${p.url}</div>
+  <div>${p.stack.map(s => `<span class="chip">${s}</span>`).join("")}</div>
+  <div class="sig" style="margin-top:30px">MCS Studio — Tech-IA</div></div>`);
+
+// --- timeline
+gsap.set([s1, frame, s2cap, ...cards, phone, full, shade, tag, s5].filter(Boolean), { autoAlpha: 0 });
+const tl = gsap.timeline({ paused: true, defaults: { ease: "expo.out" } });
+const chars = s1.querySelectorAll(".ch");
+
+tl.fromTo(grid, { scale: 1.3, rotate: -4 }, { scale: 1, rotate: 0, duration: 14, ease: "none" }, 0)
+  .set(s1, { autoAlpha: 1 }, 0)
+  .from(s1.querySelector(".kicker"), { y: 40, autoAlpha: 0, duration: .7 }, .15)
+  .from(chars, { yPercent: 115, rotate: 12, scale: .6, duration: .9, stagger: .035, ease: "back.out(2.2)" }, .25)
+  .fromTo(ring, { scale: .1, autoAlpha: 1 }, { scale: 4.5, autoAlpha: 0, duration: 1.4, ease: "power2.out" }, .2)
+  .fromTo(ring2, { scale: .1, autoAlpha: .8 }, { scale: 3.2, autoAlpha: 0, duration: 1.4, ease: "power2.out" }, .45)
+  // sortie titre : zoom avant à travers le texte
+  .to(s1, { scale: 3.2, autoAlpha: 0, duration: .7, ease: "power3.in", transformOrigin: "30% 50%" }, 2.0)
+
+  // scène 2
+  .fromTo(frame, { autoAlpha: 0, y: 420, rotateX: 38, scale: .72, transformPerspective: 1800 },
+                 { autoAlpha: 1, y: 0, rotateX: 0, scale: 1, duration: 1.1 }, 2.35)
+  .fromTo(s2cap, { autoAlpha: 0, x: -60 }, { autoAlpha: 1, x: 0, duration: .6 }, 2.7)
+  .to(frame, { scale: 1.45, transformOrigin: p.focus, duration: .55, ease: "power4.inOut" }, 3.75)
+  .to(frame, { scale: 1.52, duration: .7, ease: "none" }, 4.3)
+  .to(frame, { scale: .9, autoAlpha: 0, y: -80, duration: .5, ease: "power3.in" }, 5.0)
+  .to(s2cap, { autoAlpha: 0, duration: .3 }, 5.0)
+
+  // scène 3 : cartes en éventail
+  .fromTo(cards[0], { autoAlpha: 0, x: V ? -500 : -900, y: V ? -520 : -120, rotate: -14, scale: .5 },
+                    { autoAlpha: 1, x: V ? -40 : -360, y: V ? -560 : -150, rotate: -6, scale: V ? .78 : .72, duration: .8, ease: "back.out(1.6)" }, 5.3)
+  .fromTo(cards[1], { autoAlpha: 0, y: V ? 0 : 700, scale: .4 },
+                    { autoAlpha: 1, x: V ? 30 : 0, y: V ? -110 : 40, rotate: 0, scale: V ? .84 : .78, duration: .8, ease: "back.out(1.6)" }, 5.45)
+  .fromTo(cards[2], { autoAlpha: 0, x: V ? 500 : 900, y: V ? 520 : 200, rotate: 14, scale: .5 },
+                    { autoAlpha: 1, x: V ? 60 : 300, y: V ? 340 : 230, rotate: 5, scale: V ? .78 : .62, duration: .8, ease: "back.out(1.6)" }, 5.6)
+  .to(cards, { y: "-=40", duration: 3, ease: "none" }, 6.4);
+if (phone) {
+  tl.fromTo(phone, { autoAlpha: 0, x: V ? 0 : 500, y: V ? 700 : 0, rotate: 12 }, { autoAlpha: 1, x: 0, y: 0, rotate: V ? 0 : -4, duration: 1, ease: "back.out(1.4)" }, 6.2)
+    .to(phone, { y: "-=30", duration: 2.4, ease: "none" }, 7.2);
+  if (V) tl.to(cards, { autoAlpha: .35, duration: .5 }, 6.3);
+}
+// transition : volet circulaire
+tl.fromTo(wipe, { clipPath: "circle(0% at 50% 55%)" }, { clipPath: "circle(120% at 50% 55%)", duration: .6, ease: "power2.in" }, 8.9)
+  .set([...cards, phone].filter(Boolean), { autoAlpha: 0 }, 9.5)
+  .set([full, shade], { autoAlpha: 1 }, 9.5)
+  .to(wipe, { clipPath: "circle(0% at 50% 55%)", duration: .6, ease: "power3.out" }, 9.5)
+  .fromTo(full.querySelector("img"), { scale: 1.4 }, { scale: 1.12, xPercent: V ? 0 : -3, duration: 3, ease: "power2.out" }, 9.5)
+  .set(tag, { autoAlpha: 1 }, 9.8)
+  .from(tag.querySelectorAll(".ln > span"), { yPercent: 110, duration: .8, stagger: .14, ease: "power4.out" }, 9.8)
+
+  // scène 5
+  .to(flash, { autoAlpha: 1, duration: .12, ease: "none" }, 12.25)
+  .set([full, shade, tag], { autoAlpha: 0 }, 12.37)
+  .to(flash, { autoAlpha: 0, duration: .35, ease: "power2.out" }, 12.37)
+  .set(s5, { autoAlpha: 1 }, 12.37)
+  .from(s5.children[0], { scale: 1.6, autoAlpha: 0, filter: "blur(18px)", duration: .7 }, 12.37)
+  .from(s5.children[1], { y: 30, autoAlpha: 0, duration: .5 }, 12.6)
+  .from(s5.querySelectorAll(".chip"), { scale: 0, autoAlpha: 0, duration: .5, stagger: .07, ease: "back.out(3)" }, 12.7)
+  .from(s5.children[3], { autoAlpha: 0, duration: .5 }, 13.2)
+  .to({}, { duration: .9 }, 13.7);
+
+window.__duration = tl.duration();
+window.__seek = (t) => { tl.seek(t, false); };
+window.__ready = Promise.all([document.fonts.ready, ...[...document.images].map(i => i.decode().catch(() => {}))]);
+</script>
+</body>
+</html>

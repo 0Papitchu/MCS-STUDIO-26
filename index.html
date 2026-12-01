@@ -1,17 +1,31 @@
 <!doctype html>
-<html lang="fr" data-side="design">
+<html lang="fr" data-side="design" class="is-loading">
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<title>MCS Studio — Design & Tech-IA</title>
-<meta name="description" content="Maison Carole Studio, Paris. Deux pratiques : design mode (campagnes, collections, direction artistique) et tech-IA (sites, apps SaaS, outils IA)." />
-<meta property="og:title" content="MCS Studio — Design & Tech-IA" />
-<meta property="og:image" content="img/design/campaign-2.webp" />
+<title>MCS Studio — Design mode & Tech-IA, Paris</title>
+<meta name="description" content="Maison Carole Studio, Paris. Deux pratiques sur un même site : design mode (campagnes, collections, direction artistique) et tech-IA (sites e-commerce, apps SaaS, outils IA)." />
+<meta name="theme-color" content="#F2EADB" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="MCS Studio" />
+<meta property="og:title" content="MCS Studio — Design mode & Tech-IA" />
+<meta property="og:description" content="Campagnes, collections et direction artistique mode. Sites, apps SaaS et outils IA. Paris." />
+<meta property="og:image" content="og.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:locale" content="fr_FR" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="MCS Studio — Design mode & Tech-IA" />
+<meta name="twitter:image" content="og.jpg" />
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%237E1F1E'/%3E%3C/svg%3E" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Bodoni+Moda:ital,wght@0,400;0,700;1,400;1,700&family=DM+Sans:wght@400;500;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;700&display=swap" />
+<link rel="preload" as="image" href="img/design/campaign-2.webp" />
 <link rel="stylesheet" href="site.css" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"Maison Carole Studio","alternateName":"MCS Studio","email":"hello@maisoncarole.studio","address":{"@type":"PostalAddress","addressLocality":"Paris","addressCountry":"FR"},"sameAs":["https://instagram.com/maisoncarolestudio","https://tiktok.com/@maisoncarolestudio","https://github.com/0Papitchu"],"founder":[{"@type":"Person","name":"Raphael Andrade Silva"},{"@type":"Person","name":"Maxime Semiao"}]}
+</script>
 <script>
   // Côté choisi avant le premier rendu (lien #tech / #design, sinon dernier choix)
   (function () {
@@ -24,18 +38,36 @@
 </head>
 <body>
 
+<!-- Chargement -->
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="ld-top"><span>Maison Carole Studio</span><span>Paris</span></div>
+  <div class="ld-mid">
+    <span class="ld-word"><span>Design</span></span>
+    <span class="ld-amp">&amp;</span>
+    <span class="ld-word"><span>Tech-IA</span></span>
+  </div>
+  <div class="ld-bot"><span class="ld-count" id="ld-count">000</span><span class="ld-bar"><i id="ld-bar"></i></span></div>
+</div>
+
+<!-- Rideau de bascule -->
+<div class="shift" id="shift" aria-hidden="true"><div class="shift-word" id="shift-word"></div><div class="shift-sub" id="shift-sub"></div></div>
+
+<!-- Curseur -->
+<div class="cur" id="cur" aria-hidden="true"><span class="cur-dot"></span><span class="cur-ring"><span class="cur-label" id="cur-label"></span></span></div>
+
 <header class="bar">
   <a class="brand" href="#top" aria-label="MCS Studio, haut de page"><span class="mark"></span>MCS · Studio</a>
-  <button class="switch" id="switch" type="button" role="switch" aria-checked="false" aria-label="Basculer entre le portfolio Design et le portfolio Tech-IA">
+  <button class="switch magnetic" id="switch" type="button" role="switch" aria-checked="false" aria-label="Basculer entre le portfolio Design et le portfolio Tech-IA">
     <span class="sw-label sw-design">Design</span>
     <span class="sw-track"><span class="sw-knob"></span></span>
     <span class="sw-label sw-tech">Tech-IA</span>
   </button>
   <nav class="links" aria-label="Sections">
-    <a href="#work">Projets</a>
-    <a href="#studio">Studio</a>
-    <a href="#contact">Contact</a>
+    <a href="#work" class="magnetic">Projets</a>
+    <a href="#studio" class="magnetic">Studio</a>
+    <a href="#contact" class="magnetic">Contact</a>
   </nav>
+  <span class="progress" id="progress"></span>
 </header>
 
 <main id="top">
@@ -44,36 +76,45 @@
   <section class="side side-design" aria-label="Portfolio Design">
     <div class="hero band">
       <div class="hero-text">
-        <p class="kicker">Maison Carole Studio — Paris</p>
-        <h1 class="d-title"><span>Maison</span><span>Carole</span><em>Design.</em></h1>
-        <p class="lede">Campagnes, collections et direction artistique mode. Des images composées comme les plans d’un film, entre savoir-faire et intelligence artificielle.</p>
-        <div class="hero-cta">
-          <a class="btn" href="#work">Voir les projets</a>
-          <button class="btn ghost" type="button" data-go="tech">Côté Tech-IA <span aria-hidden="true">→</span></button>
+        <p class="kicker" data-anim="fade">Maison Carole Studio — Paris</p>
+        <h1 class="d-title" aria-label="Maison Carole Design">
+          <span class="line"><span class="split">Maison</span></span>
+          <span class="line"><span class="split">Carole</span></span>
+          <em class="line"><span class="split">Design.</span></em>
+        </h1>
+        <p class="lede" data-anim="fade">Campagnes, collections et direction artistique mode. Des images composées comme les plans d’un film, entre savoir-faire et intelligence artificielle.</p>
+        <div class="hero-cta" data-anim="fade">
+          <a class="btn magnetic" href="#work" data-cursor="Projets">Voir les projets</a>
+          <button class="btn ghost magnetic" type="button" data-go="tech" data-cursor="Basculer">Côté Tech-IA <span aria-hidden="true">→</span></button>
         </div>
       </div>
-      <figure class="hero-media">
-        <img src="img/design/campaign-2.webp" alt="Affiches de la campagne Maison Carole SS26" fetchpriority="high" />
+      <figure class="hero-media" id="d-media" data-cursor="Campagne SS26">
+        <img src="img/design/campaign-2.webp" alt="Affiches de la campagne Maison Carole SS26" width="1400" height="1800" fetchpriority="high" />
+        <canvas id="gl-design" aria-hidden="true"></canvas>
+        <figcaption><span id="d-cap">SS26 — 01</span><span>/ 03</span></figcaption>
       </figure>
     </div>
 
+    <div class="marquee" aria-hidden="true"><div class="mq-track" id="mq-d"></div></div>
     <div class="strip" aria-hidden="true"><div class="strip-track" id="strip"></div></div>
 
-    <div class="band" id="work-design">
-      <div class="sec-head">
-        <h2>Projets <em>mode</em></h2>
-        <p>Direction artistique, campagnes et collections.</p>
+    <div class="hscroll" id="work-design">
+      <div class="hs-pin">
+        <div class="hs-head">
+          <h2 class="reveal-words">Projets <em>mode</em></h2>
+          <p>Direction artistique, campagnes et collections. <span class="hs-hint">Défilez →</span></p>
+        </div>
+        <div class="hs-track" id="grid-design"></div>
       </div>
-      <div class="d-grid" id="grid-design"></div>
     </div>
 
     <div class="band services">
-      <div class="sec-head"><h2>Ce que <em>je fais</em></h2></div>
+      <div class="sec-head"><h2 class="reveal-words">Ce que <em>je fais</em></h2></div>
       <ul class="svc">
-        <li><b>Branding & identité</b><span>Naming, systèmes visuels, guidelines</span></li>
-        <li><b>Campagnes mode</b><span>Concept, affiches, textes, déclinaisons</span></li>
-        <li><b>Shooting & casting IA</b><span>Silhouettes, packshots, retouche</span></li>
-        <li><b>Direction artistique IA</b><span>Pipelines d’images, univers de marque</span></li>
+        <li><i>01</i><b>Branding & identité</b><span>Naming, systèmes visuels, guidelines</span></li>
+        <li><i>02</i><b>Campagnes mode</b><span>Concept, affiches, textes, déclinaisons</span></li>
+        <li><i>03</i><b>Shooting & casting IA</b><span>Silhouettes, packshots, retouche</span></li>
+        <li><i>04</i><b>Direction artistique IA</b><span>Pipelines d’images, univers de marque</span></li>
       </ul>
     </div>
   </section>
@@ -81,25 +122,31 @@
   <!-- ═══════════════ TECH-IA ═══════════════ -->
   <section class="side side-tech" aria-label="Portfolio Tech-IA">
     <div class="hero band">
+      <canvas id="gl-tech" aria-hidden="true"></canvas>
       <div class="hero-text">
-        <p class="kicker"><span class="dot"></span>MCS Studio / tech-ia</p>
-        <h1 class="t-title">Sites, apps<br />&amp; outils <span class="acc">IA.</span></h1>
-        <p class="lede">Je conçois et je développe des sites e-commerce, des applications SaaS et des outils qui mettent l’IA au travail. Du design à la mise en ligne.</p>
-        <div class="hero-cta">
-          <a class="btn" href="#work">Voir les projets</a>
-          <button class="btn ghost" type="button" data-go="design">Côté Design <span aria-hidden="true">→</span></button>
+        <p class="kicker" data-anim="fade"><span class="dot"></span><span class="scramble">MCS Studio / tech-ia</span></p>
+        <h1 class="t-title" aria-label="Sites, apps et outils IA">
+          <span class="line"><span class="split">Sites, apps</span></span>
+          <span class="line"><span class="split">&amp; outils <span class="acc">IA.</span></span></span>
+        </h1>
+        <p class="lede" data-anim="fade">Je conçois et je développe des sites e-commerce, des applications SaaS et des outils qui mettent l’IA au travail. Du design à la mise en ligne.</p>
+        <div class="hero-cta" data-anim="fade">
+          <a class="btn magnetic" href="#work" data-cursor="Projets">Voir les projets</a>
+          <button class="btn ghost magnetic" type="button" data-go="design" data-cursor="Basculer">Côté Design <span aria-hidden="true">→</span></button>
         </div>
-        <dl class="stats" id="stats"></dl>
+        <dl class="stats" id="stats" data-anim="fade"></dl>
       </div>
-      <figure class="hero-media browser">
+      <figure class="hero-media browser tilt" data-anim="fade">
         <div class="chrome"><i></i><i></i><i></i><span>maison-carole / défilé interactif</span></div>
-        <img src="img/tech/runway-1.webp" alt="Capture du défilé interactif Maison Carole" />
+        <img src="img/tech/runway-1.webp" alt="Capture du défilé interactif Maison Carole" width="1600" height="1000" />
       </figure>
     </div>
 
+    <div class="marquee mono" aria-hidden="true"><div class="mq-track" id="mq-t"></div></div>
+
     <div class="band" id="work-tech">
       <div class="sec-head">
-        <h2>Projets <span class="acc">sélectionnés</span></h2>
+        <h2 class="reveal-words">Projets <span class="acc">sélectionnés</span></h2>
         <p>Captures réelles des sites, sur ordinateur et sur mobile.</p>
       </div>
       <div class="t-grid" id="grid-tech"></div>
@@ -107,19 +154,19 @@
 
     <div class="band">
       <div class="sec-head">
-        <h2>Index</h2>
+        <h2 class="reveal-words">Index</h2>
         <p>Tous les projets tech et IA, du plus récent au plus ancien.</p>
       </div>
       <div class="scroll"><table class="idx" id="index"></table></div>
     </div>
 
     <div class="band services">
-      <div class="sec-head"><h2>Ce que <span class="acc">je fais</span></h2></div>
+      <div class="sec-head"><h2 class="reveal-words">Ce que <span class="acc">je fais</span></h2></div>
       <ul class="svc">
-        <li><b>Sites & e-commerce</b><span>React, Vite, Next.js, Tailwind, animations</span></li>
-        <li><b>Apps SaaS</b><span>Tableaux de bord, comptes, facturation, exports</span></li>
-        <li><b>Intégration IA</b><span>Assistants, génération, agents, modèles locaux</span></li>
-        <li><b>Automatisation</b><span>Bots, prospection, outils internes</span></li>
+        <li><i>01</i><b>Sites & e-commerce</b><span>React, Vite, Next.js, Tailwind, animations</span></li>
+        <li><i>02</i><b>Apps SaaS</b><span>Tableaux de bord, comptes, facturation, exports</span></li>
+        <li><i>03</i><b>Intégration IA</b><span>Assistants, génération, agents, modèles locaux</span></li>
+        <li><i>04</i><b>Automatisation</b><span>Bots, prospection, outils internes</span></li>
       </ul>
     </div>
   </section>
@@ -128,27 +175,40 @@
   <span id="work" class="anchor"></span>
 
   <section class="band studio" id="studio">
-    <div class="sec-head"><h2>Deux esprits, <em>un studio.</em></h2></div>
+    <p class="manifesto" id="manifesto">Nous ne faisons pas des assets. Nous composons des <em>mondes</em>, des espaces où une marque peut <em>respirer, marcher, rêver</em>. D’une image fixe à une identité complète, chaque plan est le fragment d’un film plus long.</p>
+
+    <div class="sec-head"><h2 class="reveal-words">Une méthode <em>en quatre actes.</em></h2></div>
+    <ol class="method" id="method"></ol>
+
+    <div class="sec-head only-design"><h2 class="reveal-words">Deux esprits, <em>un studio.</em></h2></div>
+    <div class="sec-head only-tech"><h2 class="reveal-words">Derrière <em>le code.</em></h2><p>Côté Tech-IA, je conçois et je développe chaque projet moi-même.</p></div>
     <div class="duo">
       <article class="founder">
         <div class="mono" aria-hidden="true">P</div>
         <h3>Raphael Andrade Silva <small>Papitch</small></h3>
-        <p class="role">Co-fondateur · CGI, produit & tech</p>
-        <p>Il dirige le travail produit, CGI et mode du studio, et développe les sites et applications.</p>
-        <a href="https://instagram.com/papi.studioo" target="_blank" rel="noopener">@papi.studioo ↗</a>
+        <p class="role only-design">Co-fondateur · CGI, produit & tech</p>
+        <p class="role only-tech">Design et développement · Sites, apps SaaS, outils IA</p>
+        <p class="only-design">Il dirige le travail produit, CGI et mode du studio, et développe les sites et applications.</p>
+        <p class="only-tech">Je conçois et je développe les sites, les applications et les outils IA du studio, du premier écran à la mise en ligne.</p>
+        <a href="https://instagram.com/papi.studioo" target="_blank" rel="noopener" data-cursor="Instagram">@papi.studioo ↗</a>
+        <a class="only-tech" href="https://github.com/0Papitchu" target="_blank" rel="noopener" data-cursor="GitHub">github.com/0Papitchu ↗</a>
       </article>
-      <article class="founder">
+      <article class="founder only-design">
         <div class="mono" aria-hidden="true">V</div>
         <h3>Maxime Semiao <small>VVS</small></h3>
         <p class="role">Co-fondateur · Branding & direction IA</p>
         <p>Il dirige le branding, le naming et la direction artistique par IA du studio.</p>
-        <a href="https://instagram.com/brandingvision.ai" target="_blank" rel="noopener">@brandingvision.ai ↗</a>
+        <a href="https://instagram.com/brandingvision.ai" target="_blank" rel="noopener" data-cursor="Instagram">@brandingvision.ai ↗</a>
       </article>
     </div>
   </section>
 
   <section class="band contact" id="contact">
-    <h2 class="big">Construisons <em>un monde.</em></h2>
+    <h2 class="big"><span class="line"><span class="split">Construisons</span></span> <em class="line"><span class="split">un monde.</span></em></h2>
+    <div class="mail-row">
+      <a class="mail-big" href="mailto:hello@maisoncarole.studio" data-cursor="Écrire">hello@maisoncarole.studio</a>
+      <button class="copy magnetic" type="button" id="copy" data-cursor="Copier">Copier l’adresse</button>
+    </div>
     <div class="contact-grid">
       <form id="brief" class="brief">
         <div class="row2">
@@ -156,49 +216,45 @@
           <label>Marque / société<input id="f-brand" name="brand" autocomplete="organization" /></label>
         </div>
         <label>Email<input id="f-email" name="email" type="email" required autocomplete="email" /></label>
-        <label>Projet
-          <select id="f-kind" name="kind">
-            <option>Design / mode</option>
-            <option>Site ou app</option>
-            <option>Intégration IA</option>
-            <option>Autre</option>
-          </select>
-        </label>
+        <fieldset class="kinds">
+          <legend>Projet</legend>
+          <label><input type="radio" name="kind" value="Design / mode" checked /><span>Design / mode</span></label>
+          <label><input type="radio" name="kind" value="Site ou app" /><span>Site ou app</span></label>
+          <label><input type="radio" name="kind" value="Intégration IA" /><span>Intégration IA</span></label>
+          <label><input type="radio" name="kind" value="Autre" /><span>Autre</span></label>
+        </fieldset>
         <label>Le brief<textarea id="f-msg" name="message" required placeholder="Un nom, une envie, un budget, quelques références…"></textarea></label>
-        <button class="btn" type="submit">Envoyer le brief →</button>
+        <button class="btn magnetic" type="submit">Envoyer le brief →</button>
         <p class="note" id="brief-note" hidden>Votre logiciel de messagerie s’ouvre avec le brief prêt à envoyer. Sinon, écrivez à hello@maisoncarole.studio.</p>
       </form>
       <div class="coords">
-        <p><span>Email</span><a href="mailto:hello@maisoncarole.studio">hello@maisoncarole.studio</a></p>
         <p><span>Instagram</span><a href="https://instagram.com/maisoncarolestudio" target="_blank" rel="noopener">@maisoncarolestudio</a></p>
         <p><span>TikTok</span><a href="https://tiktok.com/@maisoncarolestudio" target="_blank" rel="noopener">@maisoncarolestudio</a></p>
         <p><span>GitHub</span><a href="https://github.com/0Papitchu" target="_blank" rel="noopener">0Papitchu</a></p>
         <p><span>Studio</span>Paris, sur rendez-vous</p>
+        <p><span>Heure à Paris</span><b id="clock">—</b></p>
       </div>
     </div>
-    <footer class="foot"><span>© 2026 Maison Carole Studio</span><span>Paris</span></footer>
+    <footer class="foot">
+      <div class="wordmark" aria-hidden="true">MCS<span>·</span>Studio</div>
+      <div class="foot-row"><span>© 2026 Maison Carole Studio</span><a href="#top" class="magnetic">Haut de page ↑</a></div>
+    </footer>
   </section>
 </main>
 
-<!-- Fiche projet -->
-<div class="pm" id="pm" hidden>
-  <div class="pm-backdrop" data-close></div>
-  <div class="pm-panel" role="dialog" aria-modal="true" aria-labelledby="pm-title">
-    <button class="pm-close" type="button" data-close aria-label="Fermer">×</button>
-    <div class="pm-head">
-      <p class="pm-meta" id="pm-meta"></p>
-      <h2 id="pm-title"></h2>
-      <p id="pm-desc"></p>
-      <ul class="chips" id="pm-stack"></ul>
-      <p id="pm-links"></p>
-    </div>
-    <div class="pm-gallery" id="pm-gallery"></div>
+<!-- Page projet -->
+<div class="pp" id="pp" hidden>
+  <div class="pp-scroll" id="pp-scroll" role="dialog" aria-modal="true" aria-labelledby="pp-title">
+    <button class="pp-close magnetic" type="button" data-close aria-label="Fermer le projet" data-cursor="Fermer">×</button>
+    <div class="pp-inner" id="pp-inner"></div>
   </div>
 </div>
 
-<div class="flash" id="flash" aria-hidden="true"></div>
-
 <script src="data.js"></script>
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="vendor/lenis.min.js"></script>
+<script src="gl.js"></script>
 <script src="site.js"></script>
 </body>
 </html>

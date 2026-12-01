@@ -12,3 +12,6 @@ Aucun build. Lancer en local : `npx serve -l 3000 .` (ou `python3 -m http.server
 - `img/design`, `img/tech` : visuels et captures. `og.jpg` : image de partage.
 
 Liens directs : `/#design`, `/#tech`, `/#projet/runway`.
+
+## Vidéos (côté Tech-IA)
+Ajouter `video: "videos/<nom>.mp4"` à un projet de `data.js` : la carte et la page projet jouent la vidéo muette en boucle, chargée seulement à l'écran, avec la couverture en poster. Une entrée `.mp4` dans `gallery` s'affiche aussi en vidéo. Mouvement réduit ou économie de données : poster seul. Conseillé : H.264, 1600 px de large, moins de 4 Mo, 6 à 12 s.

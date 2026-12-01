@@ -79,12 +79,16 @@
   // Tech
   var tech = bySide("tech");
   var BIG = 4;
+  function vid(src, poster, alt) {
+    return '<video class="lazy-vid" muted loop playsinline preload="none" poster="' + poster + '" data-src="' + src + '" aria-label="' + esc(alt) + '"></video>';
+  }
   $("#grid-tech").innerHTML = tech.map(function (p, i) {
     var host = p.title.toLowerCase().replace(/\s+/g, "-") + " / " + p.sub.toLowerCase();
     return (i === BIG ? '<div class="t-more-head"><h3>Et aussi</h3><span>' + (tech.length - BIG) + ' projets</span></div><div class="t-more">' : "") +
       '<button class="t-card' + (i >= BIG ? " compact" : i % 2 ? " flip" : "") + '" type="button" data-open="' + p.id + '" data-cursor="Voir">' +
       '<div class="shots"><figure class="browser tilt"><div class="chrome"><i></i><i></i><i></i><span>' + esc(host) + '</span></div>' +
-      '<img loading="lazy" src="' + p.cover + '" alt="Capture du site ' + esc(p.title + ", " + p.sub) + ' sur ordinateur" width="1600" height="1000" /></figure>' +
+      (p.video ? vid(p.video, p.cover, "Vidéo de " + p.title + ", " + p.sub) :
+      '<img loading="lazy" src="' + p.cover + '" alt="Capture du site ' + esc(p.title + ", " + p.sub) + ' sur ordinateur" width="1600" height="1000" />') + (p.video ? '<span class="vid-tag">Motion</span>' : "") + '</figure>' +
       (p.mobile ? '<div class="phone"><img loading="lazy" src="' + p.mobile + '" alt="Le même site sur mobile" /></div>' : "") +
       '</div><div class="t-info"><span class="n">' + String(i + 1).padStart(2, "0") + " — " + esc(p.type) + '</span>' +
       '<h3>' + esc(p.title) + '<small>' + esc(p.sub) + '</small></h3><p>' + esc(first(p.desc)) + '</p>' +
@@ -339,6 +343,7 @@
     var gal = p.gallery.map(function (src, k) {
       var alt = esc(p.title + ", " + p.sub + ", image " + (k + 1));
       if (!screens) return '<figure class="g-img pr-rv"><img loading="lazy" src="' + src + '" alt="' + alt + '" /></figure>';
+      if (/\.(mp4|webm)$/.test(src)) return '<figure class="browser pr-rv"><div class="chrome"><i></i><i></i><i></i><span>' + esc(p.sub.toLowerCase()) + '</span></div>' + vid(src, p.cover, alt) + '</figure>';
       if (/-m\.webp$/.test(src)) return '<figure class="g-mob pr-rv"><img loading="lazy" src="' + src + '" alt="' + alt + ' (mobile)" /></figure>';
       return '<figure class="browser pr-rv"><div class="chrome"><i></i><i></i><i></i><span>' + esc(p.sub.toLowerCase()) + '</span></div><img loading="lazy" src="' + src + '" alt="' + alt + '" /></figure>';
     }).join("");
@@ -347,7 +352,7 @@
         '<p class="pp-k">' + esc(p.type) + (p.year ? " · " + p.year : "") + '</p>' +
         '<h2 id="pp-title" class="pp-title"><span class="line"><span class="split">' + esc(p.title) + '</span></span><em class="line"><span class="split">' + esc(p.sub) + '</span></em></h2>' +
       '</header>' +
-      '<figure class="pp-cover"><img src="' + (p.side === "tech" ? p.cover : p.gallery[0]) + '" alt="' + esc(p.title + ", " + p.sub) + '" /></figure>' +
+      '<figure class="pp-cover">' + (p.video ? vid(p.video, p.cover, p.title + ", " + p.sub) : '<img src="' + (p.side === "tech" ? p.cover : p.gallery[0]) + '" alt="' + esc(p.title + ", " + p.sub) + '" />') + '</figure>' +
       '<dl class="pp-meta pr-rv">' +
         '<div><dt>Rôle</dt><dd>' + esc(p.role) + '</dd></div>' +
         (p.year ? '<div><dt>Année</dt><dd>' + p.year + '</dd></div>' : "") +
@@ -476,4 +481,24 @@
       .add(function () { start(); heroIn(side(), 0); }, "-=.6")
       .add(function () { loader.remove(); });
   });
+
+  // Vidéos : chargement différé, lecture seulement à l'écran, poster seul si mouvement réduit ou économie de données
+  (function lazyVideos() {
+    var save = navigator.connection && navigator.connection.saveData;
+    if (reduced || save || !("IntersectionObserver" in window)) return;
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        var v = e.target;
+        if (e.isIntersecting) {
+          if (!v.src) { v.src = v.dataset.src; v.load(); }
+          var pr = v.play(); if (pr && pr.catch) pr.catch(function () {});
+          v.classList.add("on");
+        } else if (v.src) v.pause();
+      });
+    }, { rootMargin: "200px 0px", threshold: .15 });
+    function scan(root) { (root || document).querySelectorAll("video.lazy-vid:not([data-seen])").forEach(function (v) { v.dataset.seen = 1; io.observe(v); }); }
+    scan();
+    window.MCS_scanVideos = scan;
+    new MutationObserver(function () { scan(); }).observe(document.getElementById("pp-inner") || document.body, { childList: true, subtree: true });
+  })();
 })();

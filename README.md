@@ -15,3 +15,4 @@ Liens directs : `/#design`, `/#tech`, `/#projet/runway`.
 
 ## Vidéos (côté Tech-IA)
 Ajouter `video: "videos/<nom>.mp4"` à un projet de `data.js` : la carte et la page projet jouent la vidéo muette en boucle, chargée seulement à l'écran, avec la couverture en poster. Une entrée `.mp4` dans `gallery` s'affiche aussi en vidéo. Mouvement réduit ou économie de données : poster seul. Conseillé : H.264, 1600 px de large, moins de 4 Mo, 6 à 12 s.
+Vidéos en place : `videos/<id>.mp4` (16:9, 12 s) + poster `.jpg`, `videos/vertical/` (9:16, dans la galerie des pages projet), `videos/long/` (présentation et démo SaniForm).

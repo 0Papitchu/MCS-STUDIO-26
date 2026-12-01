@@ -177,8 +177,9 @@ window.MCS = {
       ],
       deliverables: ["Application multi-établissements", "Tableau de bord", "Facturation", "Site de présentation"],
       stack: ["React", "TypeScript", "Node", "SQLite", "Docker", "Gemini"],
+      video: "videos/saniform.mp4", poster: "videos/saniform.jpg",
       cover: "img/tech/saniform-1.webp",
-      gallery: ["img/tech/saniform-1.webp", "img/tech/saniform-2.webp", "img/tech/saniform-3.webp", "img/tech/saniform-4.webp"]
+      gallery: ["img/tech/saniform-1.webp", "img/tech/saniform-2.webp", "img/tech/saniform-3.webp", "img/tech/saniform-4.webp", "videos/long/saniform-presentation.mp4", "videos/long/saniform-demo.mp4", "videos/vertical/saniform-vertical.mp4"]
     },
     {
       id: "skillbar", side: "tech", title: "SkillBar", sub: "Skills IA au clavier", year: "2026", url: "https://skillbar-app.vercel.app",
@@ -193,8 +194,9 @@ window.MCS = {
       ],
       deliverables: ["Site de lancement", "Barre de commande", "Page de prix", "Version mobile"],
       stack: ["React", "TypeScript", "Vite", "Claude API", "Vercel"],
+      video: "videos/skillbar.mp4", poster: "videos/skillbar.jpg",
       cover: "img/tech/skillbar-1.webp", mobile: "img/tech/skillbar-m.webp",
-      gallery: ["img/tech/skillbar-1.webp", "img/tech/skillbar-2.webp", "img/tech/skillbar-3.webp", "img/tech/skillbar-4.webp", "img/tech/skillbar-m.webp"]
+      gallery: ["img/tech/skillbar-1.webp", "img/tech/skillbar-2.webp", "img/tech/skillbar-3.webp", "img/tech/skillbar-4.webp", "img/tech/skillbar-m.webp", "videos/vertical/skillbar-vertical.mp4"]
     },
     {
       id: "runway", side: "tech", title: "Maison Carole", sub: "Défilé interactif", year: "2026",
@@ -241,8 +243,9 @@ window.MCS = {
       ],
       deliverables: ["Site web", "Application mobile", "Pages cours et tarifs"],
       stack: ["React", "Vite", "Tailwind", "shadcn/ui", "Expo", "Express"],
+      video: "videos/knowly.mp4", poster: "videos/knowly.jpg",
       cover: "img/tech/knowly-1.webp", mobile: "img/tech/knowly-m.webp",
-      gallery: ["img/tech/knowly-1.webp", "img/tech/knowly-2.webp", "img/tech/knowly-3.webp", "img/tech/knowly-4.webp", "img/tech/knowly-m.webp"]
+      gallery: ["img/tech/knowly-1.webp", "img/tech/knowly-2.webp", "img/tech/knowly-3.webp", "img/tech/knowly-4.webp", "img/tech/knowly-m.webp", "videos/vertical/knowly-vertical.mp4"]
     },
     {
       id: "aura", side: "tech", title: "Aura", sub: "Quiet living", year: "2026",
@@ -257,8 +260,9 @@ window.MCS = {
       ],
       deliverables: ["Site e-commerce", "Journal éditorial", "Concierge IA", "Version mobile"],
       stack: ["React", "TypeScript", "Vite", "Gemini"],
+      video: "videos/aura.mp4", poster: "videos/aura.jpg",
       cover: "img/tech/aura-1.webp", mobile: "img/tech/aura-m.webp",
-      gallery: ["img/tech/aura-1.webp", "img/tech/aura-2.webp", "img/tech/aura-3.webp", "img/tech/aura-4.webp", "img/tech/aura-m.webp"]
+      gallery: ["img/tech/aura-1.webp", "img/tech/aura-2.webp", "img/tech/aura-3.webp", "img/tech/aura-4.webp", "img/tech/aura-m.webp", "videos/vertical/aura-vertical.mp4"]
     },
     {
       id: "maestro", side: "tech", title: "Maestro Paris", sub: "E-commerce streetwear", year: "2026", url: "https://maestro-paris-pz4u.vercel.app",
@@ -289,6 +293,7 @@ window.MCS = {
       ],
       deliverables: ["Outil web", "Génération par IA", "Version mobile"],
       stack: ["React", "Vite", "Gemini"],
+      video: "videos/techpack.mp4", poster: "videos/techpack.jpg",
       cover: "img/tech/techpack-1.webp", mobile: "img/tech/techpack-m.webp",
       gallery: ["img/tech/techpack-1.webp", "img/tech/techpack-m.webp"]
     },
@@ -305,6 +310,7 @@ window.MCS = {
       ],
       deliverables: ["Site immersif", "Scène 3D", "Version mobile"],
       stack: ["React", "Three.js", "GSAP", "Framer Motion", "Vite"],
+      video: "videos/fashionai.mp4", poster: "videos/fashionai.jpg",
       cover: "img/tech/neural-1.webp", mobile: "img/tech/neural-m.webp",
       gallery: ["img/tech/neural-1.webp", "img/tech/neural-m.webp"]
     },
@@ -321,6 +327,7 @@ window.MCS = {
       ],
       deliverables: ["Site vitrine", "Galerie interactive", "Blog", "Version mobile"],
       stack: ["React", "TypeScript", "Vite", "Tailwind"],
+      video: "videos/fashai.mp4", poster: "videos/fashai.jpg",
       cover: "img/tech/fashai-4.webp", mobile: "img/tech/fashai-m.webp",
       gallery: ["img/tech/fashai-4.webp", "img/tech/fashai-1.webp", "img/tech/fashai-5.webp", "img/tech/fashai-6.webp", "img/tech/fashai-3.webp", "img/tech/fashai-7.webp", "img/tech/fashai-m.webp"]
     }

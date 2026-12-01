@@ -87,7 +87,7 @@
     return (i === BIG ? '<div class="t-more-head"><h3>Et aussi</h3><span>' + (tech.length - BIG) + ' projets</span></div><div class="t-more">' : "") +
       '<button class="t-card' + (i >= BIG ? " compact" : i % 2 ? " flip" : "") + '" type="button" data-open="' + p.id + '" data-cursor="Voir">' +
       '<div class="shots"><figure class="browser tilt"><div class="chrome"><i></i><i></i><i></i><span>' + esc(host) + '</span></div>' +
-      (p.video ? vid(p.video, p.cover, "Vidéo de " + p.title + ", " + p.sub) :
+      (p.video ? vid(p.video, p.poster || p.cover, "Vidéo de " + p.title + ", " + p.sub) :
       '<img loading="lazy" src="' + p.cover + '" alt="Capture du site ' + esc(p.title + ", " + p.sub) + ' sur ordinateur" width="1600" height="1000" />') + (p.video ? '<span class="vid-tag">Motion</span>' : "") + '</figure>' +
       (p.mobile ? '<div class="phone"><img loading="lazy" src="' + p.mobile + '" alt="Le même site sur mobile" /></div>' : "") +
       '</div><div class="t-info"><span class="n">' + String(i + 1).padStart(2, "0") + " — " + esc(p.type) + '</span>' +
@@ -343,7 +343,8 @@
     var gal = p.gallery.map(function (src, k) {
       var alt = esc(p.title + ", " + p.sub + ", image " + (k + 1));
       if (!screens) return '<figure class="g-img pr-rv"><img loading="lazy" src="' + src + '" alt="' + alt + '" /></figure>';
-      if (/\.(mp4|webm)$/.test(src)) return '<figure class="browser pr-rv"><div class="chrome"><i></i><i></i><i></i><span>' + esc(p.sub.toLowerCase()) + '</span></div>' + vid(src, p.cover, alt) + '</figure>';
+      if (/-vertical\.mp4$/.test(src)) return '<figure class="g-mob pr-rv">' + vid(src, src.replace(/\.mp4$/, ".jpg"), alt + " (vidéo verticale)") + '</figure>';
+      if (/\.(mp4|webm)$/.test(src)) return '<figure class="browser pr-rv"><div class="chrome"><i></i><i></i><i></i><span>' + esc(p.sub.toLowerCase()) + '</span></div>' + vid(src, src.replace(/\.mp4$/, ".jpg"), alt) + '</figure>';
       if (/-m\.webp$/.test(src)) return '<figure class="g-mob pr-rv"><img loading="lazy" src="' + src + '" alt="' + alt + ' (mobile)" /></figure>';
       return '<figure class="browser pr-rv"><div class="chrome"><i></i><i></i><i></i><span>' + esc(p.sub.toLowerCase()) + '</span></div><img loading="lazy" src="' + src + '" alt="' + alt + '" /></figure>';
     }).join("");
@@ -352,7 +353,7 @@
         '<p class="pp-k">' + esc(p.type) + (p.year ? " · " + p.year : "") + '</p>' +
         '<h2 id="pp-title" class="pp-title"><span class="line"><span class="split">' + esc(p.title) + '</span></span><em class="line"><span class="split">' + esc(p.sub) + '</span></em></h2>' +
       '</header>' +
-      '<figure class="pp-cover">' + (p.video ? vid(p.video, p.cover, p.title + ", " + p.sub) : '<img src="' + (p.side === "tech" ? p.cover : p.gallery[0]) + '" alt="' + esc(p.title + ", " + p.sub) + '" />') + '</figure>' +
+      '<figure class="pp-cover">' + (p.video ? vid(p.video, p.poster || p.cover, p.title + ", " + p.sub) : '<img src="' + (p.side === "tech" ? p.cover : p.gallery[0]) + '" alt="' + esc(p.title + ", " + p.sub) + '" />') + '</figure>' +
       '<dl class="pp-meta pr-rv">' +
         '<div><dt>Rôle</dt><dd>' + esc(p.role) + '</dd></div>' +
         (p.year ? '<div><dt>Année</dt><dd>' + p.year + '</dd></div>' : "") +

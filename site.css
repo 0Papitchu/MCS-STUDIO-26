@@ -476,10 +476,11 @@ body.locked { overflow: hidden; }
 }
 
 /* ─── Vidéos motion ─── */
-video.lazy-vid { display: block; width: 100%; height: auto; aspect-ratio: 16/10; object-fit: cover; background: #000; }
+video.lazy-vid { display: block; width: 100%; height: auto; aspect-ratio: 16/9; object-fit: cover; background: #000; }
 .pp-cover video.lazy-vid { aspect-ratio: auto; max-height: 82vh; }
 .browser { position: relative; }
 .vid-tag { position: absolute; right: 14px; top: 52px; font-family: var(--f-mono); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; padding: 5px 10px 5px 22px; border-radius: 999px; background: rgba(10,11,13,.72); color: var(--acc); backdrop-filter: blur(6px); }
 .vid-tag::before { content: ""; position: absolute; left: 10px; top: 50%; width: 6px; height: 6px; margin-top: -3px; border-radius: 50%; background: var(--acc); animation: vidpulse 1.4s ease-in-out infinite; }
 @keyframes vidpulse { 50% { opacity: .25; } }
 @media (prefers-reduced-motion: reduce) { .vid-tag::before { animation: none; } }
+.g-mob video.lazy-vid { aspect-ratio: 9/16; }

@@ -16,3 +16,6 @@ Liens directs : `/#design`, `/#tech`, `/#projet/runway`.
 ## Vidéos (côté Tech-IA)
 Ajouter `video: "videos/<nom>.mp4"` à un projet de `data.js` : la carte et la page projet jouent la vidéo muette en boucle, chargée seulement à l'écran, avec la couverture en poster. Une entrée `.mp4` dans `gallery` s'affiche aussi en vidéo. Mouvement réduit ou économie de données : poster seul. Conseillé : H.264, 1600 px de large, moins de 4 Mo, 6 à 12 s.
 Vidéos en place : `videos/<id>.mp4` (16:9, 12 s) + poster `.jpg`, `videos/vertical/` (9:16, dans la galerie des pages projet), `videos/long/` (présentation et démo SaniForm).
+
+## GEO (référencement dans les moteurs IA)
+Après toute modification de `data.js`, lancer `SITE=https://<domaine> node tools/geo-build.js`. Le script régénère les pages statiques `projets/<id>.html`, `llms.txt`, `llms-full.txt`, `robots.txt`, `sitemap.xml`, ainsi que le JSON-LD (Person, ProfilePage, projets, FAQ), l'index et la FAQ pré-rendus dans `index.html`. À compléter : l'URL LinkedIn (`PERSON.linkedin` dans le script) et le domaine définitif (`SITE`).

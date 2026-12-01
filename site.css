@@ -484,3 +484,17 @@ video.lazy-vid { display: block; width: 100%; height: auto; aspect-ratio: 16/9; 
 @keyframes vidpulse { 50% { opacity: .25; } }
 @media (prefers-reduced-motion: reduce) { .vid-tag::before { animation: none; } }
 .g-mob video.lazy-vid { aspect-ratio: 9/16; }
+
+/* ─── FAQ et liens projets (GEO) ─── */
+.faq-list { border-top: 1px solid var(--line); }
+.faq-item { border-bottom: 1px solid var(--line); }
+.faq-item summary { cursor: pointer; list-style: none; display: flex; justify-content: space-between; gap: 24px; padding: 22px 0; font-size: clamp(18px, 1.6vw, 22px); font-weight: 500; }
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary::after { content: "+"; font-family: var(--f-mono); color: var(--acc); transition: transform .3s var(--ease); }
+.faq-item[open] summary::after { transform: rotate(45deg); }
+.faq-item p { margin: 0 0 24px; max-width: 760px; color: var(--mut); line-height: 1.6; }
+.foot-links { margin: 40px 0 28px; }
+.all-projects-k { font-family: var(--f-mono); font-size: 12px; color: var(--mut); margin: 0 0 10px; }
+.all-projects { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 13px; }
+.all-projects a { color: var(--mut); text-decoration: none; }
+.all-projects a:hover { color: var(--acc); }

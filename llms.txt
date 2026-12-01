@@ -1,0 +1,47 @@
+# MCS Studio — Raphael Andrade Silva
+
+> Portfolio de Maison Carole Studio (Paris), en deux parties. Tech-IA : Raphael Andrade Silva (« Papitch ») conçoit et développe seul des sites e-commerce, des applications SaaS et des outils d’intelligence artificielle. Design : campagnes, collections et direction artistique mode du studio.
+
+Compétences principales : React, Vite, Tailwind, TypeScript, Gemini, Vercel, Motion, Node, SQLite, Docker. IA : Gemini, API Claude, modèles locaux (Ollama).
+Contact : hello@maisoncarole.studio · GitHub : https://github.com/0Papitchu
+
+## Tech-IA
+- [SaniForm · SaaS pour instituts de formation](https://mcs-studio-26.vercel.app/projets/saniform): Un logiciel SaaS pour les instituts de formation sanitaire et sociale (IFSI, IFAS) : élèves, présences, notes, facturation et exports comptables.
+- [SkillBar · Skills IA au clavier](https://mcs-studio-26.vercel.app/projets/skillbar): Une marketplace de « skills » IA : on décrit un outil, on le forge, on le teste et on le déploie depuis le clavier. En ligne : https://skillbar-app.vercel.app
+- [Maison Carole · Défilé interactif](https://mcs-studio-26.vercel.app/projets/runway): Un défilé de mode qu’on peut acheter.
+- [Maison Carole · Lookbook e-commerce](https://mcs-studio-26.vercel.app/projets/lookbook): Le lookbook de la collection en site : hero plein écran, sections éditoriales et index filtrable de tous les looks.
+- [Knowly · Apprendre partout](https://mcs-studio-26.vercel.app/projets/knowly): Une plateforme d’apprentissage gamifiée pour l’IA, le code et l’anglais, en version web et en application mobile.
+- [Aura · Quiet living](https://mcs-studio-26.vercel.app/projets/aura): Un site e-commerce éditorial pour une marque d’objets tech au design organique, avec un concierge IA.
+- [Maestro Paris · E-commerce streetwear](https://mcs-studio-26.vercel.app/projets/maestro): Le site e-commerce d’une marque streetwear parisienne : collections, boutique et univers ski. En ligne : https://maestro-paris-pz4u.vercel.app
+- [TechPack.AI · Tech packs générés par IA](https://mcs-studio-26.vercel.app/projets/techpack-ai): Un outil qui transforme une idée de vêtement en tech pack prêt pour la production, grâce à l’IA.
+- [AI Fashion · Neural Studio](https://mcs-studio-26.vercel.app/projets/neural): Un site immersif en 3D pour un studio de mode assisté par IA.
+- [FASH AI · Studio créatif IA](https://mcs-studio-26.vercel.app/projets/fashai): Le site d’une agence IA pour marques de luxe : films, campagnes, galerie interactive et blog.
+
+## Autres projets tech et IA
+- RestoRadar (2026) : Outil de prospection de restaurants : repère les établissements sur Google Maps et prépare l’approche avec Gemini, pour leur proposer un site ou une app.
+- Phantom (2026) : Agent qui pilote une interface par la vision et la voix. Présenté au Gemini Live Agent Challenge.
+- GAO — GEO Audit Toolkit (2026) : Boîte à outils qui mesure si une marque est citée par les modèles de langage (référencement dans les IA).
+- Genesis Edit (2026) : Éditeur vidéo en ligne avec comptes, base de données et stockage des médias.
+- OMNI-APP (2026) : Application mobile au style néon, avec un backend Python.
+- Carnet de voyage (2026) : Planificateur de voyages en application mobile.
+- Campus 3D (2026) : Campus 3D où plusieurs agents IA évoluent et interagissent.
+- GBPBot (2026) : Bot de trading automatisé sur Solana.
+- Aether (2026) : Application de sport.
+- AI Coach (2025) : Coach IA pour tenir ses objectifs du quotidien.
+- Scripts Ollama (2025) : Lancer ou télécharger des modèles IA locaux en quelques secondes, sur n’importe quelle machine.
+
+## Design
+- [Maison Carole · Campagne SS26](https://mcs-studio-26.vercel.app/projets/ss26): Série d’affiches pour la collection printemps-été Maison Carole : sportswear héritage, palette bordeaux et os, broderies florales.
+- [Maison Carole · La collection](https://mcs-studio-26.vercel.app/projets/collection): Vingt-sept silhouettes de la collection, photographiées en pied sur fond studio, avec un casting dirigé par IA.
+- [Maison Carole · Lookbook éditorial](https://mcs-studio-26.vercel.app/projets/editorial): La collection mise en page comme un magazine : grands titres serif, portraits pleine page et doubles pages de texte.
+- [South Side · Paris XVe](https://mcs-studio-26.vercel.app/projets/southside): Une collection streetwear signée Maison Carole : t-shirts et vestes de survêtement autour du lettrage South Side Paris XVe.
+- [Maison Carole · Sacs 2026](https://mcs-studio-26.vercel.app/projets/bags): Une série de sacs de voyage en toile et cuir, brodés de la rose Maison Carole, présentés en rendus studio.
+- [Maison Carole · Capsule ski](https://mcs-studio-26.vercel.app/projets/ski): Une capsule hiver de luxe : ensemble de ski brodé, skis aux couleurs de la marque et bomber bordeaux.
+- [Type of Print · Vestes de survêtement](https://mcs-studio-26.vercel.app/projets/tracksuit): Une étude d’imprimés pour la veste de survêtement : roses en gravure, monogrammes et emblèmes « Established 2021 ».
+- [Maison Carole · Hoodies](https://mcs-studio-26.vercel.app/projets/hoodie): Une série de hoodies : roses rouges, lettrage vertical Maison Carole et message « Trust Yourself » au dos.
+- [Maison Carole · Fiches produit](https://mcs-studio-26.vercel.app/projets/fiches): Les fiches produit du site maisoncarole.fr : la pièce de face et de dos, l’illustration et les informations techniques.
+- [Tech packs · Fiches techniques](https://mcs-studio-26.vercel.app/projets/techpacks): Les fiches techniques qui partent en atelier : dessins à plat, mesures, broderies, étiquettes et matières.
+
+## Optional
+- [Texte complet de tous les projets](https://mcs-studio-26.vercel.app/llms-full.txt)
+- [Portfolio interactif](https://mcs-studio-26.vercel.app/)

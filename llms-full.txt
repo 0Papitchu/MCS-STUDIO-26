@@ -1,0 +1,356 @@
+# MCS Studio — texte complet du portfolio
+
+Auteur de la partie Tech-IA : Raphael Andrade Silva (Papitch), Designer et développeur web, apps SaaS et outils IA, Paris.
+Site : https://mcs-studio-26.vercel.app/ · Contact : hello@maisoncarole.studio · GitHub : https://github.com/0Papitchu
+Mis à jour le 2026-12-01.
+
+## Questions fréquentes
+### Qui conçoit et développe les projets Tech-IA de MCS Studio ?
+Raphael Andrade Silva (Papitch), basé à Paris. Il conçoit et développe lui-même les sites, les applications SaaS et les outils IA du studio, du premier écran à la mise en ligne.
+
+### Avec quelles technologies travaille-t-il ?
+Principalement React, Vite, Tailwind, TypeScript, Gemini, Vercel, Motion, Node, SQLite et Docker. Les modèles d’IA utilisés dans les projets sont Gemini, l’API Claude et des modèles locaux via Ollama.
+
+### Quels projets d’intelligence artificielle a-t-il réalisés ?
+SaniForm, SkillBar, Aura, TechPack.AI, RestoRadar, Phantom, GAO — GEO Audit Toolkit, Campus 3D, AI Coach, Scripts Ollama. Le détail de chaque projet est dans l’index de cette page et sur les pages projet.
+
+### Quels types de projets réalise-t-il ?
+Des sites e-commerce (Maestro Paris, Aura, défilé interactif Maison Carole), des applications SaaS (SaniForm), des produits IA (SkillBar, TechPack.AI, Knowly) et des outils d’automatisation (RestoRadar, GBPBot).
+
+### Comment le contacter ?
+Par email à hello@maisoncarole.studio, ou via GitHub (github.com/0Papitchu). Le formulaire de brief en bas de page prépare un email.
+
+## Maison Carole · Campagne SS26
+URL : https://mcs-studio-26.vercel.app/projets/ss26
+Partie : Design · Type : Direction artistique · Print · Images IA · Année : 2026
+Rôle : Direction artistique, concept, mise en page, textes, images IA
+Outils : Direction artistique, Mise en page, Génération d’images IA
+
+Série d’affiches pour la collection printemps-été Maison Carole : sportswear héritage, palette bordeaux et os, broderies florales.
+
+Maison Carole est une marque parisienne qui mêle l’héritage du sportswear et le tailoring. Pour lancer la saison, il fallait une campagne capable de vivre en affichage, sur Instagram et en boutique, avec une signature immédiatement reconnaissable.
+
+- Le territoire : Une palette courte, bordeaux, os et noir, une typographie condensée très haute et une rose brodée comme signe de marque.
+- Les images : Des images mode dirigées par IA, cadrées comme des plans de film : terrain de tennis, studio, portraits en noir et blanc.
+- Les affiches : Des compositions typographiques où le texte devient image, avec des accroches en français et en anglais.
+
+Livrables : Série d’affiches, Accroches FR / EN, Système typographique, Déclinaisons réseaux sociaux.
+
+## Maison Carole · La collection
+URL : https://mcs-studio-26.vercel.app/projets/collection
+Partie : Design · Type : Shooting mode · Casting IA · Stylisme · Année : 2026
+Rôle : Stylisme, casting IA, direction photo, retouche
+Outils : Stylisme, Casting IA, Retouche
+
+Vingt-sept silhouettes de la collection, photographiées en pied sur fond studio, avec un casting dirigé par IA.
+
+La collection devait exister en images avant d’exister en boutique. Ces silhouettes sont la matière première de tout le reste : le défilé interactif, le lookbook et la campagne.
+
+- Le vestiaire : Vestes de survêtement brodées, denim aux roses, polos, cuir et pièces de soirée, organisés en familles.
+- Le casting : Un casting varié dirigé par IA, avec des poses et une lumière constantes d’un look à l’autre.
+- La série : Un fond studio unique et un cadrage en pied, pour que chaque look se lise comme une page de catalogue.
+
+Livrables : 27 silhouettes en pied, Fond studio homogène, Images prêtes pour le web et le défilé.
+
+## Maison Carole · Lookbook éditorial
+URL : https://mcs-studio-26.vercel.app/projets/editorial
+Partie : Design · Type : Direction artistique · Éditorial · Année : 2026
+Rôle : Direction artistique, typographie, mise en page
+Outils : Direction artistique, Typographie, Éditorial
+
+La collection mise en page comme un magazine : grands titres serif, portraits pleine page et doubles pages de texte.
+
+Après les images, il fallait un récit. Le lookbook éditorial raconte la collection comme un magazine de mode, avec un rythme de lecture et non un simple catalogue.
+
+- La grille : Alternance de portraits pleine page et de doubles pages de texte, avec de grands titres serif.
+- Le classement : Un index de tous les looks, rangés par famille : tailoring, soirée, essentiels, accessoires.
+- Le passage au web : La même mise en page pensée pour l’écran, ce qui a donné le lookbook e-commerce côté Tech-IA.
+
+Livrables : Mise en page éditoriale, Index des looks par famille, Version site.
+
+## South Side · Paris XVe
+URL : https://mcs-studio-26.vercel.app/projets/southside
+Partie : Design · Type : Design textile · Collection streetwear
+Rôle : Design textile, typographie, mises en scène produit
+Outils : Design textile, Typographie, IA générative
+
+Une collection streetwear signée Maison Carole : t-shirts et vestes de survêtement autour du lettrage South Side Paris XVe.
+
+South Side raconte un quartier : le XVe arrondissement, vu à travers le vestiaire sportswear de Maison Carole. La collection devait garder la rose et la typographie de la marque tout en ayant sa propre identité.
+
+- Le lettrage : Un titre condensé « South Side » associé à « Paris XVe » et à la signature manuscrite Maison Carole.
+- Les pièces : T-shirts et vestes de survêtement, déclinés sur fond crème, bleu électrique et rouge.
+- Les mises en scène : Des planches produit qui présentent chaque pièce de face et de dos avec ses graphismes.
+
+Livrables : Lettrage de collection, Graphismes t-shirt et veste, Trois planches produit.
+
+## Maison Carole · Sacs 2026
+URL : https://mcs-studio-26.vercel.app/projets/bags
+Partie : Design · Type : Design produit · Rendus IA · Année : 2026
+Rôle : Design produit, motifs, rendus
+Outils : Design produit, IA générative
+
+Une série de sacs de voyage en toile et cuir, brodés de la rose Maison Carole, présentés en rendus studio.
+
+La rose brodée des vestes devait passer sur un nouvel objet. Le sac de voyage en toile et cuir permettait de garder l’esprit héritage de la marque sur un accessoire.
+
+- Le motif : La rose rouge Maison Carole reprise en grand sur la toile, avec le logo « Home Design Paris ».
+- L’objet : Un sac polochon en toile écrue avec anses, sangles et finitions en cuir.
+- Les rendus : Des rendus produit en lumière naturelle, accompagnés de vidéos de rotation.
+
+Livrables : Design de sac, Rendus produit, Vidéos de rotation.
+
+## Maison Carole · Capsule ski
+URL : https://mcs-studio-26.vercel.app/projets/ski
+Partie : Design · Type : Design textile · Capsule
+Rôle : Design textile, fiche produit, direction artistique
+Outils : Design textile, Vidéo
+
+Une capsule hiver de luxe : ensemble de ski brodé, skis aux couleurs de la marque et bomber bordeaux.
+
+Maison Carole voulait une capsule pour l’hiver, entre vestiaire de montagne et pièces de ville, sans perdre ses codes : bordeaux, crème et roses.
+
+- L’ensemble : Veste et pantalon de ski crème à bandes bordeaux, brodés de roses, avec la paire de skis assortie.
+- La pièce forte : Un bomber bordeaux couvert d’imprimés et de broderies Maison Carole.
+- La fiche : Une fiche produit avec matières (tissu technique imperméable, isolation thermique), tailles et genre.
+
+Livrables : Ensemble de ski, Bomber, Fiche produit, Films de campagne.
+
+## Type of Print · Vestes de survêtement
+URL : https://mcs-studio-26.vercel.app/projets/tracksuit
+Partie : Design · Type : Design textile · Imprimés
+Rôle : Design textile, motifs, recherche d’imprimés
+Outils : Design textile
+
+Une étude d’imprimés pour la veste de survêtement : roses en gravure, monogrammes et emblèmes « Established 2021 ».
+
+La veste de survêtement est la pièce signature de Maison Carole. Cette étude cherche jusqu’où l’imprimé peut aller sur une même coupe.
+
+- La coupe : Une seule veste zippée à col montant, présentée de face et de dos.
+- Les imprimés : Rose gravée, couronne de texte « Maison Carole Industrie », roses bleues sur fond blanc.
+- Les variantes : Bordeaux, blanc et bleu, pour tester le motif sur plusieurs couleurs.
+
+Livrables : Étude d’imprimés, Variantes couleur.
+
+## Maison Carole · Hoodies
+URL : https://mcs-studio-26.vercel.app/projets/hoodie
+Partie : Design · Type : Design textile · Graphismes
+Rôle : Design textile, graphismes
+Outils : Design textile
+
+Une série de hoodies : roses rouges, lettrage vertical Maison Carole et message « Trust Yourself » au dos.
+
+Le hoodie est la pièce la plus portée d’une marque streetwear. Il fallait des graphismes simples à produire et reconnaissables de loin.
+
+- Le dos : Un grand visuel au dos : lettrage vertical et roses, ou message « Trust Yourself ».
+- La face : Un petit logo brodé et une rose sur la poitrine.
+- La présentation : Maquettes face et dos sur fond uni.
+
+Livrables : Graphismes hoodie, Maquettes face et dos.
+
+## Maison Carole · Fiches produit
+URL : https://mcs-studio-26.vercel.app/projets/fiches
+Partie : Design · Type : Direction artistique · Print
+Rôle : Mise en page, direction artistique
+Outils : Mise en page, Illustration
+
+Les fiches produit du site maisoncarole.fr : la pièce de face et de dos, l’illustration et les informations techniques.
+
+Chaque pièce devait avoir une fiche à la fois belle et utile, pour la boutique en ligne comme pour les ateliers.
+
+- La mise en page : La pièce de face et de dos, avec une illustration au centre (roses, cheval au galop).
+- Les informations : Un bandeau bordeaux avec nom, catégorie, genre, tailles, matière et coupe.
+- La signature : Le logo manuscrit Maison Carole et l’adresse du site.
+
+Livrables : Gabarit de fiche produit, Fiches vestes.
+
+## Tech packs · Fiches techniques
+URL : https://mcs-studio-26.vercel.app/projets/techpacks
+Partie : Design · Type : Développement produit
+Rôle : Fiches techniques vêtement
+Outils : Tech pack, Développement produit
+
+Les fiches techniques qui partent en atelier : dessins à plat, mesures, broderies, étiquettes et matières.
+
+Entre le dessin et la pièce finie, il y a le tech pack. C’est le document que l’usine suit pour produire le vêtement.
+
+- Les dessins à plat : La pièce de face, de dos et de profil, avec les coutures et les détails.
+- Les détails : Broderies, logos, étiquettes et hang tags placés et mesurés.
+- Les matières : Le tissu, sa composition et les couleurs de référence.
+
+Livrables : Tech pack complet, Hoodie et sweatpants.
+
+## SaniForm · SaaS pour instituts de formation
+URL : https://mcs-studio-26.vercel.app/projets/saniform
+Partie : Tech-IA · Type : Application SaaS · Gestion · Année : 2026
+Rôle : Conception produit, design d’interface, développement
+Outils : React, TypeScript, Node, SQLite, Docker, Gemini
+
+Un logiciel SaaS pour les instituts de formation sanitaire et sociale (IFSI, IFAS) : élèves, présences, notes, facturation et exports comptables.
+
+Les instituts de formation paramédicale gèrent des centaines d’élèves, des stages, des financements multiples et des déclarations régionales, souvent dans des tableurs. SaniForm regroupe tout dans un seul outil, pour plusieurs établissements. Les écrans montrés ici utilisent des données de démonstration.
+
+- Le tableau de bord : Une vue de pilotage par établissement : élèves, chiffre d’affaires, taux de recouvrement, alertes d’échéances et de retards de paiement.
+- Le suivi des élèves : Saisie des présences et des heures de stage, synthèse d’assiduité par élève, notes et bulletins, attestations.
+- La facturation : Factures, avoirs et règlements avec financements multiples (élève, région, employeur), relances et exports comptables.
+
+Livrables : Application multi-établissements, Tableau de bord, Facturation, Site de présentation.
+
+## SkillBar · Skills IA au clavier
+URL : https://mcs-studio-26.vercel.app/projets/skillbar
+En ligne : https://skillbar-app.vercel.app
+Partie : Tech-IA · Type : Produit IA · Site et application · Année : 2026
+Rôle : Conception produit, design, développement
+Outils : React, TypeScript, Vite, Claude API, Vercel
+
+Une marketplace de « skills » IA : on décrit un outil, on le forge, on le teste et on le déploie depuis le clavier.
+
+Les assistants IA restent coincés dans la conversation. SkillBar part d’une autre idée : des outils IA courts et précis, qu’on lance en trois frappes de clavier comme une commande.
+
+- Le concept : « Stop chatting, start executing » : une barre de commande pour chercher, lancer et créer des skills.
+- Le site : Un site sombre et lumineux qui explique le parcours en trois temps : décrire, forger, déployer.
+- L’offre : Une page de prix avec accès Pro et une version mobile complète.
+
+Livrables : Site de lancement, Barre de commande, Page de prix, Version mobile.
+
+## Maison Carole · Défilé interactif
+URL : https://mcs-studio-26.vercel.app/projets/runway
+Partie : Tech-IA · Type : Site e-commerce · Interaction · Année : 2026
+Rôle : Design d’interface et développement front
+Outils : React 19, Vite, Tailwind CSS 4, Motion, Web Audio
+
+Un défilé de mode qu’on peut acheter. Les mannequins défilent et des points cliquables ouvrent la fiche de chaque vêtement.
+
+Sur un site mode classique, le client passe d’une grille de produits à une autre. Ici, l’idée était de partir du défilé lui-même : on regarde la collection bouger, et on achète ce qu’on voit.
+
+- La scène : Dix looks de la collection automne-hiver 2026 qui défilent un par un, au clavier ou à la souris, avec un mode de défilé automatique.
+- Les points d’achat : 22 pièces repérées directement sur les mannequins. Un clic ouvre la fiche : tailles, prix, composition et ajout au panier.
+- L’expérience : Panneaux « shop the look », favoris, panier latéral, navigation par catégorie et une ambiance sonore générée dans le navigateur.
+
+Livrables : Défilé de 10 looks, 22 fiches produit, Panier et favoris, Version mobile.
+
+## Maison Carole · Lookbook e-commerce
+URL : https://mcs-studio-26.vercel.app/projets/lookbook
+Partie : Tech-IA · Type : Site éditorial · E-commerce · Année : 2026
+Rôle : Design d’interface et développement front
+Outils : React 19, Vite, Tailwind CSS 4, Motion
+
+Le lookbook de la collection en site : hero plein écran, sections éditoriales et index filtrable de tous les looks.
+
+Le lookbook papier devait devenir une boutique sans perdre son côté magazine. Le site garde la mise en page éditoriale et relie chaque pièce à sa fiche produit.
+
+- L’ouverture : Un hero plein écran avec un grand titre serif, comme une couverture de magazine.
+- Le récit : Des sections éditoriales qui alternent portraits et textes au fil du défilement.
+- La boutique : Un index filtrable par famille (tailoring, soirée, essentiels, accessoires), chaque look relié à ses pièces.
+
+Livrables : Site éditorial, Index filtrable, Fiches pièces, Version mobile.
+
+## Knowly · Apprendre partout
+URL : https://mcs-studio-26.vercel.app/projets/knowly
+Partie : Tech-IA · Type : Plateforme d’apprentissage · Web et mobile · Année : 2026
+Rôle : Design d’interface, développement web et mobile
+Outils : React, Vite, Tailwind, shadcn/ui, Expo, Express
+
+Une plateforme d’apprentissage gamifiée pour l’IA, le code et l’anglais, en version web et en application mobile.
+
+Apprendre l’IA, le code ou l’anglais demande de la régularité. Knowly découpe les sujets en leçons courtes et pratiques, avec une progression qui donne envie de revenir.
+
+- Le catalogue : Quatre familles de cours : IA et tech, code, anglais, compétences professionnelles.
+- L’expérience : Un terrain de jeu IA, des parcours guidés et une progression gamifiée.
+- L’offre : Une formule gratuite, une formule Pro et un accès à vie, sur le web et sur mobile.
+
+Livrables : Site web, Application mobile, Pages cours et tarifs.
+
+## Aura · Quiet living
+URL : https://mcs-studio-26.vercel.app/projets/aura
+Partie : Tech-IA · Type : Site e-commerce · Concierge IA · Année : 2026
+Rôle : Design d’interface et développement front
+Outils : React, TypeScript, Vite, Gemini
+
+Un site e-commerce éditorial pour une marque d’objets tech au design organique, avec un concierge IA.
+
+Aura vend de la technologie qui se fait oublier : lampes, enceintes, tablettes en matières chaudes. Le site devait ressembler à un magazine de décoration plus qu’à une boutique d’électronique.
+
+- L’ambiance : Un hero plein écran « Quiet living », des tons pierre et une typographie serif.
+- La boutique : Une collection en grille, des fiches produit et un panier.
+- Le journal : Des articles sur les matières et le design, et un concierge IA qui répond aux clients.
+
+Livrables : Site e-commerce, Journal éditorial, Concierge IA, Version mobile.
+
+## Maestro Paris · E-commerce streetwear
+URL : https://mcs-studio-26.vercel.app/projets/maestro
+En ligne : https://maestro-paris-pz4u.vercel.app
+Partie : Tech-IA · Type : Site e-commerce · Mode · Année : 2026
+Rôle : Design d’interface et développement
+Outils : Next.js, React, Tailwind, Radix UI, Vercel
+
+Le site e-commerce d’une marque streetwear parisienne : collections, boutique et univers ski.
+
+Maestro Paris mélange culture urbaine parisienne et vêtements techniques de montagne. Le site met les collections en avant avec de grandes images et une boutique simple.
+
+- L’ouverture : Un hero plein écran tourné dans la neige, avec l’accès direct à la collection.
+- La boutique : Fiches produit avec prix barrés, tri et filtres, collections Moumouth et Survet.
+- Les archives : Une page Saison 25 qui garde les anciennes collections visibles.
+
+Livrables : Site e-commerce, Pages collections, Version mobile, Mise en ligne.
+
+## TechPack.AI · Tech packs générés par IA
+URL : https://mcs-studio-26.vercel.app/projets/techpack-ai
+Partie : Tech-IA · Type : Outil IA · Mode · Année : 2026
+Rôle : Conception produit et développement
+Outils : React, Vite, Gemini
+
+Un outil qui transforme une idée de vêtement en tech pack prêt pour la production, grâce à l’IA.
+
+Faire un tech pack prend des heures et demande un savoir technique. TechPack.AI part d’une description de la pièce pour générer le dossier technique que l’atelier attend.
+
+- L’entrée : On décrit la pièce : type, matières, détails, broderies.
+- La génération : L’IA produit les sections du tech pack : mesures, matières, finitions.
+- L’accueil : Une page d’accueil sobre, sur ordinateur et sur mobile.
+
+Livrables : Outil web, Génération par IA, Version mobile.
+
+## AI Fashion · Neural Studio
+URL : https://mcs-studio-26.vercel.app/projets/neural
+Partie : Tech-IA · Type : Site immersif · 3D · Année : 2025
+Rôle : Design et développement
+Outils : React, Three.js, GSAP, Framer Motion, Vite
+
+Un site immersif en 3D pour un studio de mode assisté par IA.
+
+Le studio voulait un site qui se vit plus qu’il ne se lit : une entrée en 3D, du mouvement, et la mode au centre.
+
+- La scène : Une scène 3D avec des lettres monumentales et des courbes en mouvement.
+- Le récit : Un défilement qui fait entrer dans le studio, animé avec GSAP et Framer Motion.
+- Le mobile : Une version mobile qui garde la scène 3D.
+
+Livrables : Site immersif, Scène 3D, Version mobile.
+
+## FASH AI · Studio créatif IA
+URL : https://mcs-studio-26.vercel.app/projets/fashai
+Partie : Tech-IA · Type : Site vitrine · Portfolio · Année : 2025
+Rôle : Design et développement
+Outils : React, TypeScript, Vite, Tailwind
+
+Le site d’une agence IA pour marques de luxe : films, campagnes, galerie interactive et blog.
+
+FASH AI présente des films et des campagnes de luxe faits avec l’IA. Le site devait rester très sobre pour laisser la place aux images.
+
+- L’entrée : Une page d’ouverture « Enter the portal » et une présentation en serif.
+- La galerie : Une galerie interactive et un portfolio filtrable.
+- Le contenu : Un blog sur l’IA dans les industries créatives et une newsletter.
+
+Livrables : Site vitrine, Galerie interactive, Blog, Version mobile.
+
+## Autres projets tech et IA
+- RestoRadar (2026, Outil · Google Maps · Gemini) : Outil de prospection de restaurants : repère les établissements sur Google Maps et prépare l’approche avec Gemini, pour leur proposer un site ou une app.
+- Phantom (2026, Agent IA · Gemini 2.5 · Playwright) : Agent qui pilote une interface par la vision et la voix. Présenté au Gemini Live Agent Challenge.
+- GAO — GEO Audit Toolkit (2026, IA · Python) : Boîte à outils qui mesure si une marque est citée par les modèles de langage (référencement dans les IA).
+- Genesis Edit (2026, App · Next.js · Clerk · Neon · S3) : Éditeur vidéo en ligne avec comptes, base de données et stockage des médias.
+- OMNI-APP (2026, App mobile · Expo · Python) : Application mobile au style néon, avec un backend Python.
+- Carnet de voyage (2026, App mobile · Expo) : Planificateur de voyages en application mobile.
+- Campus 3D (2026, 3D · Agents IA · TypeScript) : Campus 3D où plusieurs agents IA évoluent et interagissent.
+- GBPBot (2026, Bot · Python) : Bot de trading automatisé sur Solana.
+- Aether (2026, App · TypeScript) : Application de sport.
+- AI Coach (2025, IA) : Coach IA pour tenir ses objectifs du quotidien.
+- Scripts Ollama (2025, IA locale · PowerShell) : Lancer ou télécharger des modèles IA locaux en quelques secondes, sur n’importe quelle machine.

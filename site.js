@@ -105,7 +105,7 @@
   $("#index").innerHTML = "<thead><tr><th>Projet</th><th>Ce que c’est</th><th>Type</th><th>Année</th><th></th></tr></thead><tbody>" +
     rows.map(function (r) {
       var link = r.url ? '<a href="' + esc(r.url) + '" target="_blank" rel="noopener" data-cursor="Ouvrir">Ouvrir ↗</a>'
-        : r.open ? '<a href="#" data-open="' + r.open + '" data-cursor="Voir">Projet →</a>' : "";
+        : r.open ? '<a href="projets/' + r.open + '" data-open="' + r.open + '" data-cursor="Voir">Projet →</a>' : "";
       return '<tr><td class="nm">' + esc(r.name) + '</td><td class="wh">' + esc(r.what) + '</td><td class="tg">' + esc(r.tags) +
         '</td><td class="yr">' + esc(r.year) + "</td><td>" + link + "</td></tr>";
     }).join("") + "</tbody>";

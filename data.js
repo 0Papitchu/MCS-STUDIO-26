@@ -52,6 +52,151 @@ window.MCS = {
     },
 
     {
+      id: "southside", side: "design", title: "South Side", sub: "Paris XVe", year: "",
+      type: "Design textile · Collection streetwear",
+      role: "Design textile, typographie, mises en scène produit",
+      desc: "Une collection streetwear signée Maison Carole : t-shirts et vestes de survêtement autour du lettrage South Side Paris XVe.",
+      context: "South Side raconte un quartier : le XVe arrondissement, vu à travers le vestiaire sportswear de Maison Carole. La collection devait garder la rose et la typographie de la marque tout en ayant sa propre identité.",
+      process: [
+        ["Le lettrage", "Un titre condensé « South Side » associé à « Paris XVe » et à la signature manuscrite Maison Carole."],
+        ["Les pièces", "T-shirts et vestes de survêtement, déclinés sur fond crème, bleu électrique et rouge."],
+        ["Les mises en scène", "Des planches produit qui présentent chaque pièce de face et de dos avec ses graphismes."]
+      ],
+      deliverables: ["Lettrage de collection", "Graphismes t-shirt et veste", "Trois planches produit"],
+      stack: ["Design textile", "Typographie", "IA générative"],
+      cover: "img/design/southside-3.webp", pos: "center",
+      gallery: ["img/design/southside-1.webp", "img/design/southside-2.webp", "img/design/southside-3.webp"]
+    },
+    {
+      id: "bags", side: "design", title: "Maison Carole", sub: "Sacs 2026", year: "2026",
+      type: "Design produit · Rendus IA",
+      role: "Design produit, motifs, rendus",
+      desc: "Une série de sacs de voyage en toile et cuir, brodés de la rose Maison Carole, présentés en rendus studio.",
+      context: "La rose brodée des vestes devait passer sur un nouvel objet. Le sac de voyage en toile et cuir permettait de garder l’esprit héritage de la marque sur un accessoire.",
+      process: [
+        ["Le motif", "La rose rouge Maison Carole reprise en grand sur la toile, avec le logo « Home Design Paris »."],
+        ["L’objet", "Un sac polochon en toile écrue avec anses, sangles et finitions en cuir."],
+        ["Les rendus", "Des rendus produit en lumière naturelle, accompagnés de vidéos de rotation."]
+      ],
+      deliverables: ["Design de sac", "Rendus produit", "Vidéos de rotation"],
+      stack: ["Design produit", "IA générative"],
+      cover: "img/design/bags-1.webp", pos: "center",
+      gallery: ["img/design/bags-1.webp", "img/design/bags-2.webp"]
+    },
+    {
+      id: "ski", side: "design", title: "Maison Carole", sub: "Capsule ski", year: "",
+      type: "Design textile · Capsule",
+      role: "Design textile, fiche produit, direction artistique",
+      desc: "Une capsule hiver de luxe : ensemble de ski brodé, skis aux couleurs de la marque et bomber bordeaux.",
+      context: "Maison Carole voulait une capsule pour l’hiver, entre vestiaire de montagne et pièces de ville, sans perdre ses codes : bordeaux, crème et roses.",
+      process: [
+        ["L’ensemble", "Veste et pantalon de ski crème à bandes bordeaux, brodés de roses, avec la paire de skis assortie."],
+        ["La pièce forte", "Un bomber bordeaux couvert d’imprimés et de broderies Maison Carole."],
+        ["La fiche", "Une fiche produit avec matières (tissu technique imperméable, isolation thermique), tailles et genre."]
+      ],
+      deliverables: ["Ensemble de ski", "Bomber", "Fiche produit", "Films de campagne"],
+      stack: ["Design textile", "Vidéo"],
+      cover: "img/design/ski-2.webp",
+      gallery: ["img/design/ski-1.webp", "img/design/ski-2.webp"]
+    },
+    {
+      id: "tracksuit", side: "design", title: "Type of Print", sub: "Vestes de survêtement", year: "",
+      type: "Design textile · Imprimés",
+      role: "Design textile, motifs, recherche d’imprimés",
+      desc: "Une étude d’imprimés pour la veste de survêtement : roses en gravure, monogrammes et emblèmes « Established 2021 ».",
+      context: "La veste de survêtement est la pièce signature de Maison Carole. Cette étude cherche jusqu’où l’imprimé peut aller sur une même coupe.",
+      process: [
+        ["La coupe", "Une seule veste zippée à col montant, présentée de face et de dos."],
+        ["Les imprimés", "Rose gravée, couronne de texte « Maison Carole Industrie », roses bleues sur fond blanc."],
+        ["Les variantes", "Bordeaux, blanc et bleu, pour tester le motif sur plusieurs couleurs."]
+      ],
+      deliverables: ["Étude d’imprimés", "Variantes couleur"],
+      stack: ["Design textile"],
+      cover: "img/design/tracksuit-1.webp", pos: "center",
+      gallery: ["img/design/tracksuit-1.webp", "img/design/tracksuit-2.webp"]
+    },
+    {
+      id: "hoodie", side: "design", title: "Maison Carole", sub: "Hoodies", year: "",
+      type: "Design textile · Graphismes",
+      role: "Design textile, graphismes",
+      desc: "Une série de hoodies : roses rouges, lettrage vertical Maison Carole et message « Trust Yourself » au dos.",
+      context: "Le hoodie est la pièce la plus portée d’une marque streetwear. Il fallait des graphismes simples à produire et reconnaissables de loin.",
+      process: [
+        ["Le dos", "Un grand visuel au dos : lettrage vertical et roses, ou message « Trust Yourself »."],
+        ["La face", "Un petit logo brodé et une rose sur la poitrine."],
+        ["La présentation", "Maquettes face et dos sur fond uni."]
+      ],
+      deliverables: ["Graphismes hoodie", "Maquettes face et dos"],
+      stack: ["Design textile"],
+      cover: "img/design/hoodie-1.webp", pos: "center",
+      gallery: ["img/design/hoodie-1.webp", "img/design/hoodie-2.webp"]
+    },
+    {
+      id: "fiches", side: "design", title: "Maison Carole", sub: "Fiches produit", year: "",
+      type: "Direction artistique · Print",
+      role: "Mise en page, direction artistique",
+      desc: "Les fiches produit du site maisoncarole.fr : la pièce de face et de dos, l’illustration et les informations techniques.",
+      context: "Chaque pièce devait avoir une fiche à la fois belle et utile, pour la boutique en ligne comme pour les ateliers.",
+      process: [
+        ["La mise en page", "La pièce de face et de dos, avec une illustration au centre (roses, cheval au galop)."],
+        ["Les informations", "Un bandeau bordeaux avec nom, catégorie, genre, tailles, matière et coupe."],
+        ["La signature", "Le logo manuscrit Maison Carole et l’adresse du site."]
+      ],
+      deliverables: ["Gabarit de fiche produit", "Fiches vestes"],
+      stack: ["Mise en page", "Illustration"],
+      cover: "img/design/fiches-1.webp", pos: "center",
+      gallery: ["img/design/fiches-1.webp", "img/design/fiches-2.webp"]
+    },
+    {
+      id: "techpacks", side: "design", title: "Tech packs", sub: "Fiches techniques", year: "",
+      type: "Développement produit",
+      role: "Fiches techniques vêtement",
+      desc: "Les fiches techniques qui partent en atelier : dessins à plat, mesures, broderies, étiquettes et matières.",
+      context: "Entre le dessin et la pièce finie, il y a le tech pack. C’est le document que l’usine suit pour produire le vêtement.",
+      process: [
+        ["Les dessins à plat", "La pièce de face, de dos et de profil, avec les coutures et les détails."],
+        ["Les détails", "Broderies, logos, étiquettes et hang tags placés et mesurés."],
+        ["Les matières", "Le tissu, sa composition et les couleurs de référence."]
+      ],
+      deliverables: ["Tech pack complet", "Hoodie et sweatpants"],
+      stack: ["Tech pack", "Développement produit"],
+      cover: "img/design/techpacks-1.webp", pos: "center",
+      gallery: ["img/design/techpacks-1.webp"]
+    },
+
+    {
+      id: "saniform", side: "tech", title: "SaniForm", sub: "SaaS pour instituts de formation", year: "2026",
+      type: "Application SaaS · Gestion",
+      role: "Conception produit, design d’interface, développement",
+      desc: "Un logiciel SaaS pour les instituts de formation sanitaire et sociale (IFSI, IFAS) : élèves, présences, notes, facturation et exports comptables.",
+      context: "Les instituts de formation paramédicale gèrent des centaines d’élèves, des stages, des financements multiples et des déclarations régionales, souvent dans des tableurs. SaniForm regroupe tout dans un seul outil, pour plusieurs établissements. Les écrans montrés ici utilisent des données de démonstration.",
+      process: [
+        ["Le tableau de bord", "Une vue de pilotage par établissement : élèves, chiffre d’affaires, taux de recouvrement, alertes d’échéances et de retards de paiement."],
+        ["Le suivi des élèves", "Saisie des présences et des heures de stage, synthèse d’assiduité par élève, notes et bulletins, attestations."],
+        ["La facturation", "Factures, avoirs et règlements avec financements multiples (élève, région, employeur), relances et exports comptables."]
+      ],
+      deliverables: ["Application multi-établissements", "Tableau de bord", "Facturation", "Site de présentation"],
+      stack: ["React", "TypeScript", "Node", "SQLite", "Docker", "Gemini"],
+      cover: "img/tech/saniform-1.webp",
+      gallery: ["img/tech/saniform-1.webp", "img/tech/saniform-2.webp", "img/tech/saniform-3.webp", "img/tech/saniform-4.webp"]
+    },
+    {
+      id: "skillbar", side: "tech", title: "SkillBar", sub: "Skills IA au clavier", year: "2026", url: "https://skillbar-app.vercel.app",
+      type: "Produit IA · Site et application",
+      role: "Conception produit, design, développement",
+      desc: "Une marketplace de « skills » IA : on décrit un outil, on le forge, on le teste et on le déploie depuis le clavier.",
+      context: "Les assistants IA restent coincés dans la conversation. SkillBar part d’une autre idée : des outils IA courts et précis, qu’on lance en trois frappes de clavier comme une commande.",
+      process: [
+        ["Le concept", "« Stop chatting, start executing » : une barre de commande pour chercher, lancer et créer des skills."],
+        ["Le site", "Un site sombre et lumineux qui explique le parcours en trois temps : décrire, forger, déployer."],
+        ["L’offre", "Une page de prix avec accès Pro et une version mobile complète."]
+      ],
+      deliverables: ["Site de lancement", "Barre de commande", "Page de prix", "Version mobile"],
+      stack: ["React", "TypeScript", "Vite", "Claude API", "Vercel"],
+      cover: "img/tech/skillbar-1.webp", mobile: "img/tech/skillbar-m.webp",
+      gallery: ["img/tech/skillbar-1.webp", "img/tech/skillbar-2.webp", "img/tech/skillbar-3.webp", "img/tech/skillbar-4.webp", "img/tech/skillbar-m.webp"]
+    },
+    {
       id: "runway", side: "tech", title: "Maison Carole", sub: "Défilé interactif", year: "2026",
       type: "Site e-commerce · Interaction",
       role: "Design d’interface et développement front",
@@ -82,7 +227,104 @@ window.MCS = {
       stack: ["React 19", "Vite", "Tailwind CSS 4", "Motion"],
       cover: "img/tech/lookbook-1.webp", mobile: "img/tech/lookbook-m.webp",
       gallery: ["img/tech/lookbook-1.webp", "img/tech/lookbook-2.webp", "img/tech/lookbook-3.webp", "img/tech/lookbook-4.webp", "img/tech/lookbook-m.webp"]
+    },
+    {
+      id: "knowly", side: "tech", title: "Knowly", sub: "Apprendre partout", year: "2026",
+      type: "Plateforme d’apprentissage · Web et mobile",
+      role: "Design d’interface, développement web et mobile",
+      desc: "Une plateforme d’apprentissage gamifiée pour l’IA, le code et l’anglais, en version web et en application mobile.",
+      context: "Apprendre l’IA, le code ou l’anglais demande de la régularité. Knowly découpe les sujets en leçons courtes et pratiques, avec une progression qui donne envie de revenir.",
+      process: [
+        ["Le catalogue", "Quatre familles de cours : IA et tech, code, anglais, compétences professionnelles."],
+        ["L’expérience", "Un terrain de jeu IA, des parcours guidés et une progression gamifiée."],
+        ["L’offre", "Une formule gratuite, une formule Pro et un accès à vie, sur le web et sur mobile."]
+      ],
+      deliverables: ["Site web", "Application mobile", "Pages cours et tarifs"],
+      stack: ["React", "Vite", "Tailwind", "shadcn/ui", "Expo", "Express"],
+      cover: "img/tech/knowly-1.webp", mobile: "img/tech/knowly-m.webp",
+      gallery: ["img/tech/knowly-1.webp", "img/tech/knowly-2.webp", "img/tech/knowly-3.webp", "img/tech/knowly-4.webp", "img/tech/knowly-m.webp"]
+    },
+    {
+      id: "aura", side: "tech", title: "Aura", sub: "Quiet living", year: "2026",
+      type: "Site e-commerce · Concierge IA",
+      role: "Design d’interface et développement front",
+      desc: "Un site e-commerce éditorial pour une marque d’objets tech au design organique, avec un concierge IA.",
+      context: "Aura vend de la technologie qui se fait oublier : lampes, enceintes, tablettes en matières chaudes. Le site devait ressembler à un magazine de décoration plus qu’à une boutique d’électronique.",
+      process: [
+        ["L’ambiance", "Un hero plein écran « Quiet living », des tons pierre et une typographie serif."],
+        ["La boutique", "Une collection en grille, des fiches produit et un panier."],
+        ["Le journal", "Des articles sur les matières et le design, et un concierge IA qui répond aux clients."]
+      ],
+      deliverables: ["Site e-commerce", "Journal éditorial", "Concierge IA", "Version mobile"],
+      stack: ["React", "TypeScript", "Vite", "Gemini"],
+      cover: "img/tech/aura-1.webp", mobile: "img/tech/aura-m.webp",
+      gallery: ["img/tech/aura-1.webp", "img/tech/aura-2.webp", "img/tech/aura-3.webp", "img/tech/aura-4.webp", "img/tech/aura-m.webp"]
+    },
+    {
+      id: "maestro", side: "tech", title: "Maestro Paris", sub: "E-commerce streetwear", year: "2026", url: "https://maestro-paris-pz4u.vercel.app",
+      type: "Site e-commerce · Mode",
+      role: "Design d’interface et développement",
+      desc: "Le site e-commerce d’une marque streetwear parisienne : collections, boutique et univers ski.",
+      context: "Maestro Paris mélange culture urbaine parisienne et vêtements techniques de montagne. Le site met les collections en avant avec de grandes images et une boutique simple.",
+      process: [
+        ["L’ouverture", "Un hero plein écran tourné dans la neige, avec l’accès direct à la collection."],
+        ["La boutique", "Fiches produit avec prix barrés, tri et filtres, collections Moumouth et Survet."],
+        ["Les archives", "Une page Saison 25 qui garde les anciennes collections visibles."]
+      ],
+      deliverables: ["Site e-commerce", "Pages collections", "Version mobile", "Mise en ligne"],
+      stack: ["Next.js", "React", "Tailwind", "Radix UI", "Vercel"],
+      cover: "img/tech/maestro-1.webp", mobile: "img/tech/maestro-m.webp",
+      gallery: ["img/tech/maestro-1.webp", "img/tech/maestro-2.webp", "img/tech/maestro-3.webp", "img/tech/maestro-4.webp", "img/tech/maestro-m.webp"]
+    },
+    {
+      id: "techpack-ai", side: "tech", title: "TechPack.AI", sub: "Tech packs générés par IA", year: "2026",
+      type: "Outil IA · Mode",
+      role: "Conception produit et développement",
+      desc: "Un outil qui transforme une idée de vêtement en tech pack prêt pour la production, grâce à l’IA.",
+      context: "Faire un tech pack prend des heures et demande un savoir technique. TechPack.AI part d’une description de la pièce pour générer le dossier technique que l’atelier attend.",
+      process: [
+        ["L’entrée", "On décrit la pièce : type, matières, détails, broderies."],
+        ["La génération", "L’IA produit les sections du tech pack : mesures, matières, finitions."],
+        ["L’accueil", "Une page d’accueil sobre, sur ordinateur et sur mobile."]
+      ],
+      deliverables: ["Outil web", "Génération par IA", "Version mobile"],
+      stack: ["React", "Vite", "Gemini"],
+      cover: "img/tech/techpack-1.webp", mobile: "img/tech/techpack-m.webp",
+      gallery: ["img/tech/techpack-1.webp", "img/tech/techpack-m.webp"]
+    },
+    {
+      id: "neural", side: "tech", title: "AI Fashion", sub: "Neural Studio", year: "2025",
+      type: "Site immersif · 3D",
+      role: "Design et développement",
+      desc: "Un site immersif en 3D pour un studio de mode assisté par IA.",
+      context: "Le studio voulait un site qui se vit plus qu’il ne se lit : une entrée en 3D, du mouvement, et la mode au centre.",
+      process: [
+        ["La scène", "Une scène 3D avec des lettres monumentales et des courbes en mouvement."],
+        ["Le récit", "Un défilement qui fait entrer dans le studio, animé avec GSAP et Framer Motion."],
+        ["Le mobile", "Une version mobile qui garde la scène 3D."]
+      ],
+      deliverables: ["Site immersif", "Scène 3D", "Version mobile"],
+      stack: ["React", "Three.js", "GSAP", "Framer Motion", "Vite"],
+      cover: "img/tech/neural-1.webp", mobile: "img/tech/neural-m.webp",
+      gallery: ["img/tech/neural-1.webp", "img/tech/neural-m.webp"]
+    },
+    {
+      id: "fashai", side: "tech", title: "FASH AI", sub: "Studio créatif IA", year: "2025",
+      type: "Site vitrine · Portfolio",
+      role: "Design et développement",
+      desc: "Le site d’une agence IA pour marques de luxe : films, campagnes, galerie interactive et blog.",
+      context: "FASH AI présente des films et des campagnes de luxe faits avec l’IA. Le site devait rester très sobre pour laisser la place aux images.",
+      process: [
+        ["L’entrée", "Une page d’ouverture « Enter the portal » et une présentation en serif."],
+        ["La galerie", "Une galerie interactive et un portfolio filtrable."],
+        ["Le contenu", "Un blog sur l’IA dans les industries créatives et une newsletter."]
+      ],
+      deliverables: ["Site vitrine", "Galerie interactive", "Blog", "Version mobile"],
+      stack: ["React", "TypeScript", "Vite", "Tailwind"],
+      cover: "img/tech/fashai-4.webp", mobile: "img/tech/fashai-m.webp",
+      gallery: ["img/tech/fashai-4.webp", "img/tech/fashai-1.webp", "img/tech/fashai-5.webp", "img/tech/fashai-6.webp", "img/tech/fashai-3.webp", "img/tech/fashai-7.webp", "img/tech/fashai-m.webp"]
     }
+
   ],
 
   // Méthode du studio (texte de la maquette de R).
@@ -95,21 +337,15 @@ window.MCS = {
 
   // Index de tous les projets tech (descriptions reprises des dépôts GitHub).
   index: [
-    { name: "SaniForm IFSI", what: "SaaS de gestion des instituts de formation sanitaire et sociale : élèves, présences, notes, facturation, exports comptables.", tags: "SaaS · TypeScript", year: "2026" },
-    { name: "GBPBot", what: "Bot de trading automatisé pour crypto-monnaies.", tags: "Bot · Python", year: "2026" },
-    { name: "Restau Tracker", what: "Système de prospection de restaurants pour leur proposer un site ou une app.", tags: "Outil · TypeScript", year: "2026" },
-    { name: "Campus 3D", what: "Campus 3D multi-agents.", tags: "3D · Agents IA · TypeScript", year: "2026" },
-    { name: "Travel Planner", what: "Planificateur de voyages.", tags: "App · TypeScript", year: "2026", url: "https://replit.com/@randradesilva75/Travel-Planner" },
-    { name: "Skill Bar", what: "Générateur et bibliothèque de skill bars.", tags: "App · TypeScript", year: "2026", url: "https://skillbar-app.vercel.app" },
-    { name: "Aether", what: "Application de sport.", tags: "App · TypeScript", year: "2026", url: "https://aether-app-tau.vercel.app" },
-    { name: "Knowly", what: "Apprendre partout.", tags: "App · TypeScript", year: "2026", url: "https://replit.com/@randradesilva75/KNOWLY" },
-    { name: "Tech Pack Generator", what: "Générateur de tech packs pour marques de vêtements.", tags: "Outil mode · TypeScript", year: "2026" },
-    { name: "Maestro Paris", what: "Site de Maestro Paris.", tags: "Site · TypeScript", year: "2026", url: "https://maestro-paris-pz4u.vercel.app" },
-    { name: "Phantom", what: "Projet présenté au hackathon Devpost.", tags: "Hackathon · Python", year: "2026" },
-    { name: "Genesis Edit", what: "Éditeur vidéo.", tags: "App · TypeScript", year: "2026" },
-    { name: "Aura Quiet Living", what: "E-commerce d’électronique minimaliste avec concierge IA.", tags: "E-commerce · Gemini", year: "2026" },
-    { name: "FASH AI", what: "Galerie de créations IA, courts-métrages et publicités de luxe.", tags: "Site · WebGL", year: "2025" },
-    { name: "AI Fashion Neural Studio", what: "Site studio mode et IA en 3D (Three.js, GSAP).", tags: "Site · Three.js", year: "2025" },
+    { name: "RestoRadar", what: "Outil de prospection de restaurants : repère les établissements sur Google Maps et prépare l’approche avec Gemini, pour leur proposer un site ou une app.", tags: "Outil · Google Maps · Gemini", year: "2026" },
+    { name: "Phantom", what: "Agent qui pilote une interface par la vision et la voix. Présenté au Gemini Live Agent Challenge.", tags: "Agent IA · Gemini 2.5 · Playwright", year: "2026" },
+    { name: "GAO — GEO Audit Toolkit", what: "Boîte à outils qui mesure si une marque est citée par les modèles de langage (référencement dans les IA).", tags: "IA · Python", year: "2026" },
+    { name: "Genesis Edit", what: "Éditeur vidéo en ligne avec comptes, base de données et stockage des médias.", tags: "App · Next.js · Clerk · Neon · S3", year: "2026" },
+    { name: "OMNI-APP", what: "Application mobile au style néon, avec un backend Python.", tags: "App mobile · Expo · Python", year: "2026" },
+    { name: "Carnet de voyage", what: "Planificateur de voyages en application mobile.", tags: "App mobile · Expo", year: "2026" },
+    { name: "Campus 3D", what: "Campus 3D où plusieurs agents IA évoluent et interagissent.", tags: "3D · Agents IA · TypeScript", year: "2026" },
+    { name: "GBPBot", what: "Bot de trading automatisé sur Solana.", tags: "Bot · Python", year: "2026" },
+    { name: "Aether", what: "Application de sport.", tags: "App · TypeScript", year: "2026" },
     { name: "AI Coach", what: "Coach IA pour tenir ses objectifs du quotidien.", tags: "IA", year: "2025" },
     { name: "Scripts Ollama", what: "Lancer ou télécharger des modèles IA locaux en quelques secondes, sur n’importe quelle machine.", tags: "IA locale · PowerShell", year: "2025" }
   ]

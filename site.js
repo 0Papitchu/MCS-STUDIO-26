@@ -60,10 +60,10 @@
   // Design : cartes en défilement horizontal
   $("#grid-design").innerHTML = bySide("design").map(function (p, i) {
     return '<button class="d-card" type="button" data-open="' + p.id + '" data-cursor="Voir">' +
-      '<span class="d-num">0' + (i + 1) + '</span>' +
-      '<div class="ph"><img loading="lazy" src="' + p.cover + '" alt="' + esc(p.title + ", " + p.sub) + '" />' +
+      '<span class="d-num">' + String(i + 1).padStart(2, "0") + '</span>' +
+      '<div class="ph"><img loading="lazy" src="' + p.cover + '" alt="' + esc(p.title + ", " + p.sub) + '"' + (p.pos ? ' style="object-position:' + p.pos + '"' : "") + ' />' +
       '<span class="count">' + p.gallery.length + (p.gallery.length > 1 ? " images" : " image") + '</span></div>' +
-      '<div class="meta"><span>' + esc(p.type) + '</span><span>' + p.year + '</span></div>' +
+      '<div class="meta"><span>' + esc(p.type) + '</span><span>' + (p.year || "") + '</span></div>' +
       '<h3>' + esc(p.title) + ' <em>' + esc(p.sub) + '</em></h3><p>' + esc(first(p.desc)) + '</p></button>';
   }).join("") + '<a class="d-more" href="#" data-go="tech" data-cursor="Basculer"><span>Et côté</span><b>Tech-IA →</b></a>';
 
@@ -78,9 +78,11 @@
 
   // Tech
   var tech = bySide("tech");
+  var BIG = 4;
   $("#grid-tech").innerHTML = tech.map(function (p, i) {
     var host = p.title.toLowerCase().replace(/\s+/g, "-") + " / " + p.sub.toLowerCase();
-    return '<button class="t-card" type="button" data-open="' + p.id + '" data-cursor="Voir">' +
+    return (i === BIG ? '<div class="t-more-head"><h3>Et aussi</h3><span>' + (tech.length - BIG) + ' projets</span></div><div class="t-more">' : "") +
+      '<button class="t-card' + (i >= BIG ? " compact" : i % 2 ? " flip" : "") + '" type="button" data-open="' + p.id + '" data-cursor="Voir">' +
       '<div class="shots"><figure class="browser tilt"><div class="chrome"><i></i><i></i><i></i><span>' + esc(host) + '</span></div>' +
       '<img loading="lazy" src="' + p.cover + '" alt="Capture du site ' + esc(p.title + ", " + p.sub) + ' sur ordinateur" width="1600" height="1000" /></figure>' +
       (p.mobile ? '<div class="phone"><img loading="lazy" src="' + p.mobile + '" alt="Le même site sur mobile" /></div>' : "") +
@@ -88,13 +90,13 @@
       '<h3>' + esc(p.title) + '<small>' + esc(p.sub) + '</small></h3><p>' + esc(first(p.desc)) + '</p>' +
       '<ul class="chips">' + p.stack.map(function (s) { return "<li>" + esc(s) + "</li>"; }).join("") + '</ul>' +
       '<span class="open">Ouvrir le projet →</span></div></button>';
-  }).join("");
+  }).join("") + (tech.length > BIG ? "</div>" : "");
 
   var rows = tech.map(function (p) { return { name: p.title + " · " + p.sub, what: first(p.desc), tags: p.type, year: p.year, open: p.id }; }).concat(D.index);
-  var live = D.index.filter(function (r) { return r.url; }).length;
+  var live = tech.length;
   $("#stats").innerHTML =
     '<div><dt>projets tech et IA</dt><dd data-count="' + rows.length + '">' + rows.length + "</dd></div>" +
-    '<div><dt>en ligne</dt><dd data-count="' + live + '">' + live + "</dd></div>" +
+    '<div><dt>en captures réelles</dt><dd data-count="' + live + '">' + live + "</dd></div>" +
     '<div><dt>de 2025 à 2026</dt><dd>2 ans</dd></div>';
   $("#index").innerHTML = "<thead><tr><th>Projet</th><th>Ce que c’est</th><th>Type</th><th>Année</th><th></th></tr></thead><tbody>" +
     rows.map(function (r) {
@@ -103,6 +105,24 @@
       return '<tr><td class="nm">' + esc(r.name) + '</td><td class="wh">' + esc(r.what) + '</td><td class="tg">' + esc(r.tags) +
         '</td><td class="yr">' + esc(r.year) + "</td><td>" + link + "</td></tr>";
     }).join("") + "</tbody>";
+
+  (function heroReel() {
+    var fig = $(".side-tech .hero-media"), im = fig && $("img", fig), url = fig && $(".chrome span", fig);
+    var reel = tech.filter(function (p) { return p.cover; }), k = 0;
+    if (!fig || reduced || reel.length < 2) return;
+    reel.forEach(function (p) { var i = new Image(); i.src = p.cover; });
+    setInterval(function () {
+      if (!fig.offsetParent || document.hidden) return;
+      k = (k + 1) % reel.length;
+      var p = reel[k];
+      fig.classList.add("swap");
+      setTimeout(function () {
+        im.src = p.cover; im.alt = "Capture de " + p.title + ", " + p.sub;
+        url.textContent = p.title.toLowerCase().replace(/\s+/g, "-") + " / " + p.sub.toLowerCase();
+        fig.classList.remove("swap");
+      }, 450);
+    }, 3600);
+  })();
 
   $("#method").innerHTML = D.method.map(function (m, i) {
     return '<li><span class="m-n">0' + (i + 1) + " · " + esc(m[0]) + '</span><b>' + esc(m[1]) + "</b><p>" + esc(m[2]) + "</p></li>";
@@ -322,15 +342,16 @@
       if (/-m\.webp$/.test(src)) return '<figure class="g-mob pr-rv"><img loading="lazy" src="' + src + '" alt="' + alt + ' (mobile)" /></figure>';
       return '<figure class="browser pr-rv"><div class="chrome"><i></i><i></i><i></i><span>' + esc(p.sub.toLowerCase()) + '</span></div><img loading="lazy" src="' + src + '" alt="' + alt + '" /></figure>';
     }).join("");
-    var gcls = screens ? "screens" : p.id === "ss26" ? "posters" : "portraits";
+    var gcls = screens ? "screens" : p.id === "ss26" ? "posters" : p.id === "collection" ? "portraits" : "wide";
     return '<header class="pp-hero">' +
-        '<p class="pp-k">' + esc(p.type) + " · " + p.year + '</p>' +
+        '<p class="pp-k">' + esc(p.type) + (p.year ? " · " + p.year : "") + '</p>' +
         '<h2 id="pp-title" class="pp-title"><span class="line"><span class="split">' + esc(p.title) + '</span></span><em class="line"><span class="split">' + esc(p.sub) + '</span></em></h2>' +
       '</header>' +
       '<figure class="pp-cover"><img src="' + (p.side === "tech" ? p.cover : p.gallery[0]) + '" alt="' + esc(p.title + ", " + p.sub) + '" /></figure>' +
       '<dl class="pp-meta pr-rv">' +
         '<div><dt>Rôle</dt><dd>' + esc(p.role) + '</dd></div>' +
-        '<div><dt>Année</dt><dd>' + p.year + '</dd></div>' +
+        (p.year ? '<div><dt>Année</dt><dd>' + p.year + '</dd></div>' : "") +
+        (p.url ? '<div><dt>En ligne</dt><dd><a href="' + esc(p.url) + '" target="_blank" rel="noopener" data-cursor="Ouvrir">' + esc(p.url.replace(/^https?:\/\//, "")) + ' ↗</a></dd></div>' : "") +
         '<div><dt>Discipline</dt><dd>' + esc(p.type) + '</dd></div>' +
         '<div><dt>Outils</dt><dd>' + p.stack.map(esc).join(", ") + '</dd></div>' +
       '</dl>' +

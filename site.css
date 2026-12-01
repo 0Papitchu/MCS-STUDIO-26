@@ -237,6 +237,19 @@ html[data-side="tech"] .svc span { font-family: var(--f-mono); font-size: 13px; 
 .t-grid { display: grid; gap: clamp(72px, 9vw, 140px); }
 .t-card { display: grid; grid-template-columns: 1fr 280px; gap: 32px; align-items: end; cursor: pointer; background: none; border: 0; padding: 0; text-align: left; }
 .t-card .shots { position: relative; perspective: 1400px; }
+.t-card.flip { grid-template-columns: 280px 1fr; }
+.t-card.flip .shots { order: 2; }
+.t-card.flip .phone { right: auto; left: -18px; }
+.t-more-head { display: flex; justify-content: space-between; align-items: baseline; border-bottom: 1px solid var(--line); padding-bottom: 16px; margin-bottom: -40px; }
+.t-more-head h3 { margin: 0; font-size: clamp(28px, 3vw, 44px); font-weight: 500; letter-spacing: -.03em; }
+.t-more-head span { font-family: var(--f-mono); font-size: 13px; color: var(--acc); }
+.t-more { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(48px, 5vw, 72px) clamp(24px, 3vw, 48px); }
+.t-card.compact { grid-template-columns: 1fr; gap: 36px; align-items: start; }
+.t-card.compact .phone { width: 20%; min-width: 70px; border-radius: 16px; border-width: 4px; right: -10px; bottom: -18px; }
+.t-card.compact .t-info h3 { font-size: 26px; }
+.t-card.compact .chips { display: none; }
+.side-tech .hero-media img { transition: opacity .45s ease, transform .6s var(--ease); }
+.side-tech .hero-media.swap img { opacity: 0; transform: scale(1.03); }
 .t-card:hover .browser { border-color: color-mix(in srgb, var(--acc) 45%, transparent); box-shadow: 0 40px 90px -30px rgba(0,0,0,.85), 0 0 60px -20px rgba(200,255,46,.35); }
 .phone { position: absolute; right: -18px; bottom: -24px; width: 22%; min-width: 92px; border-radius: 22px; overflow: hidden; border: 5px solid #1B1F24; background: #000; box-shadow: 0 24px 50px -16px rgba(0,0,0,.9); }
 .phone img { width: 100%; aspect-ratio: 600/1298; object-fit: cover; object-position: top; }
@@ -378,6 +391,8 @@ html[data-side="design"] .pp-steps b { font-family: var(--f-serif); font-style: 
 .pp-gal.portraits img { aspect-ratio: 768/1376; object-fit: cover; width: 100%; }
 .pp-gal figure { margin: 0; background: var(--bg-2); }
 .pp-gal .browser img { aspect-ratio: auto; }
+.pp-gal.wide { grid-template-columns: 1fr; }
+.pp-gal.wide img { width: 100%; height: auto; }
 .pp-gal .g-mob { max-width: 340px; margin: 0 auto; border-radius: 26px; overflow: hidden; border: 6px solid #1B1F24; }
 .pr-rv { opacity: 0; transform: translateY(40px); transition: opacity 1s var(--ease), transform 1.2s var(--ease); }
 .pr-rv.in { opacity: 1; transform: none; }
@@ -400,7 +415,10 @@ body.locked { overflow: hidden; }
 
 /* ─── Responsive ─── */
 @media (max-width: 1080px) {
-  .t-card { grid-template-columns: 1fr; gap: 44px; }
+  .t-card, .t-card.flip { grid-template-columns: minmax(0, 1fr); gap: 44px; }
+  .t-card > *, .t-more > * { min-width: 0; }
+  .t-card.flip .shots { order: 0; }
+  .t-card.flip .phone { left: auto; right: -18px; }
   .svc, .method { grid-template-columns: 1fr 1fr; }
   .svc li:nth-child(3) { padding-left: 0; border-left: 0; }
   .pp-meta { grid-template-columns: 1fr 1fr; }
@@ -422,12 +440,14 @@ body.locked { overflow: hidden; }
   .d-card .ph { height: 62svh; }
   .duo, .contact-grid { grid-template-columns: 1fr; }
   .pp-gal.posters { grid-template-columns: 1fr 1fr; }
+  .t-more { grid-template-columns: 1fr; }
+  .t-more-head { margin-bottom: 0; }
   .pp-sec { grid-template-columns: 1fr; gap: 16px; }
   .idx thead { display: none; }
   .idx, .idx tbody, .idx tr, .idx td { display: block; }
-  .idx tr { padding: 18px 0; border-bottom: 1px solid var(--line); display: grid; grid-template-columns: 1fr auto; gap: 6px 12px; }
+  .idx tr { padding: 18px 0; border-bottom: 1px solid var(--line); display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 6px 12px; }
   .idx td { padding: 0 !important; border: 0; }
-  .idx .nm { white-space: normal; }
+  .idx .nm, .idx .tg { white-space: normal; }
   .idx .wh { grid-column: 1 / -1; min-width: 0; }
   .idx .yr { grid-column: 2; grid-row: 1; }
   .idx td:last-child { grid-column: 2; grid-row: 3; text-align: right; }

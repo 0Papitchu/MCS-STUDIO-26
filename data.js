@@ -182,7 +182,7 @@ window.MCS = {
       gallery: ["img/tech/saniform-1.webp", "img/tech/saniform-2.webp", "img/tech/saniform-3.webp", "img/tech/saniform-4.webp", "videos/long/saniform-presentation.mp4", "videos/long/saniform-demo.mp4", "videos/vertical/saniform-vertical.mp4"]
     },
     {
-      id: "skillbar", side: "tech", title: "SkillBar", sub: "Skills IA au clavier", year: "2026", url: "https://skillbar-app.vercel.app",
+      id: "skillbar", side: "tech", title: "SkillBar", sub: "Skills IA au clavier", year: "2026", url: "https://skillbar-app.vercel.app", producthunt: "https://www.producthunt.com/products/skillbar",
       type: "Produit IA · Site et application",
       role: "Conception produit, design, développement",
       desc: "Une marketplace de « skills » IA : on décrit un outil, on le forge, on le teste et on le déploie depuis le clavier.",

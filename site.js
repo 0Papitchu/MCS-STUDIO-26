@@ -358,6 +358,7 @@
         '<div><dt>Rôle</dt><dd>' + esc(p.role) + '</dd></div>' +
         (p.year ? '<div><dt>Année</dt><dd>' + p.year + '</dd></div>' : "") +
         (p.url ? '<div><dt>En ligne</dt><dd><a href="' + esc(p.url) + '" target="_blank" rel="noopener" data-cursor="Ouvrir">' + esc(p.url.replace(/^https?:\/\//, "")) + ' ↗</a></dd></div>' : "") +
+        (p.producthunt ? '<div><dt>Lancement</dt><dd><a href="' + esc(p.producthunt) + '" target="_blank" rel="noopener" data-cursor="Ouvrir">Product Hunt ↗</a></dd></div>' : "") +
         '<div><dt>Discipline</dt><dd>' + esc(p.type) + '</dd></div>' +
         '<div><dt>Outils</dt><dd>' + p.stack.map(esc).join(", ") + '</dd></div>' +
       '</dl>' +

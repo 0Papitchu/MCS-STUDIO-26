@@ -3,11 +3,11 @@
 > Portfolio de Maison Carole Studio (Paris), en deux parties. Tech-IA : Raphael Andrade Silva (« Papitch ») conçoit et développe seul des sites e-commerce, des applications SaaS et des outils d’intelligence artificielle. Design : campagnes, collections et direction artistique mode du studio.
 
 Compétences principales : React, Vite, Tailwind, TypeScript, Gemini, Vercel, Motion, Node, SQLite, Docker. IA : Gemini, API Claude, modèles locaux (Ollama).
-Contact : hello@maisoncarole.studio · LinkedIn : https://www.linkedin.com/in/rapha%C3%ABl-andrade-silva-99b1aa227/ · Malt : https://www.malt.fr/profile/raphaelandradesilva · GitHub : https://github.com/0Papitchu
+Contact : hello@maisoncarole.studio · LinkedIn : https://www.linkedin.com/in/rapha%C3%ABl-andrade-silva-99b1aa227/ · Malt : https://www.malt.fr/profile/raphaelandradesilva · Product Hunt : https://www.producthunt.com/@raphael_andrade_silva · GitHub : https://github.com/0Papitchu
 
 ## Tech-IA
 - [SaniForm · SaaS pour instituts de formation](https://www.mc-design-studio.com/projets/saniform): Un logiciel SaaS pour les instituts de formation sanitaire et sociale (IFSI, IFAS) : élèves, présences, notes, facturation et exports comptables.
-- [SkillBar · Skills IA au clavier](https://www.mc-design-studio.com/projets/skillbar): Une marketplace de « skills » IA : on décrit un outil, on le forge, on le teste et on le déploie depuis le clavier. En ligne : https://skillbar-app.vercel.app
+- [SkillBar · Skills IA au clavier](https://www.mc-design-studio.com/projets/skillbar): Une marketplace de « skills » IA : on décrit un outil, on le forge, on le teste et on le déploie depuis le clavier. En ligne : https://skillbar-app.vercel.app Lancé sur Product Hunt : https://www.producthunt.com/products/skillbar
 - [Maison Carole · Défilé interactif](https://www.mc-design-studio.com/projets/runway): Un défilé de mode qu’on peut acheter.
 - [Maison Carole · Lookbook e-commerce](https://www.mc-design-studio.com/projets/lookbook): Le lookbook de la collection en site : hero plein écran, sections éditoriales et index filtrable de tous les looks.
 - [Knowly · Apprendre partout](https://www.mc-design-studio.com/projets/knowly): Une plateforme d’apprentissage gamifiée pour l’IA, le code et l’anglais, en version web et en application mobile.

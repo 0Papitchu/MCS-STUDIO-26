@@ -28,6 +28,7 @@ const PERSON = {
   instagram: "https://instagram.com/papi.studioo",
   linkedin: "https://www.linkedin.com/in/rapha%C3%ABl-andrade-silva-99b1aa227/",
   malt: "https://www.malt.fr/profile/raphaelandradesilva",
+  producthunt: "https://www.producthunt.com/@raphael_andrade_silva",
   email: "hello@maisoncarole.studio",
 };
 
@@ -59,7 +60,7 @@ const FAQ = [
   ["Quels types de projets réalise-t-il ?",
    "Des sites e-commerce (Maestro Paris, Aura, défilé interactif Maison Carole), des applications SaaS (SaniForm), des produits IA (SkillBar, TechPack.AI, Knowly) et des outils d’automatisation (RestoRadar, GBPBot)."],
   ["Comment le contacter ?",
-   `Par email à ${PERSON.email}, sur LinkedIn (Raphael Andrade Silva), sur Malt (malt.fr/profile/raphaelandradesilva) ou via GitHub (github.com/0Papitchu). Le formulaire de brief en bas de page prépare un email.`],
+   `Par email à ${PERSON.email}, sur LinkedIn (Raphael Andrade Silva), sur Malt (malt.fr/profile/raphaelandradesilva), sur Product Hunt (@raphael_andrade_silva) ou via GitHub (github.com/0Papitchu). Le formulaire de brief en bas de page prépare un email.`],
 ];
 
 // ─── JSON-LD ───
@@ -75,7 +76,7 @@ const work = (p) => ({
   ...(p.year ? { dateCreated: p.year } : {}),
   keywords: p.stack.join(", "),
   creator: { "@id": personId },
-  ...(p.url ? { sameAs: p.url, applicationCategory: "WebApplication", operatingSystem: "Web" } : {}),
+  ...(p.url ? { sameAs: [p.url, p.producthunt].filter(Boolean), applicationCategory: "WebApplication", operatingSystem: "Web" } : {}),
   ...(p.video ? { video: { "@type": "VideoObject", name: "Vidéo de " + name(p), contentUrl: abs(p.video), thumbnailUrl: abs(p.poster || p.cover), uploadDate: TODAY, description: p.desc } } : {}),
 });
 const graph = {
@@ -88,7 +89,7 @@ const graph = {
       url: SITE + "/#tech", email: "mailto:" + PERSON.email,
       address: { "@type": "PostalAddress", addressLocality: "Paris", addressCountry: "FR" },
       worksFor: { "@id": orgId }, knowsAbout: skills.concat(["Intelligence artificielle", "Design d’interface", "E-commerce", "SaaS"]),
-      sameAs: [PERSON.github, PERSON.instagram, PERSON.linkedin, PERSON.malt].filter(Boolean),
+      sameAs: [PERSON.github, PERSON.instagram, PERSON.linkedin, PERSON.malt, PERSON.producthunt].filter(Boolean),
     },
     {
       "@type": "Organization", "@id": orgId, name: "Maison Carole Studio", alternateName: "MCS Studio", url: SITE + "/", email: PERSON.email,
@@ -198,6 +199,7 @@ footer{margin-top:64px;border-top:1px solid var(--line);padding-top:20px;font-si
 <div><dt>Outils</dt><dd>${esc(p.stack.join(", "))}</dd></div>
 ${p.year ? `<div><dt>Année</dt><dd>${p.year}</dd></div>` : ""}
 ${p.url ? `<div><dt>En ligne</dt><dd><a href="${esc(p.url)}" rel="noopener">${esc(p.url.replace(/^https?:\/\//, ""))}</a></dd></div>` : ""}
+${p.producthunt ? `<div><dt>Lancement</dt><dd><a href="${esc(p.producthunt)}" rel="noopener">Product Hunt</a></dd></div>` : ""}
 </dl>
 <h2>Contexte</h2>
 <p>${esc(p.context)}</p>
@@ -211,7 +213,7 @@ ${gallery}
 </div>
 </article>
 <p><a class="cta" href="${nx.id}">Projet suivant : ${esc(name(nx))} →</a></p>
-<footer>MCS Studio, Paris · <a href="mailto:${PERSON.email}">${PERSON.email}</a> · <a href="${PERSON.linkedin}" rel="noopener">LinkedIn</a> · <a href="${PERSON.malt}" rel="noopener">Malt</a> · <a href="${PERSON.github}" rel="noopener">GitHub</a></footer>
+<footer>MCS Studio, Paris · <a href="mailto:${PERSON.email}">${PERSON.email}</a> · <a href="${PERSON.linkedin}" rel="noopener">LinkedIn</a> · <a href="${PERSON.malt}" rel="noopener">Malt</a> · <a href="${PERSON.producthunt}" rel="noopener">Product Hunt</a> · <a href="${PERSON.github}" rel="noopener">GitHub</a></footer>
 </main>
 </body>
 </html>
@@ -220,13 +222,13 @@ ${gallery}
 });
 
 // ─── llms.txt / llms-full.txt ───
-const line = (p) => `- [${name(p)}](${pageUrl(p)}): ${first(p.desc)}${p.url ? " En ligne : " + p.url : ""}`;
+const line = (p) => `- [${name(p)}](${pageUrl(p)}): ${first(p.desc)}${p.url ? " En ligne : " + p.url : ""}${p.producthunt ? " Lancé sur Product Hunt : " + p.producthunt : ""}`;
 const llms = `# MCS Studio — ${PERSON.name}
 
 > Portfolio de Maison Carole Studio (Paris), en deux parties. Tech-IA : ${PERSON.name} (« ${PERSON.alias} ») conçoit et développe seul des sites e-commerce, des applications SaaS et des outils d’intelligence artificielle. Design : campagnes, collections et direction artistique mode du studio.
 
 Compétences principales : ${topSkills.join(", ")}. IA : Gemini, API Claude, modèles locaux (Ollama).
-Contact : ${PERSON.email} · LinkedIn : ${PERSON.linkedin} · Malt : ${PERSON.malt} · GitHub : ${PERSON.github}
+Contact : ${PERSON.email} · LinkedIn : ${PERSON.linkedin} · Malt : ${PERSON.malt} · Product Hunt : ${PERSON.producthunt} · GitHub : ${PERSON.github}
 
 ## Tech-IA
 ${tech.map(line).join("\n")}
@@ -244,14 +246,14 @@ ${design.map(line).join("\n")}
 const full = `# MCS Studio — texte complet du portfolio
 
 Auteur de la partie Tech-IA : ${PERSON.name} (${PERSON.alias}), ${PERSON.job}, Paris.
-Site : ${SITE}/ · Contact : ${PERSON.email} · LinkedIn : ${PERSON.linkedin} · Malt : ${PERSON.malt} · GitHub : ${PERSON.github}
+Site : ${SITE}/ · Contact : ${PERSON.email} · LinkedIn : ${PERSON.linkedin} · Malt : ${PERSON.malt} · Product Hunt : ${PERSON.producthunt} · GitHub : ${PERSON.github}
 Mis à jour le ${TODAY}.
 
 ## Questions fréquentes
 ${FAQ.map(([q, a]) => `### ${q}\n${a}`).join("\n\n")}
 
 ${P.map((p) => `## ${name(p)}
-URL : ${pageUrl(p)}${p.url ? "\nEn ligne : " + p.url : ""}
+URL : ${pageUrl(p)}${p.url ? "\nEn ligne : " + p.url : ""}${p.producthunt ? "\nProduct Hunt : " + p.producthunt : ""}
 Partie : ${p.side === "tech" ? "Tech-IA" : "Design"} · Type : ${p.type}${p.year ? " · Année : " + p.year : ""}
 Rôle : ${p.role}
 Outils : ${p.stack.join(", ")}

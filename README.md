@@ -18,4 +18,4 @@ Ajouter `video: "videos/<nom>.mp4"` à un projet de `data.js` : la carte et la p
 Vidéos en place : `videos/<id>.mp4` (16:9, 12 s) + poster `.jpg`, `videos/vertical/` (9:16, dans la galerie des pages projet), `videos/long/` (présentation et démo SaniForm).
 
 ## GEO (référencement dans les moteurs IA)
-Après toute modification de `data.js`, lancer `SITE=https://<domaine> node tools/geo-build.js`. Le script régénère les pages statiques `projets/<id>.html`, `llms.txt`, `llms-full.txt`, `robots.txt`, `sitemap.xml`, ainsi que le JSON-LD (Person, ProfilePage, projets, FAQ), l'index et la FAQ pré-rendus dans `index.html`. À compléter : l'URL LinkedIn (`PERSON.linkedin` dans le script) et le domaine définitif (`SITE`).
+Après toute modification de `data.js`, lancer `SITE=https://www.mc-design-studio.com node tools/geo-build.js`. Le script régénère les pages statiques `projets/<id>.html`, `llms.txt`, `llms-full.txt`, `robots.txt`, `sitemap.xml`, ainsi que le JSON-LD (Person, ProfilePage, projets, FAQ), l'index et la FAQ pré-rendus dans `index.html`. À compléter : l'URL LinkedIn (`PERSON.linkedin` dans le script) et le domaine définitif (`SITE`).

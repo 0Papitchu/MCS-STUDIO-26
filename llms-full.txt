@@ -1,8 +1,8 @@
 # MCS Studio — texte complet du portfolio
 
 Auteur de la partie Tech-IA : Raphael Andrade Silva (Papitch), Designer et développeur web, apps SaaS et outils IA, Paris.
-Site : https://mcs-studio-26.vercel.app/ · Contact : hello@maisoncarole.studio · GitHub : https://github.com/0Papitchu
-Mis à jour le 2026-12-01.
+Site : https://www.mc-design-studio.com/ · Contact : hello@maisoncarole.studio · GitHub : https://github.com/0Papitchu
+Mis à jour le 2026-12-02.
 
 ## Questions fréquentes
 ### Qui conçoit et développe les projets Tech-IA de MCS Studio ?
@@ -21,7 +21,7 @@ Des sites e-commerce (Maestro Paris, Aura, défilé interactif Maison Carole), d
 Par email à hello@maisoncarole.studio, ou via GitHub (github.com/0Papitchu). Le formulaire de brief en bas de page prépare un email.
 
 ## Maison Carole · Campagne SS26
-URL : https://mcs-studio-26.vercel.app/projets/ss26
+URL : https://www.mc-design-studio.com/projets/ss26
 Partie : Design · Type : Direction artistique · Print · Images IA · Année : 2026
 Rôle : Direction artistique, concept, mise en page, textes, images IA
 Outils : Direction artistique, Mise en page, Génération d’images IA
@@ -37,7 +37,7 @@ Maison Carole est une marque parisienne qui mêle l’héritage du sportswear et
 Livrables : Série d’affiches, Accroches FR / EN, Système typographique, Déclinaisons réseaux sociaux.
 
 ## Maison Carole · La collection
-URL : https://mcs-studio-26.vercel.app/projets/collection
+URL : https://www.mc-design-studio.com/projets/collection
 Partie : Design · Type : Shooting mode · Casting IA · Stylisme · Année : 2026
 Rôle : Stylisme, casting IA, direction photo, retouche
 Outils : Stylisme, Casting IA, Retouche
@@ -53,7 +53,7 @@ La collection devait exister en images avant d’exister en boutique. Ces silhou
 Livrables : 27 silhouettes en pied, Fond studio homogène, Images prêtes pour le web et le défilé.
 
 ## Maison Carole · Lookbook éditorial
-URL : https://mcs-studio-26.vercel.app/projets/editorial
+URL : https://www.mc-design-studio.com/projets/editorial
 Partie : Design · Type : Direction artistique · Éditorial · Année : 2026
 Rôle : Direction artistique, typographie, mise en page
 Outils : Direction artistique, Typographie, Éditorial
@@ -69,7 +69,7 @@ Après les images, il fallait un récit. Le lookbook éditorial raconte la colle
 Livrables : Mise en page éditoriale, Index des looks par famille, Version site.
 
 ## South Side · Paris XVe
-URL : https://mcs-studio-26.vercel.app/projets/southside
+URL : https://www.mc-design-studio.com/projets/southside
 Partie : Design · Type : Design textile · Collection streetwear
 Rôle : Design textile, typographie, mises en scène produit
 Outils : Design textile, Typographie, IA générative
@@ -85,7 +85,7 @@ South Side raconte un quartier : le XVe arrondissement, vu à travers le vestiai
 Livrables : Lettrage de collection, Graphismes t-shirt et veste, Trois planches produit.
 
 ## Maison Carole · Sacs 2026
-URL : https://mcs-studio-26.vercel.app/projets/bags
+URL : https://www.mc-design-studio.com/projets/bags
 Partie : Design · Type : Design produit · Rendus IA · Année : 2026
 Rôle : Design produit, motifs, rendus
 Outils : Design produit, IA générative
@@ -101,7 +101,7 @@ La rose brodée des vestes devait passer sur un nouvel objet. Le sac de voyage e
 Livrables : Design de sac, Rendus produit, Vidéos de rotation.
 
 ## Maison Carole · Capsule ski
-URL : https://mcs-studio-26.vercel.app/projets/ski
+URL : https://www.mc-design-studio.com/projets/ski
 Partie : Design · Type : Design textile · Capsule
 Rôle : Design textile, fiche produit, direction artistique
 Outils : Design textile, Vidéo
@@ -117,7 +117,7 @@ Maison Carole voulait une capsule pour l’hiver, entre vestiaire de montagne et
 Livrables : Ensemble de ski, Bomber, Fiche produit, Films de campagne.
 
 ## Type of Print · Vestes de survêtement
-URL : https://mcs-studio-26.vercel.app/projets/tracksuit
+URL : https://www.mc-design-studio.com/projets/tracksuit
 Partie : Design · Type : Design textile · Imprimés
 Rôle : Design textile, motifs, recherche d’imprimés
 Outils : Design textile
@@ -133,7 +133,7 @@ La veste de survêtement est la pièce signature de Maison Carole. Cette étude 
 Livrables : Étude d’imprimés, Variantes couleur.
 
 ## Maison Carole · Hoodies
-URL : https://mcs-studio-26.vercel.app/projets/hoodie
+URL : https://www.mc-design-studio.com/projets/hoodie
 Partie : Design · Type : Design textile · Graphismes
 Rôle : Design textile, graphismes
 Outils : Design textile
@@ -149,7 +149,7 @@ Le hoodie est la pièce la plus portée d’une marque streetwear. Il fallait de
 Livrables : Graphismes hoodie, Maquettes face et dos.
 
 ## Maison Carole · Fiches produit
-URL : https://mcs-studio-26.vercel.app/projets/fiches
+URL : https://www.mc-design-studio.com/projets/fiches
 Partie : Design · Type : Direction artistique · Print
 Rôle : Mise en page, direction artistique
 Outils : Mise en page, Illustration
@@ -165,7 +165,7 @@ Chaque pièce devait avoir une fiche à la fois belle et utile, pour la boutique
 Livrables : Gabarit de fiche produit, Fiches vestes.
 
 ## Tech packs · Fiches techniques
-URL : https://mcs-studio-26.vercel.app/projets/techpacks
+URL : https://www.mc-design-studio.com/projets/techpacks
 Partie : Design · Type : Développement produit
 Rôle : Fiches techniques vêtement
 Outils : Tech pack, Développement produit
@@ -181,7 +181,7 @@ Entre le dessin et la pièce finie, il y a le tech pack. C’est le document que
 Livrables : Tech pack complet, Hoodie et sweatpants.
 
 ## SaniForm · SaaS pour instituts de formation
-URL : https://mcs-studio-26.vercel.app/projets/saniform
+URL : https://www.mc-design-studio.com/projets/saniform
 Partie : Tech-IA · Type : Application SaaS · Gestion · Année : 2026
 Rôle : Conception produit, design d’interface, développement
 Outils : React, TypeScript, Node, SQLite, Docker, Gemini
@@ -197,7 +197,7 @@ Les instituts de formation paramédicale gèrent des centaines d’élèves, des
 Livrables : Application multi-établissements, Tableau de bord, Facturation, Site de présentation.
 
 ## SkillBar · Skills IA au clavier
-URL : https://mcs-studio-26.vercel.app/projets/skillbar
+URL : https://www.mc-design-studio.com/projets/skillbar
 En ligne : https://skillbar-app.vercel.app
 Partie : Tech-IA · Type : Produit IA · Site et application · Année : 2026
 Rôle : Conception produit, design, développement
@@ -214,7 +214,7 @@ Les assistants IA restent coincés dans la conversation. SkillBar part d’une a
 Livrables : Site de lancement, Barre de commande, Page de prix, Version mobile.
 
 ## Maison Carole · Défilé interactif
-URL : https://mcs-studio-26.vercel.app/projets/runway
+URL : https://www.mc-design-studio.com/projets/runway
 Partie : Tech-IA · Type : Site e-commerce · Interaction · Année : 2026
 Rôle : Design d’interface et développement front
 Outils : React 19, Vite, Tailwind CSS 4, Motion, Web Audio
@@ -230,7 +230,7 @@ Sur un site mode classique, le client passe d’une grille de produits à une au
 Livrables : Défilé de 10 looks, 22 fiches produit, Panier et favoris, Version mobile.
 
 ## Maison Carole · Lookbook e-commerce
-URL : https://mcs-studio-26.vercel.app/projets/lookbook
+URL : https://www.mc-design-studio.com/projets/lookbook
 Partie : Tech-IA · Type : Site éditorial · E-commerce · Année : 2026
 Rôle : Design d’interface et développement front
 Outils : React 19, Vite, Tailwind CSS 4, Motion
@@ -246,7 +246,7 @@ Le lookbook papier devait devenir une boutique sans perdre son côté magazine. 
 Livrables : Site éditorial, Index filtrable, Fiches pièces, Version mobile.
 
 ## Knowly · Apprendre partout
-URL : https://mcs-studio-26.vercel.app/projets/knowly
+URL : https://www.mc-design-studio.com/projets/knowly
 Partie : Tech-IA · Type : Plateforme d’apprentissage · Web et mobile · Année : 2026
 Rôle : Design d’interface, développement web et mobile
 Outils : React, Vite, Tailwind, shadcn/ui, Expo, Express
@@ -262,7 +262,7 @@ Apprendre l’IA, le code ou l’anglais demande de la régularité. Knowly déc
 Livrables : Site web, Application mobile, Pages cours et tarifs.
 
 ## Aura · Quiet living
-URL : https://mcs-studio-26.vercel.app/projets/aura
+URL : https://www.mc-design-studio.com/projets/aura
 Partie : Tech-IA · Type : Site e-commerce · Concierge IA · Année : 2026
 Rôle : Design d’interface et développement front
 Outils : React, TypeScript, Vite, Gemini
@@ -278,7 +278,7 @@ Aura vend de la technologie qui se fait oublier : lampes, enceintes, tablettes e
 Livrables : Site e-commerce, Journal éditorial, Concierge IA, Version mobile.
 
 ## Maestro Paris · E-commerce streetwear
-URL : https://mcs-studio-26.vercel.app/projets/maestro
+URL : https://www.mc-design-studio.com/projets/maestro
 En ligne : https://maestro-paris-pz4u.vercel.app
 Partie : Tech-IA · Type : Site e-commerce · Mode · Année : 2026
 Rôle : Design d’interface et développement
@@ -295,7 +295,7 @@ Maestro Paris mélange culture urbaine parisienne et vêtements techniques de mo
 Livrables : Site e-commerce, Pages collections, Version mobile, Mise en ligne.
 
 ## TechPack.AI · Tech packs générés par IA
-URL : https://mcs-studio-26.vercel.app/projets/techpack-ai
+URL : https://www.mc-design-studio.com/projets/techpack-ai
 Partie : Tech-IA · Type : Outil IA · Mode · Année : 2026
 Rôle : Conception produit et développement
 Outils : React, Vite, Gemini
@@ -311,7 +311,7 @@ Faire un tech pack prend des heures et demande un savoir technique. TechPack.AI 
 Livrables : Outil web, Génération par IA, Version mobile.
 
 ## AI Fashion · Neural Studio
-URL : https://mcs-studio-26.vercel.app/projets/neural
+URL : https://www.mc-design-studio.com/projets/neural
 Partie : Tech-IA · Type : Site immersif · 3D · Année : 2025
 Rôle : Design et développement
 Outils : React, Three.js, GSAP, Framer Motion, Vite
@@ -327,7 +327,7 @@ Le studio voulait un site qui se vit plus qu’il ne se lit : une entrée en 3D,
 Livrables : Site immersif, Scène 3D, Version mobile.
 
 ## FASH AI · Studio créatif IA
-URL : https://mcs-studio-26.vercel.app/projets/fashai
+URL : https://www.mc-design-studio.com/projets/fashai
 Partie : Tech-IA · Type : Site vitrine · Portfolio · Année : 2025
 Rôle : Design et développement
 Outils : React, TypeScript, Vite, Tailwind

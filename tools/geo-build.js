@@ -10,7 +10,7 @@
 const fs = require("fs");
 const path = require("path");
 const ROOT = path.join(__dirname, "..");
-const SITE = (process.env.SITE || "https://mcs-studio-26.vercel.app").replace(/\/$/, "");
+const SITE = (process.env.SITE || "https://www.mc-design-studio.com").replace(/\/$/, "");
 const TODAY = new Date().toISOString().slice(0, 10);
 
 global.window = {};

@@ -40,4 +40,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://mcs-studio-26.vercel.app/sitemap.xml
+Sitemap: https://www.mc-design-studio.com/sitemap.xml

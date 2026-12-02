@@ -27,6 +27,7 @@ const PERSON = {
   github: "https://github.com/0Papitchu",
   instagram: "https://instagram.com/papi.studioo",
   linkedin: "https://www.linkedin.com/in/rapha%C3%ABl-andrade-silva-99b1aa227/",
+  malt: "https://www.malt.fr/profile/raphaelandradesilva",
   email: "hello@maisoncarole.studio",
 };
 
@@ -58,7 +59,7 @@ const FAQ = [
   ["Quels types de projets réalise-t-il ?",
    "Des sites e-commerce (Maestro Paris, Aura, défilé interactif Maison Carole), des applications SaaS (SaniForm), des produits IA (SkillBar, TechPack.AI, Knowly) et des outils d’automatisation (RestoRadar, GBPBot)."],
   ["Comment le contacter ?",
-   `Par email à ${PERSON.email}, sur LinkedIn (Raphael Andrade Silva) ou via GitHub (github.com/0Papitchu). Le formulaire de brief en bas de page prépare un email.`],
+   `Par email à ${PERSON.email}, sur LinkedIn (Raphael Andrade Silva), sur Malt (malt.fr/profile/raphaelandradesilva) ou via GitHub (github.com/0Papitchu). Le formulaire de brief en bas de page prépare un email.`],
 ];
 
 // ─── JSON-LD ───
@@ -87,7 +88,7 @@ const graph = {
       url: SITE + "/#tech", email: "mailto:" + PERSON.email,
       address: { "@type": "PostalAddress", addressLocality: "Paris", addressCountry: "FR" },
       worksFor: { "@id": orgId }, knowsAbout: skills.concat(["Intelligence artificielle", "Design d’interface", "E-commerce", "SaaS"]),
-      sameAs: [PERSON.github, PERSON.instagram, PERSON.linkedin].filter(Boolean),
+      sameAs: [PERSON.github, PERSON.instagram, PERSON.linkedin, PERSON.malt].filter(Boolean),
     },
     {
       "@type": "Organization", "@id": orgId, name: "Maison Carole Studio", alternateName: "MCS Studio", url: SITE + "/", email: PERSON.email,
@@ -210,7 +211,7 @@ ${gallery}
 </div>
 </article>
 <p><a class="cta" href="${nx.id}">Projet suivant : ${esc(name(nx))} →</a></p>
-<footer>MCS Studio, Paris · <a href="mailto:${PERSON.email}">${PERSON.email}</a> · <a href="${PERSON.linkedin}" rel="noopener">LinkedIn</a> · <a href="${PERSON.github}" rel="noopener">GitHub</a></footer>
+<footer>MCS Studio, Paris · <a href="mailto:${PERSON.email}">${PERSON.email}</a> · <a href="${PERSON.linkedin}" rel="noopener">LinkedIn</a> · <a href="${PERSON.malt}" rel="noopener">Malt</a> · <a href="${PERSON.github}" rel="noopener">GitHub</a></footer>
 </main>
 </body>
 </html>
@@ -225,7 +226,7 @@ const llms = `# MCS Studio — ${PERSON.name}
 > Portfolio de Maison Carole Studio (Paris), en deux parties. Tech-IA : ${PERSON.name} (« ${PERSON.alias} ») conçoit et développe seul des sites e-commerce, des applications SaaS et des outils d’intelligence artificielle. Design : campagnes, collections et direction artistique mode du studio.
 
 Compétences principales : ${topSkills.join(", ")}. IA : Gemini, API Claude, modèles locaux (Ollama).
-Contact : ${PERSON.email} · LinkedIn : ${PERSON.linkedin} · GitHub : ${PERSON.github}
+Contact : ${PERSON.email} · LinkedIn : ${PERSON.linkedin} · Malt : ${PERSON.malt} · GitHub : ${PERSON.github}
 
 ## Tech-IA
 ${tech.map(line).join("\n")}
@@ -243,7 +244,7 @@ ${design.map(line).join("\n")}
 const full = `# MCS Studio — texte complet du portfolio
 
 Auteur de la partie Tech-IA : ${PERSON.name} (${PERSON.alias}), ${PERSON.job}, Paris.
-Site : ${SITE}/ · Contact : ${PERSON.email} · LinkedIn : ${PERSON.linkedin} · GitHub : ${PERSON.github}
+Site : ${SITE}/ · Contact : ${PERSON.email} · LinkedIn : ${PERSON.linkedin} · Malt : ${PERSON.malt} · GitHub : ${PERSON.github}
 Mis à jour le ${TODAY}.
 
 ## Questions fréquentes

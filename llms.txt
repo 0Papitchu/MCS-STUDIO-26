@@ -3,7 +3,7 @@
 > Portfolio de Maison Carole Studio (Paris), en deux parties. Tech-IA : Raphael Andrade Silva (« Papitch ») conçoit et développe seul des sites e-commerce, des applications SaaS et des outils d’intelligence artificielle. Design : campagnes, collections et direction artistique mode du studio.
 
 Compétences principales : React, Vite, Tailwind, TypeScript, Gemini, Vercel, Motion, Node, SQLite, Docker. IA : Gemini, API Claude, modèles locaux (Ollama).
-Contact : hello@maisoncarole.studio · GitHub : https://github.com/0Papitchu
+Contact : hello@maisoncarole.studio · LinkedIn : https://www.linkedin.com/in/rapha%C3%ABl-andrade-silva-99b1aa227/ · GitHub : https://github.com/0Papitchu
 
 ## Tech-IA
 - [SaniForm · SaaS pour instituts de formation](https://www.mc-design-studio.com/projets/saniform): Un logiciel SaaS pour les instituts de formation sanitaire et sociale (IFSI, IFAS) : élèves, présences, notes, facturation et exports comptables.

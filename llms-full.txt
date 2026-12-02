@@ -1,7 +1,7 @@
 # MCS Studio — texte complet du portfolio
 
 Auteur de la partie Tech-IA : Raphael Andrade Silva (Papitch), Designer et développeur web, apps SaaS et outils IA, Paris.
-Site : https://www.mc-design-studio.com/ · Contact : hello@maisoncarole.studio · GitHub : https://github.com/0Papitchu
+Site : https://www.mc-design-studio.com/ · Contact : hello@maisoncarole.studio · LinkedIn : https://www.linkedin.com/in/rapha%C3%ABl-andrade-silva-99b1aa227/ · GitHub : https://github.com/0Papitchu
 Mis à jour le 2026-12-02.
 
 ## Questions fréquentes
@@ -18,7 +18,7 @@ SaniForm, SkillBar, Aura, TechPack.AI, RestoRadar, Phantom, GAO — GEO Audit To
 Des sites e-commerce (Maestro Paris, Aura, défilé interactif Maison Carole), des applications SaaS (SaniForm), des produits IA (SkillBar, TechPack.AI, Knowly) et des outils d’automatisation (RestoRadar, GBPBot).
 
 ### Comment le contacter ?
-Par email à hello@maisoncarole.studio, ou via GitHub (github.com/0Papitchu). Le formulaire de brief en bas de page prépare un email.
+Par email à hello@maisoncarole.studio, sur LinkedIn (Raphael Andrade Silva) ou via GitHub (github.com/0Papitchu). Le formulaire de brief en bas de page prépare un email.
 
 ## Maison Carole · Campagne SS26
 URL : https://www.mc-design-studio.com/projets/ss26

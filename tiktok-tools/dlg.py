@@ -132,6 +132,7 @@ cbg = cbg.resize((1140, 2040))
 PROOF = {}
 for p in ['pr0_b', 'pr4_b', 'pr5_b', 'pr6_b', 'pr7_b', 'pr8_b']:
     im = Image.open(G + p + '.png').convert('RGB')
+    im = im.crop((0, 18, im.width, im.height))
     w = 936; im = im.resize((w, round(im.height * w / im.width)), Image.LANCZOS)
     pad = 26; cw, chh = w + 2 * pad, im.height + 2 * pad + 52
     card = Image.new('RGBA', (cw + 60, chh + 60), (0, 0, 0, 0))
@@ -312,7 +313,7 @@ def frame(fi):
         u = (t - c + 0.1) / 0.24
         if 0 <= u <= 1:
             x = -320 + (W + 640) * ease(u)
-            ImageDraw.Draw(base).polygon([(x - 120, 0), (x + 120, 0), (x + 20, H), (x - 220, H)], fill=CHERRY + (255,))
+            ImageDraw.Draw(base).polygon([(x - 70, 0), (x + 70, 0), (x - 30, H), (x - 170, H)], fill=CHERRY + (255,))
     a = np.asarray(base.convert('RGB')).astype(np.int16) + GRAIN
     return np.clip(a, 0, 255).astype(np.uint8)
 

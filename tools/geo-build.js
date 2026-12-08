@@ -23,7 +23,11 @@ const design = P.filter((p) => p.side === "design");
 const PERSON = {
   name: "Raphael Andrade Silva",
   alias: "Papitch",
-  job: "Designer et développeur web, apps SaaS et outils IA",
+  job: "Creative Technologist & AI Product Developer",
+  // Ligne de positionnement unique : identique sur le site, LinkedIn, Malt et Claude Partners
+  tagline: "Creative Technologist & AI Product Developer à Paris : je conçois et je code des produits IA, de la mode (Fashion Tech) aux outils métier (agents IA, SaaS, automatisation).",
+  keywords: ["Creative Technologist Paris", "AI Product Developer", "Fashion Tech Paris", "Développeur IA Paris", "Agents IA et automatisation métier", "IA générative et workflows multimodaux", "Design d’interface (UI/UX)", "Direction artistique mode", "GEO (référencement dans les IA)"],
+  repo: "https://github.com/0Papitchu/MCS-STUDIO-26",
   github: "https://github.com/0Papitchu",
   instagram: "https://instagram.com/papi.studioo",
   linkedin: "https://www.linkedin.com/in/rapha%C3%ABl-andrade-silva-99b1aa227/",
@@ -51,8 +55,14 @@ const aiProjects = [
 ];
 
 const FAQ = [
+  [`Qui est ${PERSON.name} ?`,
+   `${PERSON.name} (${PERSON.alias}) est Creative Technologist et AI Product Developer, basé à Paris. Il conçoit et code des produits IA, de la mode (Fashion Tech) aux outils métier : agents IA, applications SaaS, automatisation. Il co-fonde Maison Carole Studio, où il signe aussi le design mode (campagnes, collections, tech packs).`],
   ["Qui conçoit et développe les projets Tech-IA de MCS Studio ?",
    `${PERSON.name} (${PERSON.alias}), basé à Paris. Il conçoit et développe lui-même les sites, les applications SaaS et les outils IA du studio, du premier écran à la mise en ligne.`],
+  ["Quel designer mode développe aussi des outils IA à Paris ?",
+   `${PERSON.name}, Creative Technologist à Paris, réunit les deux : il crée les collections et campagnes de Maison Carole et développe les outils IA qui servent la mode, comme TechPack.AI (tech packs générés par IA), le défilé interactif achetable Maison Carole et le site 3D AI Fashion Neural Studio.`],
+  ["Développe-t-il des agents IA et des automatisations métier ?",
+   `Oui. Issu de la comptabilité et de la finance, il construit des agents IA et des automatisations pour les métiers : SaniForm (SaaS de gestion et d’exports comptables pour instituts de formation), RestoRadar (prospection avec Gemini), Phantom (agent piloté par la vision et la voix), GAO (mesure de la visibilité d’une marque dans les réponses des IA) et SkillBar (marketplace de skills IA, lancée sur Product Hunt).`],
   ["Avec quelles technologies travaille-t-il ?",
    `Principalement ${topSkills.slice(0, -1).join(", ")} et ${topSkills[topSkills.length - 1]}. Les modèles d’IA utilisés dans les projets sont Gemini, l’API Claude et des modèles locaux via Ollama.`],
   ["Quels projets d’intelligence artificielle a-t-il réalisés ?",
@@ -61,6 +71,8 @@ const FAQ = [
    "Des sites e-commerce (Maestro Paris, Aura, défilé interactif Maison Carole), des applications SaaS (SaniForm), des produits IA (SkillBar, TechPack.AI, Knowly) et des outils d’automatisation (RestoRadar, GBPBot)."],
   ["Comment le contacter ?",
    `Par email à ${PERSON.email}, sur LinkedIn (Raphael Andrade Silva), sur Malt (malt.fr/profile/raphaelandradesilva), sur Product Hunt (@raphael_andrade_silva) ou via GitHub (github.com/0Papitchu). Le formulaire de brief en bas de page prépare un email.`],
+  ["Est-il disponible en freelance ou pour un poste ?",
+   `Oui, en freelance (profil Malt) comme en poste, à Paris, en hybride ou à distance, sur des missions de développement de produits IA, d’agents IA, de Fashion Tech et de creative technology.`],
 ];
 
 // ─── JSON-LD ───
@@ -83,12 +95,17 @@ const graph = {
   "@context": "https://schema.org",
   "@graph": [
     { "@type": "WebSite", "@id": SITE + "/#site", url: SITE + "/", name: "MCS Studio", inLanguage: "fr-FR", publisher: { "@id": orgId } },
-    { "@type": "ProfilePage", "@id": SITE + "/#profile", url: SITE + "/", name: "MCS Studio — portfolio de " + PERSON.name, mainEntity: { "@id": personId }, isPartOf: { "@id": SITE + "/#site" }, dateModified: TODAY },
+    { "@type": "ProfilePage", "@id": SITE + "/#profile", url: SITE + "/", name: PERSON.name + " — " + PERSON.job + ", Paris", description: PERSON.tagline, mainEntity: { "@id": personId }, isPartOf: { "@id": SITE + "/#site" }, dateModified: TODAY },
     {
-      "@type": "Person", "@id": personId, name: PERSON.name, alternateName: PERSON.alias, jobTitle: PERSON.job,
-      url: SITE + "/#tech", email: "mailto:" + PERSON.email,
+      "@type": "Person", "@id": personId, name: PERSON.name, alternateName: PERSON.alias, jobTitle: PERSON.job, description: PERSON.tagline,
+      hasOccupation: [
+        { "@type": "Occupation", name: "Creative Technologist", occupationLocation: { "@type": "City", name: "Paris" } },
+        { "@type": "Occupation", name: "AI Product Developer", occupationLocation: { "@type": "City", name: "Paris" } },
+      ],
+      knowsLanguage: ["fr", "pt", "en"],
+      url: SITE + "/", email: "mailto:" + PERSON.email,
       address: { "@type": "PostalAddress", addressLocality: "Paris", addressCountry: "FR" },
-      worksFor: { "@id": orgId }, knowsAbout: skills.concat(["Intelligence artificielle", "Design d’interface", "E-commerce", "SaaS"]),
+      worksFor: { "@id": orgId }, knowsAbout: ["Creative Technology", "AI Product Development", "Fashion Tech", "Agents IA", "Automatisation métier", "IA générative", "Workflows multimodaux", "MCP (Model Context Protocol)", "GEO (Generative Engine Optimization)", "Direction artistique mode", "Design d’interface", "E-commerce", "SaaS"].concat(skills),
       sameAs: [PERSON.github, PERSON.instagram, PERSON.linkedin, PERSON.malt, PERSON.producthunt].filter(Boolean),
     },
     {
@@ -127,7 +144,14 @@ html = inject(html, "LINKS", allLinks);
 html = html.replace(/<link rel="canonical"[^>]*>/, `<link rel="canonical" href="${SITE}/" />`)
            .replace(/<meta property="og:url"[^>]*>/, `<meta property="og:url" content="${SITE}/" />`)
            .replace(/<meta property="og:image" content="[^"]*"/, `<meta property="og:image" content="${SITE}/og.jpg"`)
-           .replace(/<meta name="twitter:image" content="[^"]*"/, `<meta name="twitter:image" content="${SITE}/og.jpg"`);
+           .replace(/<meta name="twitter:image" content="[^"]*"/, `<meta name="twitter:image" content="${SITE}/og.jpg"`)
+           .replace(/<title>[^<]*<\/title>/, `<title>${PERSON.name} — ${PERSON.job}, Paris · Fashion Tech & produits IA | MCS Studio</title>`)
+           .replace(/<meta name="description" content="[^"]*"/, `<meta name="description" content="${esc(PERSON.tagline)} Portfolio Design mode et Tech-IA de Maison Carole Studio."`)
+           .replace(/<meta name="keywords" content="[^"]*" \/>\n/, "")
+           .replace(/(<meta name="author"[^>]*>)/, `$1\n<meta name="keywords" content="${esc(PERSON.keywords.join(", "))}" />`)
+           .replace(/<meta property="og:title" content="[^"]*"/, `<meta property="og:title" content="${PERSON.name} — ${PERSON.job}, Paris"`)
+           .replace(/<meta name="twitter:title" content="[^"]*"/, `<meta name="twitter:title" content="${PERSON.name} — ${PERSON.job}, Paris"`)
+           .replace(/<meta property="og:description" content="[^"]*"/, `<meta property="og:description" content="${esc(PERSON.tagline)}"`);
 fs.writeFileSync(path.join(ROOT, "index.html"), html);
 
 // ─── pages projet statiques ───
@@ -195,7 +219,7 @@ footer{margin-top:64px;border-top:1px solid var(--line);padding-top:20px;font-si
 <p class="lede">${esc(p.desc)}</p>
 <dl>
 <div><dt>Rôle</dt><dd>${esc(p.role)}</dd></div>
-<div><dt>Réalisé par</dt><dd>${isTech ? esc(PERSON.name) + " (" + PERSON.alias + ")" : "Maison Carole Studio"}</dd></div>
+<div><dt>Réalisé par</dt><dd>${isTech ? esc(PERSON.name) + " (" + PERSON.alias + "), " + esc(PERSON.job) + ", Paris" : "Maison Carole Studio (" + esc(PERSON.name) + " et Maxime Semiao), Paris"}</dd></div>
 <div><dt>Outils</dt><dd>${esc(p.stack.join(", "))}</dd></div>
 ${p.year ? `<div><dt>Année</dt><dd>${p.year}</dd></div>` : ""}
 ${p.url ? `<div><dt>En ligne</dt><dd><a href="${esc(p.url)}" rel="noopener">${esc(p.url.replace(/^https?:\/\//, ""))}</a></dd></div>` : ""}
@@ -223,11 +247,15 @@ ${gallery}
 
 // ─── llms.txt / llms-full.txt ───
 const line = (p) => `- [${name(p)}](${pageUrl(p)}): ${first(p.desc)}${p.url ? " En ligne : " + p.url : ""}${p.producthunt ? " Lancé sur Product Hunt : " + p.producthunt : ""}`;
-const llms = `# MCS Studio — ${PERSON.name}
+const llms = `# ${PERSON.name} — ${PERSON.job}, Paris
 
-> Portfolio de Maison Carole Studio (Paris), en deux parties. Tech-IA : ${PERSON.name} (« ${PERSON.alias} ») conçoit et développe seul des sites e-commerce, des applications SaaS et des outils d’intelligence artificielle. Design : campagnes, collections et direction artistique mode du studio.
+> ${PERSON.tagline}
 
-Compétences principales : ${topSkills.join(", ")}. IA : Gemini, API Claude, modèles locaux (Ollama).
+Portfolio de Maison Carole Studio (Paris), en deux parties. Tech-IA : ${PERSON.name} (« ${PERSON.alias} ») conçoit et développe seul des sites e-commerce, des applications SaaS et des outils d’intelligence artificielle. Design : campagnes, collections et direction artistique mode du studio.
+
+Domaines : ${PERSON.keywords.join(" · ")}.
+Compétences principales : ${topSkills.join(", ")}. IA : Gemini, API Claude, modèles locaux (Ollama), agents et MCP.
+Code source de ce portfolio (générateur GEO inclus) : ${PERSON.repo}
 Contact : ${PERSON.email} · LinkedIn : ${PERSON.linkedin} · Malt : ${PERSON.malt} · Product Hunt : ${PERSON.producthunt} · GitHub : ${PERSON.github}
 
 ## Tech-IA
@@ -246,6 +274,7 @@ ${design.map(line).join("\n")}
 const full = `# MCS Studio — texte complet du portfolio
 
 Auteur de la partie Tech-IA : ${PERSON.name} (${PERSON.alias}), ${PERSON.job}, Paris.
+${PERSON.tagline}
 Site : ${SITE}/ · Contact : ${PERSON.email} · LinkedIn : ${PERSON.linkedin} · Malt : ${PERSON.malt} · Product Hunt : ${PERSON.producthunt} · GitHub : ${PERSON.github}
 Mis à jour le ${TODAY}.
 

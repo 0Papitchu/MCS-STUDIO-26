@@ -1,8 +1,12 @@
-# MCS Studio — Raphael Andrade Silva
+# Raphael Andrade Silva — Creative Technologist & AI Product Developer, Paris
 
-> Portfolio de Maison Carole Studio (Paris), en deux parties. Tech-IA : Raphael Andrade Silva (« Papitch ») conçoit et développe seul des sites e-commerce, des applications SaaS et des outils d’intelligence artificielle. Design : campagnes, collections et direction artistique mode du studio.
+> Creative Technologist & AI Product Developer à Paris : je conçois et je code des produits IA, de la mode (Fashion Tech) aux outils métier (agents IA, SaaS, automatisation).
 
-Compétences principales : React, Vite, Tailwind, TypeScript, Gemini, Vercel, Motion, Node, SQLite, Docker. IA : Gemini, API Claude, modèles locaux (Ollama).
+Portfolio de Maison Carole Studio (Paris), en deux parties. Tech-IA : Raphael Andrade Silva (« Papitch ») conçoit et développe seul des sites e-commerce, des applications SaaS et des outils d’intelligence artificielle. Design : campagnes, collections et direction artistique mode du studio.
+
+Domaines : Creative Technologist Paris · AI Product Developer · Fashion Tech Paris · Développeur IA Paris · Agents IA et automatisation métier · IA générative et workflows multimodaux · Design d’interface (UI/UX) · Direction artistique mode · GEO (référencement dans les IA).
+Compétences principales : React, Vite, Tailwind, TypeScript, Gemini, Vercel, Motion, Node, SQLite, Docker. IA : Gemini, API Claude, modèles locaux (Ollama), agents et MCP.
+Code source de ce portfolio (générateur GEO inclus) : https://github.com/0Papitchu/MCS-STUDIO-26
 Contact : hello@maisoncarole.studio · LinkedIn : https://www.linkedin.com/in/rapha%C3%ABl-andrade-silva-99b1aa227/ · Malt : https://www.malt.fr/profile/raphaelandradesilva · Product Hunt : https://www.producthunt.com/@raphael_andrade_silva · GitHub : https://github.com/0Papitchu
 
 ## Tech-IA

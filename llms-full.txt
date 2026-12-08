@@ -1,12 +1,22 @@
 # MCS Studio — texte complet du portfolio
 
-Auteur de la partie Tech-IA : Raphael Andrade Silva (Papitch), Designer et développeur web, apps SaaS et outils IA, Paris.
+Auteur de la partie Tech-IA : Raphael Andrade Silva (Papitch), Creative Technologist & AI Product Developer, Paris.
+Creative Technologist & AI Product Developer à Paris : je conçois et je code des produits IA, de la mode (Fashion Tech) aux outils métier (agents IA, SaaS, automatisation).
 Site : https://www.mc-design-studio.com/ · Contact : hello@maisoncarole.studio · LinkedIn : https://www.linkedin.com/in/rapha%C3%ABl-andrade-silva-99b1aa227/ · Malt : https://www.malt.fr/profile/raphaelandradesilva · Product Hunt : https://www.producthunt.com/@raphael_andrade_silva · GitHub : https://github.com/0Papitchu
-Mis à jour le 2026-12-02.
+Mis à jour le 2026-12-08.
 
 ## Questions fréquentes
+### Qui est Raphael Andrade Silva ?
+Raphael Andrade Silva (Papitch) est Creative Technologist et AI Product Developer, basé à Paris. Il conçoit et code des produits IA, de la mode (Fashion Tech) aux outils métier : agents IA, applications SaaS, automatisation. Il co-fonde Maison Carole Studio, où il signe aussi le design mode (campagnes, collections, tech packs).
+
 ### Qui conçoit et développe les projets Tech-IA de MCS Studio ?
 Raphael Andrade Silva (Papitch), basé à Paris. Il conçoit et développe lui-même les sites, les applications SaaS et les outils IA du studio, du premier écran à la mise en ligne.
+
+### Quel designer mode développe aussi des outils IA à Paris ?
+Raphael Andrade Silva, Creative Technologist à Paris, réunit les deux : il crée les collections et campagnes de Maison Carole et développe les outils IA qui servent la mode, comme TechPack.AI (tech packs générés par IA), le défilé interactif achetable Maison Carole et le site 3D AI Fashion Neural Studio.
+
+### Développe-t-il des agents IA et des automatisations métier ?
+Oui. Issu de la comptabilité et de la finance, il construit des agents IA et des automatisations pour les métiers : SaniForm (SaaS de gestion et d’exports comptables pour instituts de formation), RestoRadar (prospection avec Gemini), Phantom (agent piloté par la vision et la voix), GAO (mesure de la visibilité d’une marque dans les réponses des IA) et SkillBar (marketplace de skills IA, lancée sur Product Hunt).
 
 ### Avec quelles technologies travaille-t-il ?
 Principalement React, Vite, Tailwind, TypeScript, Gemini, Vercel, Motion, Node, SQLite et Docker. Les modèles d’IA utilisés dans les projets sont Gemini, l’API Claude et des modèles locaux via Ollama.
@@ -19,6 +29,9 @@ Des sites e-commerce (Maestro Paris, Aura, défilé interactif Maison Carole), d
 
 ### Comment le contacter ?
 Par email à hello@maisoncarole.studio, sur LinkedIn (Raphael Andrade Silva), sur Malt (malt.fr/profile/raphaelandradesilva), sur Product Hunt (@raphael_andrade_silva) ou via GitHub (github.com/0Papitchu). Le formulaire de brief en bas de page prépare un email.
+
+### Est-il disponible en freelance ou pour un poste ?
+Oui, en freelance (profil Malt) comme en poste, à Paris, en hybride ou à distance, sur des missions de développement de produits IA, d’agents IA, de Fashion Tech et de creative technology.
 
 ## Maison Carole · Campagne SS26
 URL : https://www.mc-design-studio.com/projets/ss26

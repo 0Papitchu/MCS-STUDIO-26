@@ -1,0 +1,31 @@
+import re
+s=open('dlg.py').read()
+def R(a,b):
+    global s
+    assert a in s, a[:60]; s=s.replace(a,b)
+s=re.sub(r"DUR = \[.*?\]","DUR = [6.29, 6.61, 2.69, 6.93, 2.29, 4.93, 1.81, 9.17, 4.13]",s,count=1)
+s=re.sub(r"REPL = \{.*?\}","REPL = {'dix-huit': '18'}",s,count=1,flags=re.S)
+i=s.index("SH = []"); j=s.index("CUTS = ")
+s=s[:i]+"""SH = []
+SH.append((0.0, 'I', 'metis', 1.0, 1.07, 0.0))
+SH.append((OFF[0] + 3.0, 'I', 'metis', 1.5, 1.58, 1.0))
+SH.append((OFF[1] - 0.1, 'C', 'Nano Banana 3', 'le nouveau modèle d’image de Google', None))
+SH.append((OFF[1] + 1.75, 'C', 'Un objet', 'tu le touches : seul lui change', 'nb1'))
+SH.append((OFF[2] - 0.1, 'I', 'phone', 1.12, 1.22, 0.7))
+SH.append((OFF[3] - 0.1, 'C', 'Calques', 'fond · objets · texte', 'nb2'))
+SH.append((OFF[4] - 0.1, 'I', 'metis', 1.32, 1.42, 1.0))
+SH.append((OFF[5] - 0.1, 'C', 'Fond transparent', 'stickers, icônes, logos', 'nb3'))
+SH.append((OFF[5] + 2.1, 'C', '8K', 'agrandissement maximum', 'nb5'))
+SH.append((OFF[6] - 0.1, 'I', 'point', 1.08, 1.2, 0.6))
+SH.append((OFF[7] - 0.1, 'C', 'Pour tous', 'appli Gemini + Google Search · 18\\u00a0ans+', 'nb4'))
+SH.append((OFF[7] + 5.4, 'C', 'SynthID', 'filigrane invisible sur chaque image', 'nb6'))
+SH.append((OFF[8] - 0.1, 'I', 'point', 1.3, 1.36, 1.0))
+"""+s[j:]
+s=re.sub(r"SRC = \{.*?\}","SRC = {k: 'BLOG.GOOGLE' for k in ['nb1','nb2','nb3','nb4','nb5','nb6']}",s,count=1)
+R("for p in ['op', 'de', 'dv']:","for p in ['nb1','nb2','nb3','nb4','nb5','nb6']:")
+R("' · 08.12.2026'","' · 08.12.2026'")
+R("N°015 — OUTILS IA","N°016 — ACTU IA")
+R("'3 OUTILS · 0 €'","'NOUVEAU · GOOGLE'")
+R("'Monter sans payer'","'Nano Banana 3'")
+R("if li == 0 and t < OFF[0] + 2.0:","if li == 0 and t < OFF[0] + 3.0:")
+open('dlg.py','w').write(s); print('patched')

@@ -1,10 +1,10 @@
+import re
 s=open('dlg.py').read()
 def R(a,b):
     global s
     assert a in s, a[:60]; s=s.replace(a,b)
 R("DUR = [4.754, 7.706, 2.586, 6.191, 2.038, 5.956, 2.038, 2.116, 3.239]","DUR = [4.33, 8.03, 1.63, 5.07, 2.35, 6.27, 1.47, 7.23, 3.39]")
-R("""REPL = {'zéro': '0,39', 'virgule': None, 'trente-neuf': None, 'soixante-dix': '70', 'deux': '2\\u00a0000',
-        'mille': None, 'trois': '3', 'dix': '10'}""","REPL = {'soixante': '60'}")
+s=re.sub(r"REPL = \{.*?\}","REPL = {'soixante': '60'}",s,count=1,flags=re.S)
 R("if txt in ('?', '?!', '!') and cur:","if txt in ('?', '?!', '!', ':') and cur:")
 i=s.index("SH = []"); j=s.index("CUTS = ")
 s=s[:i]+"""SH = []

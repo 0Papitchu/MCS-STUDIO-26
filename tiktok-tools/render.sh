@@ -17,9 +17,9 @@ for i,o in enumerate(off):
     args+=['-i',f'{i+1}.mp3']; flt.append(f'[{n}:a]aresample=44100,adelay={int(o*1000)}|{int(o*1000)}[a{n}]'); n+=1
 for c in cuts:
     args+=['-i','whoosh.wav']; d=max(0,int((c-0.12)*1000)); flt.append(f'[{n}:a]aresample=44100,adelay={d}|{d}[a{n}]'); n+=1
-flt.append(''.join(f'[a{i}]' for i in range(n))+f'amix=inputs={n}:normalize=0,atrim=0:{T},loudnorm=I=-14:TP=-1.5[out]')
+flt.append(''.join(f'[a{i}]' for i in range(n))+f'amix=inputs={n}:normalize=0,apad,atrim=0:{T},loudnorm=I=-14:TP=-1.5[out]')
 args+=['-filter_complex',';'.join(flt),'-map','[out]','-ac','2','-ar','44100','audio.wav']
 subprocess.run(args,check=True)
 PY
-ffmpeg -v error -y -i video.mp4 -i audio.wav -c:v copy -c:a aac -b:a 192k -shortest -movflags +faststart gemini_v4.mp4
-ffprobe -v error -show_entries format=duration,size -of csv=p=0 gemini_v4.mp4
+ffmpeg -v error -y -i video.mp4 -i audio.wav -c:v copy -c:a aac -b:a 192k -shortest -movflags +faststart ${OUT:-out.mp4}
+ffprobe -v error -show_entries format=duration,size -of csv=p=0 ${OUT:-out.mp4}

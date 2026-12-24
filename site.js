@@ -5,7 +5,7 @@
   var $ = function (s, c) { return (c || document).querySelector(s); };
   var $$ = function (s, c) { return Array.prototype.slice.call((c || document).querySelectorAll(s)); };
   var esc = function (s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
-  var side = function () { return root.getAttribute("data-side") === "tech" ? "tech" : "design"; };
+  var side = function () { return root.getAttribute("data-side") === "design" ? "design" : "tech"; };
   var bySide = function (s) { return D.projects.filter(function (p) { return p.side === s; }); };
   var byId = function (id) { return D.projects.filter(function (p) { return p.id === id; })[0]; };
   var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -55,7 +55,7 @@
   }
   $$(".split").forEach(splitText);
   $$(".reveal-words").forEach(splitWords);
-  splitWords($("#manifesto"));
+  $$(".manifesto").forEach(splitWords);
 
   // Design : cartes en défilement horizontal
   $("#grid-design").innerHTML = bySide("design").map(function (p, i) {
@@ -74,22 +74,25 @@
   }
   var mq = function (words, sep) { var s = words.map(function (w, i) { return '<span class="' + (i % 2 ? "o" : "") + '">' + w + "</span>" + sep; }).join(""); return s + s + s; };
   $("#mq-d").innerHTML = mq(["Campagnes", "Collections", "Direction artistique", "Casting IA", "Branding", "Éditorial"], '<i>✺</i>');
-  $("#mq-t").innerHTML = mq(["React", "TypeScript", "Vite", "Next.js", "Tailwind", "Gemini", "Ollama", "Python", "WebGL", "Three.js"], "<i>/</i>");
+  $("#mq-t").innerHTML = mq(["Agents IA", "MCP", "Claude API", "Gemini", "Python", "TypeScript", "FastAPI", "React", "Playwright", "Supabase", "Docker", "Expo"], "<i>/</i>");
 
   // Tech
   var tech = bySide("tech");
-  var BIG = 4;
+  var BIG = tech.filter(function (p) { return p.group === "main"; }).length;
+  var GROUPS = { ia: "Autres produits et prototypes", web: "Sites et e-commerce" };
   function vid(src, poster, alt) {
     return '<video class="lazy-vid" muted loop playsinline preload="none" poster="' + poster + '" data-src="' + src + '" aria-label="' + esc(alt) + '"></video>';
   }
   $("#grid-tech").innerHTML = tech.map(function (p, i) {
     var host = p.title.toLowerCase().replace(/\s+/g, "-") + " / " + p.sub.toLowerCase();
-    return (i === BIG ? '<div class="t-more-head"><h3>Et aussi</h3><span>' + (tech.length - BIG) + ' projets</span></div><div class="t-more">' : "") +
+    var opens = p.group !== "main" && tech[i - 1].group !== p.group;
+    var n = tech.filter(function (q) { return q.group === p.group; }).length;
+    return (opens ? (i > BIG ? "</div>" : "") + '<div class="t-more-head"><h3>' + GROUPS[p.group] + '</h3><span>' + n + ' projets</span></div><div class="t-more">' : "") +
       '<button class="t-card' + (i >= BIG ? " compact" : i % 2 ? " flip" : "") + '" type="button" data-open="' + p.id + '" data-cursor="Voir">' +
       '<div class="shots"><figure class="browser tilt"><div class="chrome"><i></i><i></i><i></i><span>' + esc(host) + '</span></div>' +
       (p.video ? vid(p.video, p.poster || p.cover, "Vidéo de " + p.title + ", " + p.sub) :
-      '<img loading="lazy" src="' + p.cover + '" alt="Capture du site ' + esc(p.title + ", " + p.sub) + ' sur ordinateur" width="1600" height="1000" />') + (p.video ? '<span class="vid-tag">Motion</span>' : "") + '</figure>' +
-      (p.mobile ? '<div class="phone"><img loading="lazy" src="' + p.mobile + '" alt="Le même site sur mobile" /></div>' : "") +
+      '<img loading="lazy" src="' + p.cover + '" alt="Capture de ' + esc(p.title + ", " + p.sub) + ' sur ordinateur" width="1600" height="1000" />') + (p.video ? '<span class="vid-tag">Motion</span>' : "") + '</figure>' +
+      (p.mobile ? '<div class="phone"><img loading="lazy" src="' + p.mobile + '" alt="La version mobile" /></div>' : "") +
       '</div><div class="t-info"><span class="n">' + String(i + 1).padStart(2, "0") + " — " + esc(p.type) + '</span>' +
       '<h3>' + esc(p.title) + '<small>' + esc(p.sub) + '</small></h3><p>' + esc(first(p.desc)) + '</p>' +
       '<ul class="chips">' + p.stack.map(function (s) { return "<li>" + esc(s) + "</li>"; }).join("") + '</ul>' +
@@ -97,11 +100,11 @@
   }).join("") + (tech.length > BIG ? "</div>" : "");
 
   var rows = tech.map(function (p) { return { name: p.title + " · " + p.sub, what: first(p.desc), tags: p.type, year: p.year, open: p.id }; }).concat(D.index);
-  var live = tech.length;
+  var pub = tech.concat(D.index).filter(function (p) { return p.repo || /github\.com/.test(p.url || ""); }).length;
   $("#stats").innerHTML =
     '<div><dt>projets tech et IA</dt><dd data-count="' + rows.length + '">' + rows.length + "</dd></div>" +
-    '<div><dt>en captures réelles</dt><dd data-count="' + live + '">' + live + "</dd></div>" +
-    '<div><dt>de 2025 à 2026</dt><dd>2 ans</dd></div>';
+    '<div><dt>avec code public</dt><dd data-count="' + pub + '">' + pub + "</dd></div>" +
+    '<div><dt>app sur l’App Store</dt><dd>1</dd></div>';
   $("#index").innerHTML = "<thead><tr><th>Projet</th><th>Ce que c’est</th><th>Type</th><th>Année</th><th></th></tr></thead><tbody>" +
     rows.map(function (r) {
       var link = r.url ? '<a href="' + esc(r.url) + '" target="_blank" rel="noopener" data-cursor="Ouvrir">Ouvrir ↗</a>'
@@ -112,7 +115,7 @@
 
   (function heroReel() {
     var fig = $(".side-tech .hero-media"), im = fig && $("img", fig), url = fig && $(".chrome span", fig);
-    var reel = tech.filter(function (p) { return p.cover; }), k = 0;
+    var reel = tech.filter(function (p) { return p.cover && p.group !== "web" && p.id !== "phantom"; }), k = 0;
     if (!fig || reduced || reel.length < 2) return;
     reel.forEach(function (p) { var i = new Image(); i.src = p.cover; });
     setInterval(function () {
@@ -128,9 +131,11 @@
     }, 3600);
   })();
 
-  $("#method").innerHTML = D.method.map(function (m, i) {
-    return '<li><span class="m-n">0' + (i + 1) + " · " + esc(m[0]) + '</span><b>' + esc(m[1]) + "</b><p>" + esc(m[2]) + "</p></li>";
-  }).join("");
+  [["#method", D.method], ["#method-tech", D.methodTech]].forEach(function (x) {
+    $(x[0]).innerHTML = x[1].map(function (m, i) {
+      return '<li><span class="m-n">0' + (i + 1) + " · " + esc(m[0]) + '</span><b>' + esc(m[1]) + "</b><p>" + esc(m[2]) + "</p></li>";
+    }).join("");
+  });
 
   /* ═════════ Défilement doux ═════════ */
   var lenis = null;
@@ -266,8 +271,13 @@
           G.from($$(".t-info > *", c), { y: 30, autoAlpha: 0, stagger: .07, duration: .9, ease: "power3.out", scrollTrigger: { trigger: c, start: "top 70%" } });
         });
         G.from("#index tbody tr", { y: 24, autoAlpha: 0, stagger: .04, duration: .7, ease: "power3.out", scrollTrigger: { trigger: "#index", start: "top 85%" } });
-        G.from(".side-tech .svc li", { y: 40, autoAlpha: 0, stagger: .1, duration: 1, ease: "power3.out", scrollTrigger: { trigger: ".side-tech .svc", start: "top 85%" } });
+        G.from(".proofs li", { y: 24, autoAlpha: 0, stagger: .06, duration: .8, ease: "power3.out", scrollTrigger: { trigger: ".proofs", start: "top 85%" } });
       }
+      // Blocs communs qui existent en deux versions : seule celle du côté affiché est animée
+      var only = ".only-" + s;
+      G.fromTo(".manifesto" + only + " .wi", { opacity: .14 }, { opacity: 1, stagger: .1, ease: "none", scrollTrigger: { trigger: ".manifesto" + only, start: "top 80%", end: "bottom 40%", scrub: true } });
+      G.from(".method" + only + " li", { y: 50, autoAlpha: 0, stagger: .12, duration: 1, ease: "power3.out", scrollTrigger: { trigger: ".method" + only, start: "top 85%" } });
+      G.fromTo(".big" + only + " .ch", { yPercent: 115 }, { yPercent: 0, stagger: .02, duration: 1.1, ease: "expo.out", scrollTrigger: { trigger: ".big" + only, start: "top 85%" } });
       $$(".side-" + s + " .reveal-words, .studio .reveal-words").forEach(function (h) { if (h.offsetParent) wordsIn(h); });
     });
   }
@@ -279,22 +289,18 @@
   function buildCommon() {
     if (!hasG) return;
     
-    // Manifeste : les mots s'allument au fil du défilement
-    G.fromTo("#manifesto .wi", { opacity: .14 }, { opacity: 1, stagger: .1, ease: "none", scrollTrigger: { trigger: "#manifesto", start: "top 80%", end: "bottom 40%", scrub: true } });
-    G.from("#method li", { y: 50, autoAlpha: 0, stagger: .12, duration: 1, ease: "power3.out", scrollTrigger: { trigger: "#method", start: "top 85%" } });
     G.from(".founder", { y: 60, autoAlpha: 0, stagger: .15, duration: 1.1, ease: "power3.out", scrollTrigger: { trigger: ".duo", start: "top 85%" } });
-    G.fromTo(".contact .big .ch", { yPercent: 115 }, { yPercent: 0, stagger: .02, duration: 1.1, ease: "expo.out", scrollTrigger: { trigger: ".contact .big", start: "top 85%" } });
     G.from(".mail-row, .contact-grid", { y: 40, autoAlpha: 0, stagger: .15, duration: 1, ease: "power3.out", scrollTrigger: { trigger: ".mail-row", start: "top 90%" } });
     G.fromTo(".wordmark", { yPercent: 60 }, { yPercent: 0, ease: "none", scrollTrigger: { trigger: ".foot", start: "top bottom", end: "bottom bottom", scrub: true } });
   }
 
   /* ═════════ Bascule ═════════ */
   var sw = $("#switch"), shift = $("#shift"), switching = false;
-  function syncSwitch() { sw.setAttribute("aria-checked", side() === "tech" ? "true" : "false"); }
+  function syncSwitch() { sw.setAttribute("aria-checked", side() === "design" ? "true" : "false"); $('input[name="kind"][value="' + (side() === "design" ? "Design / mode" : "Agent ou produit IA") + '"]').checked = true; }
   function apply(s) {
     root.setAttribute("data-side", s);
     syncSwitch();
-    try { localStorage.setItem("mcs.side", s); } catch (e) {}
+    try { localStorage.setItem("mcs.side.v2", s); } catch (e) {}
     try { history.replaceState(null, "", "#" + s); } catch (e) {}
     $('meta[name="theme-color"]').setAttribute("content", s === "tech" ? "#0A0B0D" : "#F2EADB");
     if (lenis) lenis.scrollTo(0, { immediate: true }); else window.scrollTo(0, 0);
@@ -312,7 +318,7 @@
     shift.className = "shift to-" + s;
     var word = $("#shift-word");
     word.textContent = s === "tech" ? "Tech-IA" : "Design";
-    $("#shift-sub").textContent = s === "tech" ? "sites · apps · outils IA" : "campagnes · collections · DA";
+    $("#shift-sub").textContent = s === "tech" ? "agents · mcp · produits IA" : "campagnes · collections · DA";
     splitText(word);
     G.timeline({ onComplete: function () { switching = false; shift.className = "shift"; } })
       .set(shift, { autoAlpha: 1, clipPath: "circle(0% at " + x + "px " + y + "px)" })
@@ -359,6 +365,8 @@
         (p.year ? '<div><dt>Année</dt><dd>' + p.year + '</dd></div>' : "") +
         (p.url ? '<div><dt>En ligne</dt><dd><a href="' + esc(p.url) + '" target="_blank" rel="noopener" data-cursor="Ouvrir">' + esc(p.url.replace(/^https?:\/\//, "")) + ' ↗</a></dd></div>' : "") +
         (p.producthunt ? '<div><dt>Lancement</dt><dd><a href="' + esc(p.producthunt) + '" target="_blank" rel="noopener" data-cursor="Ouvrir">Product Hunt ↗</a></dd></div>' : "") +
+        (p.appstore ? '<div><dt>App Store</dt><dd><a href="' + esc(p.appstore) + '" target="_blank" rel="noopener" data-cursor="Ouvrir">Télécharger ↗</a></dd></div>' : "") +
+        (p.repo ? '<div><dt>Code source</dt><dd><a href="' + esc(p.repo) + '" target="_blank" rel="noopener" data-cursor="Ouvrir">GitHub ↗</a></dd></div>' : "") +
         '<div><dt>Discipline</dt><dd>' + esc(p.type) + '</dd></div>' +
         '<div><dt>Outils</dt><dd>' + p.stack.map(esc).join(", ") + '</dd></div>' +
       '</dl>' +
@@ -375,6 +383,7 @@
     es.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add("in"); prIO.unobserve(en.target); } });
   }, { root: ppScroll, rootMargin: "0px 0px -10% 0px" }) : null;
 
+  var homeTitle = document.title;
   function openProject(id, fromHash) {
     var p = byId(id); if (!p) return;
     if (p.side !== side()) apply(p.side);
@@ -402,7 +411,7 @@
     var done = function () {
       pp.hidden = true; ppOpen = false; body.classList.remove("locked");
       if (lenis) lenis.start();
-      document.title = "MCS Studio — Design mode & Tech-IA, Paris";
+      document.title = homeTitle;
       if (lastFocus) lastFocus.focus({ preventScroll: true });
     };
     if (!fromHash) { try { history.replaceState(null, "", "#" + side()); } catch (e) {} }
@@ -466,7 +475,7 @@
 
   var ready = Promise.all([
     document.fonts ? document.fonts.ready : Promise.resolve(),
-    new Promise(function (res) { var im = new Image(); im.onload = im.onerror = res; im.src = side() === "tech" ? "img/tech/runway-1.webp" : "img/design/campaign-2.webp"; }),
+    new Promise(function (res) { var im = new Image(); im.onload = im.onerror = res; im.src = side() === "tech" ? "img/tech/skillbar-1.webp" : "img/design/campaign-2.webp"; }),
     new Promise(function (res) { setTimeout(res, 900); })
   ]);
   var cnt = { v: 0 }, countEl = $("#ld-count"), bar = $("#ld-bar");

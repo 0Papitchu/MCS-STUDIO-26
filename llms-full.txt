@@ -1,37 +1,40 @@
 # MCS Studio — texte complet du portfolio
 
-Auteur de la partie Tech-IA : Raphael Andrade Silva (Papitch), Creative Technologist & AI Product Developer, Paris.
-Creative Technologist & AI Product Developer à Paris : je conçois et je code des produits IA, de la mode (Fashion Tech) aux outils métier (agents IA, SaaS, automatisation).
+Auteur de la partie Tech-IA : Raphael Andrade Silva (Papitch), AI Product Developer & Creative Technologist, Paris.
+AI Product Developer & Creative Technologist à Paris : je conçois et je code des agents IA, des SaaS métier et des apps, du besoin à la mise en ligne.
 Site : https://www.mc-design-studio.com/ · Contact : hello@maisoncarole.studio · LinkedIn : https://www.linkedin.com/in/rapha%C3%ABl-andrade-silva-99b1aa227/ · Malt : https://www.malt.fr/profile/raphaelandradesilva · Product Hunt : https://www.producthunt.com/@raphael_andrade_silva · GitHub : https://github.com/0Papitchu
-Mis à jour le 2026-12-08.
+Mis à jour le 2026-12-24.
 
 ## Questions fréquentes
 ### Qui est Raphael Andrade Silva ?
-Raphael Andrade Silva (Papitch) est Creative Technologist et AI Product Developer, basé à Paris. Il conçoit et code des produits IA, de la mode (Fashion Tech) aux outils métier : agents IA, applications SaaS, automatisation. Il co-fonde Maison Carole Studio, où il signe aussi le design mode (campagnes, collections, tech packs).
+Raphael Andrade Silva (Papitch) est développeur de produits IA (AI Product Developer) et Creative Technologist, basé à Paris. Il conçoit et code des agents IA, des serveurs MCP, des SaaS métier et des apps. Il vient de la comptabilité et co-fonde Maison Carole Studio, où il signe aussi du design mode.
 
-### Qui conçoit et développe les projets Tech-IA de MCS Studio ?
-Raphael Andrade Silva (Papitch), basé à Paris. Il conçoit et développe lui-même les sites, les applications SaaS et les outils IA du studio, du premier écran à la mise en ligne.
+### Quels agents IA a-t-il développés ?
+Phantom, un agent multimodal qui pilote une interface par la vision et la voix, sans accès au code de la page. Trois agents se relaient pour capturer l’écran, l’analyser avec Gemini 2.5 Flash et agir avec Playwright. Il a été construit pour le Gemini Live Agent Challenge et son code est public sur GitHub.
 
-### Quel designer mode développe aussi des outils IA à Paris ?
-Raphael Andrade Silva, Creative Technologist à Paris, réunit les deux : il crée les collections et campagnes de Maison Carole et développe les outils IA qui servent la mode, comme TechPack.AI (tech packs générés par IA), le défilé interactif achetable Maison Carole et le site 3D AI Fashion Neural Studio.
+### A-t-il déjà développé un serveur MCP ?
+Oui, pour SkillBar. Son serveur MCP (Model Context Protocol) expose des skills IA comme des outils utilisables dans Claude Code et Cursor, avec OAuth et clés d’API hachées. SkillBar a été lancé sur Product Hunt en février 2026.
 
-### Développe-t-il des agents IA et des automatisations métier ?
-Oui. Issu de la comptabilité et de la finance, il construit des agents IA et des automatisations pour les métiers : SaniForm (SaaS de gestion et d’exports comptables pour instituts de formation), RestoRadar (prospection avec Gemini), Phantom (agent piloté par la vision et la voix), GAO (mesure de la visibilité d’une marque dans les réponses des IA) et SkillBar (marketplace de skills IA, lancée sur Product Hunt).
+### Sait-il automatiser un processus métier ou comptable ?
+Oui, c’est son point fort : il a travaillé en comptabilité avant de coder. SaniForm gère les élèves, les présences, la facturation multi-financeurs, les relances et les exports comptables des instituts de formation. RestoRadar transforme des fiches Google Maps en diagnostic, email et SMS de prospection avec Gemini.
+
+### Comment évalue-t-il la qualité d’une IA en production ?
+Sur SkillBar, des cas de test générés comparent les skills entre eux, et chaque exécution enregistre ses tokens, son coût et sa latence. GAO, un outil Python, mesure si une marque est citée dans les réponses des modèles d’OpenAI et d’Anthropic.
 
 ### Avec quelles technologies travaille-t-il ?
-Principalement React, Vite, Tailwind, TypeScript, Gemini, Vercel, Motion, Node, SQLite et Docker. Les modèles d’IA utilisés dans les projets sont Gemini, l’API Claude et des modèles locaux via Ollama.
+TypeScript, React, Node et Python (FastAPI), avec l’API Claude, Gemini, MCP et des modèles locaux via Ollama. Côté données et mise en ligne : Supabase, SQLite, Stripe, Docker, Vercel et Google Cloud. Sur mobile : React Native et Expo. Il développe avec des agents de code comme Claude Code.
 
-### Quels projets d’intelligence artificielle a-t-il réalisés ?
-SaniForm, SkillBar, Aura, TechPack.AI, RestoRadar, Phantom, GAO — GEO Audit Toolkit, Campus 3D, AI Coach, Scripts Ollama. Le détail de chaque projet est dans l’index de cette page et sur les pages projet.
-
-### Quels types de projets réalise-t-il ?
-Des sites e-commerce (Maestro Paris, Aura, défilé interactif Maison Carole), des applications SaaS (SaniForm), des produits IA (SkillBar, TechPack.AI, Knowly) et des outils d’automatisation (RestoRadar, GBPBot).
-
-### Comment le contacter ?
-Par email à hello@maisoncarole.studio, sur LinkedIn (Raphael Andrade Silva), sur Malt (malt.fr/profile/raphaelandradesilva), sur Product Hunt (@raphael_andrade_silva) ou via GitHub (github.com/0Papitchu). Le formulaire de brief en bas de page prépare un email.
+### A-t-il publié une application mobile ?
+Oui. Alpine, une app iPhone de cartes 3D, d’itinéraires et de météo pour 100 stations de ski des Alpes, est sur l’App Store depuis décembre 2026.
 
 ### Est-il disponible en freelance ou pour un poste ?
-Oui, en freelance (profil Malt) comme en poste, à Paris, en hybride ou à distance, sur des missions de développement de produits IA, d’agents IA, de Fashion Tech et de creative technology.
+Oui, en freelance (600 € par jour, profil Malt) comme en poste, à Paris, en hybride ou à distance. Il vise des rôles d’AI Product Developer, de développeur IA, d’AI Engineer orienté produit ou de développeur full-stack IA, avec 2 à 5 ans d’expérience.
+
+### Fait-il aussi du design ?
+Oui. Il conçoit l’interface de ses produits, et signe des campagnes, des collections et des tech packs pour Maison Carole Studio. Cette double compétence sert aussi la Fashion Tech, avec TechPack.AI et le défilé interactif Maison Carole.
+
+### Comment le contacter ?
+Par email à hello@maisoncarole.studio, sur LinkedIn (Raphael Andrade Silva), sur Malt (malt.fr/profile/raphaelandradesilva) ou via GitHub (github.com/0Papitchu).
 
 ## Maison Carole · Campagne SS26
 URL : https://www.mc-design-studio.com/projets/ss26
@@ -193,11 +196,47 @@ Entre le dessin et la pièce finie, il y a le tech pack. C’est le document que
 
 Livrables : Tech pack complet, Hoodie et sweatpants.
 
+## SkillBar · Skills IA et serveur MCP
+URL : https://www.mc-design-studio.com/projets/skillbar
+En ligne : https://skillbar-app.vercel.app
+Product Hunt : https://www.producthunt.com/products/skillbar
+Partie : Tech-IA · Type : Agents & MCP · Produit IA · Année : 2026
+Rôle : Conception produit, design, développement, lancement
+Outils : TypeScript, React, Claude API, MCP, Gemini, Supabase, Stripe, Vercel
+
+Une plateforme de « skills » IA avec son serveur MCP : on décrit un outil, Claude le forge, on le teste, puis on l’appelle depuis le clavier, Claude Code ou Cursor.
+
+Les assistants IA restent coincés dans la conversation. SkillBar part d’une autre idée : des outils IA courts et précis, qu’on lance en trois frappes de clavier comme une commande, et que d’autres agents peuvent appeler à leur tour.
+
+- La forge : On décrit un besoin en langage courant. L’API Claude le transforme en skill structuré, avec un modèle pour concevoir et un modèle plus léger pour exécuter.
+- Le serveur MCP : Un serveur MCP (Model Context Protocol) expose les skills comme des outils utilisables dans Claude Code et Cursor, avec OAuth et clés d’API hachées.
+- L’évaluation : Des cas de test générés automatiquement comparent les skills entre eux. Chaque exécution enregistre ses tokens, son coût et sa latence.
+- Le produit : Comptes, base Postgres avec règles d’accès par ligne, paiement Stripe, mise en ligne sur Vercel et lancement sur Product Hunt.
+
+Livrables : Serveur MCP, Forge de skills, Banc de test des skills, Barre de commande, Site et paiement.
+
+## Phantom · Agent qui voit, écoute et agit
+URL : https://www.mc-design-studio.com/projets/phantom
+Code source : https://github.com/0Papitchu/PHANTOM-DEVPOST-HACKATHON
+Partie : Tech-IA · Type : Agent IA multimodal · Année : 2026
+Rôle : Conception, architecture de l’agent, développement
+Outils : Python, Gemini 2.5, Google ADK, FastAPI, Playwright, Docker, Google Cloud
+
+Un agent IA qui pilote une interface par la vision et la voix, comme une personne : il regarde l’écran, comprend la consigne et clique, sans accès au code de la page.
+
+Beaucoup de logiciels métier n’ont pas d’API. Phantom contourne le problème : au lieu de lire le code de la page, il regarde des captures d’écran et décide où cliquer et quoi saisir. Projet construit pour le Gemini Live Agent Challenge, catégorie UI Navigator. L’image montre l’interface au repos, avant le lancement d’une session.
+
+- La boucle : Trois agents se relaient : le premier capture l’écran, le deuxième l’analyse avec Gemini 2.5 Flash, le troisième exécute l’action avec Playwright.
+- La consigne : On parle ou on écrit. Le serveur FastAPI suit la session en temps réel par WebSocket et affiche chaque étape.
+- La tenue en charge : Reprise automatique avec délai croissant quand un appel au modèle échoue, conteneur Docker et services Google Cloud.
+
+Livrables : Pipeline de trois agents, Interface de contrôle, Commande vocale, Code source public.
+
 ## SaniForm · SaaS pour instituts de formation
 URL : https://www.mc-design-studio.com/projets/saniform
-Partie : Tech-IA · Type : Application SaaS · Gestion · Année : 2026
-Rôle : Conception produit, design d’interface, développement
-Outils : React, TypeScript, Node, SQLite, Docker, Gemini
+Partie : Tech-IA · Type : SaaS métier · Automatisation comptable · Année : 2026
+Rôle : Cadrage métier, conception produit, interface, développement
+Outils : React, TypeScript, Node, Express, Drizzle, SQLite, Docker
 
 Un logiciel SaaS pour les instituts de formation sanitaire et sociale (IFSI, IFAS) : élèves, présences, notes, facturation et exports comptables.
 
@@ -206,26 +245,108 @@ Les instituts de formation paramédicale gèrent des centaines d’élèves, des
 - Le tableau de bord : Une vue de pilotage par établissement : élèves, chiffre d’affaires, taux de recouvrement, alertes d’échéances et de retards de paiement.
 - Le suivi des élèves : Saisie des présences et des heures de stage, synthèse d’assiduité par élève, notes et bulletins, attestations.
 - La facturation : Factures, avoirs et règlements avec financements multiples (élève, région, employeur), relances et exports comptables.
+- La fiabilité : Droits par établissement, double authentification, limitation de débit, 28 vecteurs d’attaque passés en revue et 49 tests automatisés.
 
 Livrables : Application multi-établissements, Tableau de bord, Facturation, Site de présentation.
 
-## SkillBar · Skills IA au clavier
-URL : https://www.mc-design-studio.com/projets/skillbar
-En ligne : https://skillbar-app.vercel.app
-Product Hunt : https://www.producthunt.com/products/skillbar
-Partie : Tech-IA · Type : Produit IA · Site et application · Année : 2026
-Rôle : Conception produit, design, développement
-Outils : React, TypeScript, Vite, Claude API, Vercel
+## Alpine · App iOS de ski
+URL : https://www.mc-design-studio.com/projets/alpine
+App Store : https://apps.apple.com/fr/app/alpine-snow-report-ski/id6842598170
+Partie : Tech-IA · Type : Application mobile · App Store · Année : 2026
+Rôle : Produit, design, développement, publication
+Outils : React Native, Expo, TypeScript, MapLibre, RevenueCat, PostHog
 
-Une marketplace de « skills » IA : on décrit un outil, on le forge, on le teste et on le déploie depuis le clavier.
+Une app iPhone publiée sur l’App Store : cartes 3D des pistes, itinéraires à ton niveau, enneigement et météo à 7 jours pour 100 stations des Alpes.
 
-Les assistants IA restent coincés dans la conversation. SkillBar part d’une autre idée : des outils IA courts et précis, qu’on lance en trois frappes de clavier comme une commande.
+Sur les pistes, on jongle entre un plan papier, une app météo et le site de la station. Alpine réunit tout dans une seule app, en français et en anglais, de la carte au suivi de la journée.
 
-- Le concept : « Stop chatting, start executing » : une barre de commande pour chercher, lancer et créer des skills.
-- Le site : Un site sombre et lumineux qui explique le parcours en trois temps : décrire, forger, déployer.
-- L’offre : Une page de prix avec accès Pro et une version mobile complète.
+- La carte : Relief, pistes et remontées en 3D, à partir des données OpenSkiMap.
+- L’itinéraire : On choisit un sommet et une couleur maximum. L’app calcule l’enchaînement de pistes et de remontées, puis guide en vue embarquée.
+- La mise en marché : Achats intégrés, mesure d’usage, tests unitaires et publication sur l’App Store en décembre 2026.
 
-Livrables : Site de lancement, Barre de commande, Page de prix, Version mobile.
+Livrables : App iPhone publiée, Cartes 3D, Calcul d’itinéraire, Achats intégrés.
+
+## HexTrace · Carte des cyberattaques 2026
+URL : https://www.mc-design-studio.com/projets/hextrace
+Code source : https://github.com/0Papitchu/HEXTRACE
+Partie : Tech-IA · Type : Données · Visualisation · Année : 2026
+Rôle : Pipeline de données, visualisation, développement
+Outils : Python, React, TypeScript, Canvas, Express
+
+Une carte radiale interactive des cyberattaques de 2026, alimentée par neuf sources publiques.
+
+Les incidents de sécurité sont publics mais éparpillés. HexTrace les rassemble et les rend lisibles d’un coup d’œil, par secteur, par groupe et par faille.
+
+- La collecte : Un pipeline Python agrège neuf sources publiques, dont RansomLook, CISA KEV, Have I Been Pwned et CERT-FR.
+- La carte : Un rendu canvas où chaque bande est un secteur et chaque trait relie des attaques réelles.
+- L’exploration : Recherche, filtres par groupe et par faille, chronologie, version mobile.
+
+Livrables : Pipeline de données, Carte interactive, Code source public.
+
+## Campus 3D · Bureau d’agents simulés
+URL : https://www.mc-design-studio.com/projets/campus
+Code source : https://github.com/0Papitchu/CAMPUS-3D-MULTI-AGENTS
+Partie : Tech-IA · Type : Prototype · Interface d’agents · Année : 2026
+Rôle : Design d’interaction et développement
+Outils : Three.js, React, TypeScript, Vite
+
+Un prototype en 3D qui imagine le poste de pilotage d’une équipe d’agents IA : qui travaille, sur quoi, dans quel pôle. Les agents y sont simulés.
+
+Quand plusieurs agents tournent en même temps, un journal de lignes ne suffit plus. Ce prototype explore une autre interface : un bureau vu d’en haut où l’activité se lit d’un regard.
+
+- La scène : Un campus isométrique en Three.js, avec un pôle par métier.
+- Les agents : Des agents simulés qui se déplacent, changent d’état et publient leur activité.
+- Le pilotage : Un volet pour suivre l’équipe, ses compétences et son journal.
+
+Livrables : Prototype interactif, Code source public.
+
+## Knowly · Apprendre partout
+URL : https://www.mc-design-studio.com/projets/knowly
+Partie : Tech-IA · Type : Plateforme d’apprentissage · Web et mobile · Année : 2026
+Rôle : Design d’interface, développement web et mobile
+Outils : React, Vite, Tailwind, shadcn/ui, Expo, Express
+
+Une plateforme d’apprentissage gamifiée pour l’IA, le code et l’anglais, en version web et en application mobile.
+
+Apprendre l’IA, le code ou l’anglais demande de la régularité. Knowly découpe les sujets en leçons courtes et pratiques, avec une progression qui donne envie de revenir.
+
+- Le catalogue : Quatre familles de cours : IA et tech, code, anglais, compétences professionnelles.
+- L’expérience : Un terrain de jeu IA, des parcours guidés et une progression gamifiée.
+- L’offre : Une formule gratuite, une formule Pro et un accès à vie, sur le web et sur mobile.
+
+Livrables : Site web, Application mobile, Pages cours et tarifs.
+
+## TechPack.AI · Tech packs générés par IA
+URL : https://www.mc-design-studio.com/projets/techpack-ai
+Partie : Tech-IA · Type : Outil IA · Mode · Année : 2026
+Rôle : Conception produit et développement
+Outils : React, Vite, Gemini
+
+Un outil qui transforme une idée de vêtement en tech pack prêt pour la production, grâce à l’IA.
+
+Faire un tech pack prend des heures et demande un savoir technique. TechPack.AI part d’une description de la pièce pour générer le dossier technique que l’atelier attend.
+
+- L’entrée : On décrit la pièce : type, matières, détails, broderies.
+- La génération : L’IA produit les sections du tech pack : mesures, matières, finitions.
+- L’accueil : Une page d’accueil sobre, sur ordinateur et sur mobile.
+
+Livrables : Outil web, Génération par IA, Version mobile.
+
+## Aura · Quiet living
+URL : https://www.mc-design-studio.com/projets/aura
+Partie : Tech-IA · Type : Site e-commerce · Concierge IA · Année : 2026
+Rôle : Design d’interface et développement front
+Outils : React, TypeScript, Vite, Gemini
+
+Un site e-commerce éditorial pour une marque d’objets tech au design organique, avec un concierge IA.
+
+Aura vend de la technologie qui se fait oublier : lampes, enceintes, tablettes en matières chaudes. Le site devait ressembler à un magazine de décoration plus qu’à une boutique d’électronique.
+
+- L’ambiance : Un hero plein écran « Quiet living », des tons pierre et une typographie serif.
+- La boutique : Une collection en grille, des fiches produit et un panier.
+- Le journal : Des articles sur les matières et le design, et un concierge IA qui répond aux clients.
+
+Livrables : Site e-commerce, Journal éditorial, Concierge IA, Version mobile.
 
 ## Maison Carole · Défilé interactif
 URL : https://www.mc-design-studio.com/projets/runway
@@ -259,38 +380,6 @@ Le lookbook papier devait devenir une boutique sans perdre son côté magazine. 
 
 Livrables : Site éditorial, Index filtrable, Fiches pièces, Version mobile.
 
-## Knowly · Apprendre partout
-URL : https://www.mc-design-studio.com/projets/knowly
-Partie : Tech-IA · Type : Plateforme d’apprentissage · Web et mobile · Année : 2026
-Rôle : Design d’interface, développement web et mobile
-Outils : React, Vite, Tailwind, shadcn/ui, Expo, Express
-
-Une plateforme d’apprentissage gamifiée pour l’IA, le code et l’anglais, en version web et en application mobile.
-
-Apprendre l’IA, le code ou l’anglais demande de la régularité. Knowly découpe les sujets en leçons courtes et pratiques, avec une progression qui donne envie de revenir.
-
-- Le catalogue : Quatre familles de cours : IA et tech, code, anglais, compétences professionnelles.
-- L’expérience : Un terrain de jeu IA, des parcours guidés et une progression gamifiée.
-- L’offre : Une formule gratuite, une formule Pro et un accès à vie, sur le web et sur mobile.
-
-Livrables : Site web, Application mobile, Pages cours et tarifs.
-
-## Aura · Quiet living
-URL : https://www.mc-design-studio.com/projets/aura
-Partie : Tech-IA · Type : Site e-commerce · Concierge IA · Année : 2026
-Rôle : Design d’interface et développement front
-Outils : React, TypeScript, Vite, Gemini
-
-Un site e-commerce éditorial pour une marque d’objets tech au design organique, avec un concierge IA.
-
-Aura vend de la technologie qui se fait oublier : lampes, enceintes, tablettes en matières chaudes. Le site devait ressembler à un magazine de décoration plus qu’à une boutique d’électronique.
-
-- L’ambiance : Un hero plein écran « Quiet living », des tons pierre et une typographie serif.
-- La boutique : Une collection en grille, des fiches produit et un panier.
-- Le journal : Des articles sur les matières et le design, et un concierge IA qui répond aux clients.
-
-Livrables : Site e-commerce, Journal éditorial, Concierge IA, Version mobile.
-
 ## Maestro Paris · E-commerce streetwear
 URL : https://www.mc-design-studio.com/projets/maestro
 En ligne : https://maestro-paris-pz4u.vercel.app
@@ -307,22 +396,6 @@ Maestro Paris mélange culture urbaine parisienne et vêtements techniques de mo
 - Les archives : Une page Saison 25 qui garde les anciennes collections visibles.
 
 Livrables : Site e-commerce, Pages collections, Version mobile, Mise en ligne.
-
-## TechPack.AI · Tech packs générés par IA
-URL : https://www.mc-design-studio.com/projets/techpack-ai
-Partie : Tech-IA · Type : Outil IA · Mode · Année : 2026
-Rôle : Conception produit et développement
-Outils : React, Vite, Gemini
-
-Un outil qui transforme une idée de vêtement en tech pack prêt pour la production, grâce à l’IA.
-
-Faire un tech pack prend des heures et demande un savoir technique. TechPack.AI part d’une description de la pièce pour générer le dossier technique que l’atelier attend.
-
-- L’entrée : On décrit la pièce : type, matières, détails, broderies.
-- La génération : L’IA produit les sections du tech pack : mesures, matières, finitions.
-- L’accueil : Une page d’accueil sobre, sur ordinateur et sur mobile.
-
-Livrables : Outil web, Génération par IA, Version mobile.
 
 ## AI Fashion · Neural Studio
 URL : https://www.mc-design-studio.com/projets/neural
@@ -357,14 +430,13 @@ FASH AI présente des films et des campagnes de luxe faits avec l’IA. Le site 
 Livrables : Site vitrine, Galerie interactive, Blog, Version mobile.
 
 ## Autres projets tech et IA
-- RestoRadar (2026, Outil · Google Maps · Gemini) : Outil de prospection de restaurants : repère les établissements sur Google Maps et prépare l’approche avec Gemini, pour leur proposer un site ou une app.
-- Phantom (2026, Agent IA · Gemini 2.5 · Playwright) : Agent qui pilote une interface par la vision et la voix. Présenté au Gemini Live Agent Challenge.
+- RestoRadar (2026, Automatisation IA · Gemini) : Outil de prospection de restaurants : repère les établissements sur Google Maps, puis Gemini rédige le diagnostic, l’email et le SMS d’approche.
 - GAO — GEO Audit Toolkit (2026, IA · Python) : Boîte à outils qui mesure si une marque est citée par les modèles de langage (référencement dans les IA).
 - Genesis Edit (2026, App · Next.js · Clerk · Neon · S3) : Éditeur vidéo en ligne avec comptes, base de données et stockage des médias.
 - OMNI-APP (2026, App mobile · Expo · Python) : Application mobile au style néon, avec un backend Python.
 - Carnet de voyage (2026, App mobile · Expo) : Planificateur de voyages en application mobile.
-- Campus 3D (2026, 3D · Agents IA · TypeScript) : Campus 3D où plusieurs agents IA évoluent et interagissent.
-- GBPBot (2026, Bot · Python) : Bot de trading automatisé sur Solana.
 - Aether (2026, App · TypeScript) : Application de sport.
+- PRESQUE (2026, Site · Python) : Catalogue en ligne de 48 idées d’applications, généré par un script Python.
 - AI Coach (2025, IA) : Coach IA pour tenir ses objectifs du quotidien.
 - Scripts Ollama (2025, IA locale · PowerShell) : Lancer ou télécharger des modèles IA locaux en quelques secondes, sur n’importe quelle machine.
+- GBPBot (2026, Bot · Python) : Bot de trading automatisé sur Solana.

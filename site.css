@@ -58,7 +58,7 @@ html[data-side="tech"] .duo { grid-template-columns: minmax(0, 720px); }
 .ld-mid { display: flex; align-items: center; justify-content: center; gap: .3em; flex-wrap: wrap; font: 400 clamp(48px, 11vw, 168px)/1 "Anton", sans-serif; letter-spacing: 0; }
 .ld-word { display: inline-block; overflow: hidden; padding: .08em 0 .04em; }
 .ld-word > span { display: inline-block; }
-.ld-word:last-child > span { font-family: "JetBrains Mono", monospace; font-size: .62em; color: #C8FF2E; }
+.ld-tech > span { font-family: "JetBrains Mono", monospace; font-size: .62em; color: #C8FF2E; }
 .ld-amp { font-family: "Bodoni Moda", serif; font-style: italic; color: #B23A37; font-size: .7em; }
 .ld-count { font: 500 clamp(32px, 5vw, 64px)/1 "JetBrains Mono", monospace; letter-spacing: -.02em; }
 .ld-bar { flex: 1; max-width: 420px; height: 1px; background: rgba(242,234,219,.2); }
@@ -118,8 +118,9 @@ html[data-side="tech"] .mark { border-radius: 50%; box-shadow: 0 0 12px var(--ac
 html[data-side="tech"] .sw-track { background: #1B1F24; }
 .sw-knob { position: absolute; top: 4px; left: 4px; width: 22px; height: 22px; border-radius: 50%; background: var(--bg); transition: transform .6s var(--ease), background .4s, box-shadow .4s; }
 .switch:hover .sw-knob { transform: scale(.85); }
-html[data-side="tech"] .sw-knob { transform: translateX(28px); background: var(--acc); box-shadow: 0 0 14px var(--acc), 0 0 40px rgba(200,255,46,.4); }
-html[data-side="tech"] .switch:hover .sw-knob { transform: translateX(28px) scale(.85); }
+html[data-side="design"] .sw-knob { transform: translateX(28px); }
+html[data-side="design"] .switch:hover .sw-knob { transform: translateX(28px) scale(.85); }
+html[data-side="tech"] .sw-knob { background: var(--acc); box-shadow: 0 0 14px var(--acc), 0 0 40px rgba(200,255,46,.4); }
 .sw-label { opacity: .4; transition: opacity .3s, color .3s; }
 html[data-side="design"] .sw-design, html[data-side="tech"] .sw-tech { opacity: 1; color: var(--acc); }
 
@@ -213,6 +214,16 @@ html[data-side="design"] .svc b { font-family: var(--f-serif); font-style: itali
 .svc span { color: var(--mut); font-size: 14px; }
 html[data-side="tech"] .svc span { font-family: var(--f-mono); font-size: 13px; }
 
+/* Compétences et preuves */
+.proofs { list-style: none; margin: 0; padding: 0; }
+.proofs li + li { border-top: 1px solid var(--line); }
+.proofs a { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1.5fr) minmax(0, 1fr) auto; gap: 8px 32px; align-items: baseline; padding: 24px 0; text-decoration: none; transition: padding .4s var(--ease), background .4s; }
+.proofs a:hover, .proofs a:focus-visible { padding-left: 14px; background: color-mix(in srgb, var(--acc) 5%, transparent); }
+.proofs b { font-size: clamp(20px, 1.9vw, 27px); font-weight: 500; letter-spacing: -.025em; line-height: 1.15; }
+.proofs .how { color: var(--ink); opacity: .82; }
+.proofs .with { color: var(--mut); font-size: 14px; }
+.proofs .to { color: var(--acc); font-weight: 500; min-width: 104px; text-align: right; }
+
 /* ─── HERO TECH ─── */
 .side-tech .hero { display: grid; grid-template-columns: .9fr 1.1fr; gap: clamp(24px, 4vw, 56px); align-items: center; padding-top: clamp(32px, 5vw, 72px); position: relative; min-height: calc(100svh - 56px); }
 #gl-tech { position: absolute; top: 0; left: calc(-1 * max(0px, (100vw - 1440px) / 2)); width: calc(100% + 2 * max(0px, (100vw - 1440px) / 2)); height: 100%; z-index: 0; pointer-events: none; opacity: 0; transition: opacity 1s; }
@@ -221,7 +232,7 @@ html[data-side="tech"] .svc span { font-family: var(--f-mono); font-size: 13px; 
 .side-tech .kicker { font-family: var(--f-mono); letter-spacing: .04em; text-transform: none; font-weight: 400; font-size: 13px; }
 .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--acc); box-shadow: 0 0 10px var(--acc); animation: pulse 2s infinite; }
 @keyframes pulse { 50% { opacity: .35; } }
-.t-title { margin: 0; font-weight: 500; font-size: clamp(48px, 7vw, 108px); line-height: .95; letter-spacing: -.045em; }
+.t-title { margin: 0; font-weight: 500; font-size: clamp(44px, 5.6vw, 88px); line-height: .98; letter-spacing: -.045em; }
 .stats { display: grid; grid-template-columns: repeat(3, auto); gap: 40px; margin: 40px 0 0; padding-top: 24px; border-top: 1px solid var(--line); justify-content: start; }
 .stats div { display: grid; gap: 4px; }
 .stats dt { order: 2; font-family: var(--f-mono); font-size: 12px; color: var(--mut); }
@@ -242,7 +253,7 @@ html[data-side="tech"] .svc span { font-family: var(--f-mono); font-size: 13px; 
 .t-card.flip .phone { right: auto; left: -18px; }
 .t-more-head { display: flex; justify-content: space-between; align-items: baseline; border-bottom: 1px solid var(--line); padding-bottom: 16px; margin-bottom: -40px; }
 .t-more-head h3 { margin: 0; font-size: clamp(28px, 3vw, 44px); font-weight: 500; letter-spacing: -.03em; }
-.t-more-head span { font-family: var(--f-mono); font-size: 13px; color: var(--acc); }
+.t-more-head span { white-space: nowrap; font-family: var(--f-mono); font-size: 13px; color: var(--acc); }
 .t-more { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(48px, 5vw, 72px) clamp(24px, 3vw, 48px); }
 .t-card.compact { grid-template-columns: 1fr; gap: 36px; align-items: start; }
 .t-card.compact .phone { width: 20%; min-width: 70px; border-radius: 16px; border-width: 4px; right: -10px; bottom: -18px; }
@@ -422,6 +433,9 @@ body.locked { overflow: hidden; }
   .svc, .method { grid-template-columns: 1fr 1fr; }
   .svc li:nth-child(3) { padding-left: 0; border-left: 0; }
   .pp-meta { grid-template-columns: 1fr 1fr; }
+  .proofs a { grid-template-columns: minmax(0, 1fr) auto; }
+  .proofs .how, .proofs .with { grid-column: 1 / -1; }
+  .proofs .to { grid-column: 2; grid-row: 1; }
 }
 @media (max-width: 860px) {
   .bar { grid-template-columns: auto auto; }
@@ -458,7 +472,7 @@ body.locked { overflow: hidden; }
   .switch { gap: 7px; font-size: 11px; letter-spacing: .08em; padding: 4px 0; }
   .sw-track { width: 48px; height: 26px; }
   .sw-knob { width: 18px; height: 18px; }
-  html[data-side="tech"] .sw-knob, html[data-side="tech"] .switch:hover .sw-knob { transform: translateX(22px); }
+  html[data-side="design"] .sw-knob, html[data-side="design"] .switch:hover .sw-knob { transform: translateX(22px); }
   .svc, .method { grid-template-columns: 1fr; }
   .svc li + li { padding-left: 0; border-left: 0; }
   .stats { gap: 22px; }

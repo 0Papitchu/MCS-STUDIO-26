@@ -1,38 +1,54 @@
-# Raphael Andrade Silva — Creative Technologist & AI Product Developer, Paris
+# Raphael Andrade Silva — AI Product Developer & Creative Technologist, Paris
 
-> Creative Technologist & AI Product Developer à Paris : je conçois et je code des produits IA, de la mode (Fashion Tech) aux outils métier (agents IA, SaaS, automatisation).
+> AI Product Developer & Creative Technologist à Paris : je conçois et je code des agents IA, des SaaS métier et des apps, du besoin à la mise en ligne.
 
-Portfolio de Maison Carole Studio (Paris), en deux parties. Tech-IA : Raphael Andrade Silva (« Papitch ») conçoit et développe seul des sites e-commerce, des applications SaaS et des outils d’intelligence artificielle. Design : campagnes, collections et direction artistique mode du studio.
+Raphael Andrade Silva (« Papitch ») conçoit et développe seul des agents IA, des serveurs MCP, des SaaS métier et des apps. Parcours en comptabilité avant le code. Disponible en freelance (600 € par jour) ou en poste, à Paris, en hybride ou à distance. Le site a une seconde partie, Design, pour les campagnes et collections de Maison Carole Studio.
 
-Domaines : Creative Technologist Paris · AI Product Developer · Fashion Tech Paris · Développeur IA Paris · Agents IA et automatisation métier · IA générative et workflows multimodaux · Design d’interface (UI/UX) · Direction artistique mode · GEO (référencement dans les IA).
-Compétences principales : React, Vite, Tailwind, TypeScript, Gemini, Vercel, Motion, Node, SQLite, Docker. IA : Gemini, API Claude, modèles locaux (Ollama), agents et MCP.
+In English: Raphael Andrade Silva is an AI product developer and creative technologist based in Paris, France. He builds AI agents (Phantom, vision and voice UI agent on Gemini), MCP servers (SkillBar, usable in Claude Code and Cursor), business SaaS (SaniForm) and mobile apps (Alpine, live on the App Store). Available for freelance work or a full-time role, in Paris or remote.
+
+Domaines : Développeur IA Paris · AI Product Developer · AI Engineer freelance Paris · Agents IA · Serveur MCP (Model Context Protocol) · Automatisation métier · SaaS sur mesure · Claude API et Claude Code · Gemini · Creative Technologist Paris · GEO (référencement dans les IA) · Fashion Tech.
+Compétences principales : React, Vite, TypeScript, Tailwind, Gemini, Express, Vercel, Python, Docker, Expo. IA : API Claude, Gemini, MCP, agents, modèles locaux (Ollama).
 Code source de ce portfolio (générateur GEO inclus) : https://github.com/0Papitchu/MCS-STUDIO-26
 Contact : hello@maisoncarole.studio · LinkedIn : https://www.linkedin.com/in/rapha%C3%ABl-andrade-silva-99b1aa227/ · Malt : https://www.malt.fr/profile/raphaelandradesilva · Product Hunt : https://www.producthunt.com/@raphael_andrade_silva · GitHub : https://github.com/0Papitchu
 
+## Compétences et preuves
+- Agents IA : Trois agents en boucle qui voient l’écran, décident et agissent. Projet : Phantom (https://www.mc-design-studio.com/projets/phantom)
+- MCP et outils pour agents : Un serveur MCP avec OAuth, appelé depuis Claude Code et Cursor. Projet : SkillBar (https://www.mc-design-studio.com/projets/skillbar)
+- Évaluation et suivi des modèles : Skills comparés sur des tests générés, tokens, coût et latence enregistrés. Projet : SkillBar (https://www.mc-design-studio.com/projets/skillbar)
+- Automatisation métier : Élèves, factures multi-financeurs, relances et exports comptables dans un seul SaaS. Projet : SaniForm (https://www.mc-design-studio.com/projets/saniform)
+- Données structurées par l’IA : Des fiches Google Maps transformées en diagnostic, email et SMS prêts à envoyer. Projet : RestoRadar (https://github.com/0Papitchu/RESTAU-TRACKER-PROSPECT)
+- Produit livré de bout en bout : Une app iPhone conçue, codée, testée et publiée sur l’App Store. Projet : Alpine (https://www.mc-design-studio.com/projets/alpine)
+
+## Page de référence
+- [Développeur IA freelance à Paris](https://www.mc-design-studio.com/developpeur-ia-freelance-paris): compétences, projets, tarif et contact
+
 ## Tech-IA
+- [SkillBar · Skills IA et serveur MCP](https://www.mc-design-studio.com/projets/skillbar): Une plateforme de « skills » IA avec son serveur MCP : on décrit un outil, Claude le forge, on le teste, puis on l’appelle depuis le clavier, Claude Code ou Cursor. En ligne : https://skillbar-app.vercel.app Lancé sur Product Hunt : https://www.producthunt.com/products/skillbar
+- [Phantom · Agent qui voit, écoute et agit](https://www.mc-design-studio.com/projets/phantom): Un agent IA qui pilote une interface par la vision et la voix, comme une personne : il regarde l’écran, comprend la consigne et clique, sans accès au code de la page. Code : https://github.com/0Papitchu/PHANTOM-DEVPOST-HACKATHON
 - [SaniForm · SaaS pour instituts de formation](https://www.mc-design-studio.com/projets/saniform): Un logiciel SaaS pour les instituts de formation sanitaire et sociale (IFSI, IFAS) : élèves, présences, notes, facturation et exports comptables.
-- [SkillBar · Skills IA au clavier](https://www.mc-design-studio.com/projets/skillbar): Une marketplace de « skills » IA : on décrit un outil, on le forge, on le teste et on le déploie depuis le clavier. En ligne : https://skillbar-app.vercel.app Lancé sur Product Hunt : https://www.producthunt.com/products/skillbar
+- [Alpine · App iOS de ski](https://www.mc-design-studio.com/projets/alpine): Une app iPhone publiée sur l’App Store : cartes 3D des pistes, itinéraires à ton niveau, enneigement et météo à 7 jours pour 100 stations des Alpes. App Store : https://apps.apple.com/fr/app/alpine-snow-report-ski/id6842598170
+- [HexTrace · Carte des cyberattaques 2026](https://www.mc-design-studio.com/projets/hextrace): Une carte radiale interactive des cyberattaques de 2026, alimentée par neuf sources publiques. Code : https://github.com/0Papitchu/HEXTRACE
+- [Campus 3D · Bureau d’agents simulés](https://www.mc-design-studio.com/projets/campus): Un prototype en 3D qui imagine le poste de pilotage d’une équipe d’agents IA : qui travaille, sur quoi, dans quel pôle. Code : https://github.com/0Papitchu/CAMPUS-3D-MULTI-AGENTS
+- [Knowly · Apprendre partout](https://www.mc-design-studio.com/projets/knowly): Une plateforme d’apprentissage gamifiée pour l’IA, le code et l’anglais, en version web et en application mobile.
+- [TechPack.AI · Tech packs générés par IA](https://www.mc-design-studio.com/projets/techpack-ai): Un outil qui transforme une idée de vêtement en tech pack prêt pour la production, grâce à l’IA.
+- [Aura · Quiet living](https://www.mc-design-studio.com/projets/aura): Un site e-commerce éditorial pour une marque d’objets tech au design organique, avec un concierge IA.
 - [Maison Carole · Défilé interactif](https://www.mc-design-studio.com/projets/runway): Un défilé de mode qu’on peut acheter.
 - [Maison Carole · Lookbook e-commerce](https://www.mc-design-studio.com/projets/lookbook): Le lookbook de la collection en site : hero plein écran, sections éditoriales et index filtrable de tous les looks.
-- [Knowly · Apprendre partout](https://www.mc-design-studio.com/projets/knowly): Une plateforme d’apprentissage gamifiée pour l’IA, le code et l’anglais, en version web et en application mobile.
-- [Aura · Quiet living](https://www.mc-design-studio.com/projets/aura): Un site e-commerce éditorial pour une marque d’objets tech au design organique, avec un concierge IA.
 - [Maestro Paris · E-commerce streetwear](https://www.mc-design-studio.com/projets/maestro): Le site e-commerce d’une marque streetwear parisienne : collections, boutique et univers ski. En ligne : https://maestro-paris-pz4u.vercel.app
-- [TechPack.AI · Tech packs générés par IA](https://www.mc-design-studio.com/projets/techpack-ai): Un outil qui transforme une idée de vêtement en tech pack prêt pour la production, grâce à l’IA.
 - [AI Fashion · Neural Studio](https://www.mc-design-studio.com/projets/neural): Un site immersif en 3D pour un studio de mode assisté par IA.
 - [FASH AI · Studio créatif IA](https://www.mc-design-studio.com/projets/fashai): Le site d’une agence IA pour marques de luxe : films, campagnes, galerie interactive et blog.
 
 ## Autres projets tech et IA
-- RestoRadar (2026) : Outil de prospection de restaurants : repère les établissements sur Google Maps et prépare l’approche avec Gemini, pour leur proposer un site ou une app.
-- Phantom (2026) : Agent qui pilote une interface par la vision et la voix. Présenté au Gemini Live Agent Challenge.
+- RestoRadar (2026) : Outil de prospection de restaurants : repère les établissements sur Google Maps, puis Gemini rédige le diagnostic, l’email et le SMS d’approche. https://github.com/0Papitchu/RESTAU-TRACKER-PROSPECT
 - GAO — GEO Audit Toolkit (2026) : Boîte à outils qui mesure si une marque est citée par les modèles de langage (référencement dans les IA).
 - Genesis Edit (2026) : Éditeur vidéo en ligne avec comptes, base de données et stockage des médias.
 - OMNI-APP (2026) : Application mobile au style néon, avec un backend Python.
 - Carnet de voyage (2026) : Planificateur de voyages en application mobile.
-- Campus 3D (2026) : Campus 3D où plusieurs agents IA évoluent et interagissent.
-- GBPBot (2026) : Bot de trading automatisé sur Solana.
 - Aether (2026) : Application de sport.
+- PRESQUE (2026) : Catalogue en ligne de 48 idées d’applications, généré par un script Python. https://0papitchu.github.io/presque/
 - AI Coach (2025) : Coach IA pour tenir ses objectifs du quotidien.
 - Scripts Ollama (2025) : Lancer ou télécharger des modèles IA locaux en quelques secondes, sur n’importe quelle machine.
+- GBPBot (2026) : Bot de trading automatisé sur Solana.
 
 ## Design
 - [Maison Carole · Campagne SS26](https://www.mc-design-studio.com/projets/ss26): Série d’affiches pour la collection printemps-été Maison Carole : sportswear héritage, palette bordeaux et os, broderies florales.

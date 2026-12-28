@@ -22,11 +22,13 @@
       Array.prototype.slice.call(node.childNodes).forEach(function (n) {
         if (n.nodeType === 3) {
           var frag = document.createDocumentFragment();
-          n.textContent.split(/(\s+)/).forEach(function (word) {
+          n.textContent.split(/(\s+)/).forEach(function (word, i, all) {
             if (!word) return;
             if (/^\s+$/.test(word)) { frag.appendChild(document.createTextNode(" ")); return; }
             var w = document.createElement("span"); w.className = "wd";
             word.split("").forEach(function (c) { var s = document.createElement("span"); s.className = "ch"; s.textContent = c; w.appendChild(s); });
+            // Espace répété dans le mot : invisible à l'écran, mais les lecteurs automatiques ne collent plus les mots
+            if (all[i + 1]) w.lastChild.textContent += " ";
             frag.appendChild(w);
           });
           n.parentNode.replaceChild(frag, n);
@@ -40,11 +42,11 @@
       Array.prototype.slice.call(node.childNodes).forEach(function (n) {
         if (n.nodeType === 3) {
           var frag = document.createDocumentFragment();
-          n.textContent.split(/(\s+)/).forEach(function (w) {
+          n.textContent.split(/(\s+)/).forEach(function (w, k, all) {
             if (!w) return;
             if (/^\s+$/.test(w)) { frag.appendChild(document.createTextNode(" ")); return; }
             var o = document.createElement("span"); o.className = "wm";
-            var i = document.createElement("span"); i.className = "wi"; i.textContent = w;
+            var i = document.createElement("span"); i.className = "wi"; i.textContent = w + (all[k + 1] ? " " : "");
             o.appendChild(i); frag.appendChild(o);
           });
           n.parentNode.replaceChild(frag, n);

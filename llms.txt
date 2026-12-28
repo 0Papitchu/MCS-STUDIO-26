@@ -6,7 +6,7 @@ Raphael Andrade Silva (« Papitch ») conçoit et développe seul des agents IA,
 
 In English: Raphael Andrade Silva is an AI product developer and creative technologist based in Paris, France. He builds AI agents (Phantom, vision and voice UI agent on Gemini), MCP servers (SkillBar, usable in Claude Code and Cursor), business SaaS (SaniForm) and mobile apps (Alpine, live on the App Store). Available for freelance work or a full-time role, in Paris or remote.
 
-Domaines : Développeur IA Paris · AI Product Developer · AI Engineer freelance Paris · Agents IA · Serveur MCP (Model Context Protocol) · Automatisation métier · SaaS sur mesure · Claude API et Claude Code · Gemini · Creative Technologist Paris · GEO (référencement dans les IA) · Fashion Tech.
+Domaines : Développeur IA Paris · AI Product Developer · AI Product Builder · AI Engineer freelance Paris · IA générative et LLM · Agents IA · Serveur MCP (Model Context Protocol) · Automatisation métier · SaaS sur mesure · Claude API et Claude Code · Gemini · Product design · Creative Technologist Paris · GEO (référencement dans les IA).
 Compétences principales : React, Vite, TypeScript, Tailwind, Gemini, Express, Vercel, Python, Docker, Expo. IA : API Claude, Gemini, MCP, agents, modèles locaux (Ollama).
 Code source de ce portfolio (générateur GEO inclus) : https://github.com/0Papitchu/MCS-STUDIO-26
 Contact : hello@maisoncarole.studio · LinkedIn : https://www.linkedin.com/in/rapha%C3%ABl-andrade-silva-99b1aa227/ · Malt : https://www.malt.fr/profile/raphaelandradesilva · Product Hunt : https://www.producthunt.com/@raphael_andrade_silva · GitHub : https://github.com/0Papitchu

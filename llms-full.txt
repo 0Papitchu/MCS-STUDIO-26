@@ -3,11 +3,11 @@
 Auteur de la partie Tech-IA : Raphael Andrade Silva (Papitch), AI Product Developer & Creative Technologist, Paris.
 AI Product Developer & Creative Technologist à Paris : je conçois et je code des agents IA, des SaaS métier et des apps, du besoin à la mise en ligne.
 Site : https://www.mc-design-studio.com/ · Contact : hello@maisoncarole.studio · LinkedIn : https://www.linkedin.com/in/rapha%C3%ABl-andrade-silva-99b1aa227/ · Malt : https://www.malt.fr/profile/raphaelandradesilva · Product Hunt : https://www.producthunt.com/@raphael_andrade_silva · GitHub : https://github.com/0Papitchu
-Mis à jour le 2026-12-24.
+Mis à jour le 2026-12-28.
 
 ## Questions fréquentes
 ### Qui est Raphael Andrade Silva ?
-Raphael Andrade Silva (Papitch) est développeur de produits IA (AI Product Developer) et Creative Technologist, basé à Paris. Il conçoit et code des agents IA, des serveurs MCP, des SaaS métier et des apps. Il vient de la comptabilité et co-fonde Maison Carole Studio, où il signe aussi du design mode.
+Raphael Andrade Silva (Papitch) est développeur de produits IA (AI Product Developer) et Creative Technologist, basé à Paris. Il conçoit et code des agents IA, des serveurs MCP, des SaaS métier et des apps. Il dessine aussi l’interface de ses produits. Il vient de la comptabilité et co-fonde Maison Carole Studio.
 
 ### Quels agents IA a-t-il développés ?
 Phantom, un agent multimodal qui pilote une interface par la vision et la voix, sans accès au code de la page. Trois agents se relaient pour capturer l’écran, l’analyser avec Gemini 2.5 Flash et agir avec Playwright. Il a été construit pour le Gemini Live Agent Challenge et son code est public sur GitHub.
@@ -22,16 +22,19 @@ Oui, c’est son point fort : il a travaillé en comptabilité avant de coder. S
 Sur SkillBar, des cas de test générés comparent les skills entre eux, et chaque exécution enregistre ses tokens, son coût et sa latence. GAO, un outil Python, mesure si une marque est citée dans les réponses des modèles d’OpenAI et d’Anthropic.
 
 ### Avec quelles technologies travaille-t-il ?
-TypeScript, React, Node et Python (FastAPI), avec l’API Claude, Gemini, MCP et des modèles locaux via Ollama. Côté données et mise en ligne : Supabase, SQLite, Stripe, Docker, Vercel et Google Cloud. Sur mobile : React Native et Expo. Il développe avec des agents de code comme Claude Code.
+TypeScript, React, Node et Python (FastAPI), avec des LLM par API (Claude, Gemini), MCP et des modèles locaux via Ollama. Côté données et mise en ligne : SQL (PostgreSQL avec Supabase, SQLite), Stripe, Docker, Vercel et Google Cloud. Sur mobile : React Native et Expo. Il développe avec des agents de code comme Claude Code.
 
 ### A-t-il publié une application mobile ?
 Oui. Alpine, une app iPhone de cartes 3D, d’itinéraires et de météo pour 100 stations de ski des Alpes, est sur l’App Store depuis décembre 2026.
 
 ### Est-il disponible en freelance ou pour un poste ?
-Oui, en freelance (600 € par jour, profil Malt) comme en poste, à Paris, en hybride ou à distance. Il vise des rôles d’AI Product Developer, de développeur IA, d’AI Engineer orienté produit ou de développeur full-stack IA, avec 2 à 5 ans d’expérience.
+Oui, en freelance (600 € par jour, profil Malt) comme en poste, à Paris, en hybride ou à distance. Il vise des rôles d’AI Product Builder, de développeur IA générative, d’AI Engineer orienté produit, de Forward Deployed Engineer ou de développeur full-stack IA, avec 2 à 5 ans d’expérience.
 
-### Fait-il aussi du design ?
-Oui. Il conçoit l’interface de ses produits, et signe des campagnes, des collections et des tech packs pour Maison Carole Studio. Cette double compétence sert aussi la Fashion Tech, avec TechPack.AI et le défilé interactif Maison Carole.
+### Quel est son parcours ?
+Il est autodidacte en développement et titulaire d’un BTS Comptabilité et Gestion. Il a travaillé en comptabilité à partir de 2018, dans l’assurance puis dans un groupe hospitalier parisien. Ses preuves sont ses produits : une app sur l’App Store, un SaaS avec serveur MCP en ligne et un système multi-agents au code public.
+
+### Fait-il aussi du product design ?
+Oui. Il conçoit les parcours, l’interface et l’identité visuelle de ses produits, puis il les code lui-même. Il signe aussi des campagnes et des collections pour Maison Carole Studio, visibles dans la partie Design du site.
 
 ### Comment le contacter ?
 Par email à hello@maisoncarole.studio, sur LinkedIn (Raphael Andrade Silva), sur Malt (malt.fr/profile/raphaelandradesilva) ou via GitHub (github.com/0Papitchu).
@@ -245,7 +248,7 @@ Les instituts de formation paramédicale gèrent des centaines d’élèves, des
 - Le tableau de bord : Une vue de pilotage par établissement : élèves, chiffre d’affaires, taux de recouvrement, alertes d’échéances et de retards de paiement.
 - Le suivi des élèves : Saisie des présences et des heures de stage, synthèse d’assiduité par élève, notes et bulletins, attestations.
 - La facturation : Factures, avoirs et règlements avec financements multiples (élève, région, employeur), relances et exports comptables.
-- La fiabilité : Droits par établissement, double authentification, limitation de débit, 28 vecteurs d’attaque passés en revue et 49 tests automatisés.
+- La fiabilité : Droits par établissement, double authentification, limitation de débit, revue de sécurité et suite de tests automatisés.
 
 Livrables : Application multi-établissements, Tableau de bord, Facturation, Site de présentation.
 

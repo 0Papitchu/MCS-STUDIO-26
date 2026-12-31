@@ -12,6 +12,8 @@ const path = require("path");
 const ROOT = path.join(__dirname, "..");
 const SITE = (process.env.SITE || "https://www.mc-design-studio.com").replace(/\/$/, "");
 const TODAY = new Date().toISOString().slice(0, 10);
+const NOW = TODAY + "T00:00:00+00:00"; // schema.org : date complète avec fuseau, exigée par Google
+const VIDEO_DATE = "2026-12-01T19:59:50+00:00"; // mise en ligne des vidéos (commit db46e72)
 
 global.window = {};
 eval(fs.readFileSync(path.join(ROOT, "data.js"), "utf8"));
@@ -26,7 +28,7 @@ const PERSON = {
   job: "AI Product Developer & Creative Technologist",
   // Ligne de positionnement unique : identique sur le site, LinkedIn, Malt et Claude Partners
   tagline: "AI Product Developer & Creative Technologist à Paris : je conçois et je code des agents IA, des SaaS métier et des apps, du besoin à la mise en ligne.",
-  keywords: ["Développeur IA Paris", "AI Product Developer", "AI Engineer freelance Paris", "Agents IA", "Serveur MCP (Model Context Protocol)", "Automatisation métier", "SaaS sur mesure", "Claude API et Claude Code", "Gemini", "Creative Technologist Paris", "GEO (référencement dans les IA)", "Fashion Tech"],
+  keywords: ["Développeur IA Paris", "AI Product Developer", "AI Product Builder", "AI Engineer freelance Paris", "IA générative et LLM", "Agents IA", "Serveur MCP (Model Context Protocol)", "Automatisation métier", "SaaS sur mesure", "Claude API et Claude Code", "Gemini", "Product design", "Creative Technologist Paris", "GEO (référencement dans les IA)"],
   repo: "https://github.com/0Papitchu/MCS-STUDIO-26",
   github: "https://github.com/0Papitchu",
   instagram: "https://instagram.com/papi.studioo",
@@ -52,7 +54,7 @@ const topSkills = skills.slice(0, 10);
 const LANDING = SITE + "/developpeur-ia-freelance-paris";
 const FAQ = [
   [`Qui est ${PERSON.name} ?`,
-   `${PERSON.name} (${PERSON.alias}) est développeur de produits IA (AI Product Developer) et Creative Technologist, basé à Paris. Il conçoit et code des agents IA, des serveurs MCP, des SaaS métier et des apps. Il vient de la comptabilité et co-fonde Maison Carole Studio, où il signe aussi du design mode.`],
+   `${PERSON.name} (${PERSON.alias}) est développeur de produits IA (AI Product Developer) et Creative Technologist, basé à Paris. Il conçoit et code des agents IA, des serveurs MCP, des SaaS métier et des apps. Il dessine aussi l’interface de ses produits. Il vient de la comptabilité et co-fonde Maison Carole Studio.`],
   ["Quels agents IA a-t-il développés ?",
    "Phantom, un agent multimodal qui pilote une interface par la vision et la voix, sans accès au code de la page. Trois agents se relaient pour capturer l’écran, l’analyser avec Gemini 2.5 Flash et agir avec Playwright. Il a été construit pour le Gemini Live Agent Challenge et son code est public sur GitHub."],
   ["A-t-il déjà développé un serveur MCP ?",
@@ -62,13 +64,15 @@ const FAQ = [
   ["Comment évalue-t-il la qualité d’une IA en production ?",
    "Sur SkillBar, des cas de test générés comparent les skills entre eux, et chaque exécution enregistre ses tokens, son coût et sa latence. GAO, un outil Python, mesure si une marque est citée dans les réponses des modèles d’OpenAI et d’Anthropic."],
   ["Avec quelles technologies travaille-t-il ?",
-   "TypeScript, React, Node et Python (FastAPI), avec l’API Claude, Gemini, MCP et des modèles locaux via Ollama. Côté données et mise en ligne : Supabase, SQLite, Stripe, Docker, Vercel et Google Cloud. Sur mobile : React Native et Expo. Il développe avec des agents de code comme Claude Code."],
+   "TypeScript, React, Node et Python (FastAPI), avec des LLM par API (Claude, Gemini), MCP et des modèles locaux via Ollama. Côté données et mise en ligne : SQL (PostgreSQL avec Supabase, SQLite), Stripe, Docker, Vercel et Google Cloud. Sur mobile : React Native et Expo. Il développe avec des agents de code comme Claude Code."],
   ["A-t-il publié une application mobile ?",
    "Oui. Alpine, une app iPhone de cartes 3D, d’itinéraires et de météo pour 100 stations de ski des Alpes, est sur l’App Store depuis décembre 2026."],
   ["Est-il disponible en freelance ou pour un poste ?",
-   "Oui, en freelance (600 € par jour, profil Malt) comme en poste, à Paris, en hybride ou à distance. Il vise des rôles d’AI Product Developer, de développeur IA, d’AI Engineer orienté produit ou de développeur full-stack IA, avec 2 à 5 ans d’expérience."],
-  ["Fait-il aussi du design ?",
-   "Oui. Il conçoit l’interface de ses produits, et signe des campagnes, des collections et des tech packs pour Maison Carole Studio. Cette double compétence sert aussi la Fashion Tech, avec TechPack.AI et le défilé interactif Maison Carole."],
+   "Oui, en freelance (600 € par jour, profil Malt) comme en poste, à Paris, en hybride ou à distance. Il vise des rôles d’AI Product Builder, de développeur IA générative, d’AI Engineer orienté produit, de Forward Deployed Engineer ou de développeur full-stack IA, avec 2 à 5 ans d’expérience."],
+  ["Quel est son parcours ?",
+   "Il est autodidacte en développement et titulaire d’un BTS Comptabilité et Gestion. Il a travaillé en comptabilité à partir de 2018, dans l’assurance puis dans un groupe hospitalier parisien. Ses preuves sont ses produits : une app sur l’App Store, un SaaS avec serveur MCP en ligne et un système multi-agents au code public."],
+  ["Fait-il aussi du product design ?",
+   "Oui. Il conçoit les parcours, l’interface et l’identité visuelle de ses produits, puis il les code lui-même. Il signe aussi des campagnes et des collections pour Maison Carole Studio, visibles dans la partie Design du site."],
   ["Comment le contacter ?",
    `Par email à ${PERSON.email}, sur LinkedIn (Raphael Andrade Silva), sur Malt (malt.fr/profile/raphaelandradesilva) ou via GitHub (github.com/0Papitchu).`],
 ];
@@ -89,13 +93,13 @@ const work = (p) => ({
   ...(p.url ? { sameAs: [p.url, p.producthunt].filter(Boolean), applicationCategory: "WebApplication", operatingSystem: "Web" } : {}),
   ...(p.appstore ? { sameAs: [p.appstore], installUrl: p.appstore, applicationCategory: "SportsApplication", operatingSystem: "iOS 16.4 ou plus récent" } : {}),
   ...(p.repo ? { codeRepository: p.repo, sameAs: [p.repo], programmingLanguage: p.stack.filter((s) => ["Python", "TypeScript"].includes(s)) } : {}),
-  ...(p.video ? { video: { "@type": "VideoObject", name: "Vidéo de " + name(p), contentUrl: abs(p.video), thumbnailUrl: abs(p.poster || p.cover), uploadDate: TODAY, description: p.desc } } : {}),
+  ...(p.video ? { video: { "@type": "VideoObject", name: "Vidéo de " + name(p), contentUrl: abs(p.video), thumbnailUrl: abs(p.poster || p.cover), uploadDate: p.videoDate || VIDEO_DATE, description: p.desc } } : {}),
 });
 const graph = {
   "@context": "https://schema.org",
   "@graph": [
     { "@type": "WebSite", "@id": SITE + "/#site", url: SITE + "/", name: "MCS Studio", inLanguage: "fr-FR", publisher: { "@id": orgId } },
-    { "@type": "ProfilePage", "@id": SITE + "/#profile", url: SITE + "/", name: PERSON.name + " — " + PERSON.job + ", Paris", description: PERSON.tagline, mainEntity: { "@id": personId }, isPartOf: { "@id": SITE + "/#site" }, dateModified: TODAY },
+    { "@type": "ProfilePage", "@id": SITE + "/#profile", url: SITE + "/", name: PERSON.name + " — " + PERSON.job + ", Paris", description: PERSON.tagline, mainEntity: { "@id": personId }, isPartOf: { "@id": SITE + "/#site" }, dateModified: NOW },
     {
       "@type": "Person", "@id": personId, name: PERSON.name, alternateName: PERSON.alias, jobTitle: PERSON.job, description: PERSON.tagline,
       hasOccupation: [
@@ -106,7 +110,7 @@ const graph = {
       knowsLanguage: ["fr", "pt", "en"],
       url: SITE + "/", email: "mailto:" + PERSON.email,
       address: { "@type": "PostalAddress", addressLocality: "Paris", addressCountry: "FR" },
-      worksFor: { "@id": orgId }, knowsAbout: ["Agents IA", "MCP (Model Context Protocol)", "Automatisation métier", "AI Product Development", "Évaluation de modèles de langage", "Développement avec Claude Code", "SaaS", "GEO (Generative Engine Optimization)", "Comptabilité", "Design d’interface", "Fashion Tech"].concat(skills),
+      worksFor: { "@id": orgId }, knowsAbout: ["IA générative", "LLM", "Agents IA", "MCP (Model Context Protocol)", "Automatisation métier", "AI Product Development", "Évaluation de modèles de langage", "Développement avec Claude Code", "SaaS", "GEO (Generative Engine Optimization)", "Comptabilité", "Product design", "Design d’interface"].concat(skills),
       sameAs: [PERSON.github, PERSON.instagram, PERSON.linkedin, PERSON.malt, PERSON.producthunt].filter(Boolean),
     },
     {
@@ -222,7 +226,7 @@ footer{margin-top:64px;border-top:1px solid var(--line);padding-top:20px;font-si
 </head>
 <body>
 <main>
-<nav><a href="../#${p.side}">← MCS Studio · ${isTech ? "Tech-IA" : "Design"}</a><a href="../#projet/${p.id}">Version interactive</a></nav>
+<nav><a href="../${isTech ? "developpeur-ia-freelance-paris" : "#design"}">← ${isTech ? esc(PERSON.name) + ", développeur IA à Paris" : "MCS Studio · Design"}</a><a href="../#projet/${p.id}">Version interactive</a></nav>
 <article>
 <p class="k">${esc(p.type)}${p.year ? " · " + p.year : ""}</p>
 <h1>${esc(p.title)}<small>${esc(p.sub)}</small></h1>
@@ -261,12 +265,12 @@ ${gallery}
 {
   const title = "Développeur IA freelance à Paris : agents, MCP, SaaS | " + PERSON.name;
   const desc = `${PERSON.name}, développeur IA freelance à Paris. Agents IA, serveurs MCP, SaaS métier et automatisation, avec projets et code à l’appui. 600 € par jour.`;
-  const pick = ["Quels agents IA a-t-il développés ?", "A-t-il déjà développé un serveur MCP ?", "Sait-il automatiser un processus métier ou comptable ?", "Comment évalue-t-il la qualité d’une IA en production ?", "Est-il disponible en freelance ou pour un poste ?"];
+  const pick = ["Quels agents IA a-t-il développés ?", "A-t-il déjà développé un serveur MCP ?", "Sait-il automatiser un processus métier ou comptable ?", "Comment évalue-t-il la qualité d’une IA en production ?", "Quel est son parcours ?", "Fait-il aussi du product design ?", "Est-il disponible en freelance ou pour un poste ?"];
   const faq = FAQ.filter(([q]) => pick.includes(q));
   const ld = { "@context": "https://schema.org", "@graph": [
     Object.assign({}, graph["@graph"].find((n) => n["@type"] === "Person")),
     graph["@graph"].find((n) => n["@type"] === "Service"),
-    { "@type": "WebPage", "@id": LANDING, url: LANDING, name: title, description: desc, inLanguage: "fr-FR", about: { "@id": personId }, dateModified: TODAY },
+    { "@type": "WebPage", "@id": LANDING, url: LANDING, name: title, description: desc, inLanguage: "fr-FR", about: { "@id": personId }, dateModified: NOW },
     { "@type": "FAQPage", "@id": LANDING + "#faq", mainEntity: faq.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) },
   ] };
   const main = tech.filter((p) => p.group === "main");
@@ -315,6 +319,20 @@ footer{margin-top:80px;border-top:1px solid var(--line);padding-top:20px;font-si
 <p><a class="cta" href="mailto:${PERSON.email}">Écrire à ${PERSON.email}</a><a class="cta b" href="${PERSON.malt}" rel="noopener">Voir le profil Malt</a></p>
 <h2>Ce que je peux construire</h2>
 <ul class="rows">${D.proofs.map((r) => `<li><b>${esc(r.need)}</b><span>${esc(r.how)} <a href="${esc(proofHref(r))}">${esc(proofName(r))}</a></span></li>`).join("")}</ul>
+<h2>Les postes et missions que je vise</h2>
+<ul class="rows">
+<li><b>AI Product Builder, Product Engineer IA</b><span>Du besoin au produit utilisable : cadrage, interface, code, mise en ligne, mesure. Voir <a href="projets/skillbar">SkillBar</a> et <a href="projets/alpine">Alpine</a>.</span></li>
+<li><b>Développeur IA générative, AI Engineer</b><span>LLM intégrés par API (Claude, Gemini), systèmes multi-agents, serveur MCP, prompts, évaluation, coût et latence. Voir <a href="projets/phantom">Phantom</a> et <a href="projets/skillbar">SkillBar</a>.</span></li>
+<li><b>Forward Deployed Engineer, consultant IA en ESN</b><span>Comprendre un métier sur place et livrer l’outil qui va avec. Je connais la finance, l’assurance et l’hôpital de l’intérieur. Voir <a href="projets/saniform">SaniForm</a>.</span></li>
+</ul>
+<h2>Compétences techniques</h2>
+<ul class="rows">
+<li><b>IA générative</b><span>API Claude, Gemini, OpenAI, Google ADK, MCP, agents, prompt engineering, évaluation de LLM, Claude Code</span></li>
+<li><b>Back-end et données</b><span>Python, FastAPI, Node, Express, API REST, SQL (PostgreSQL, SQLite), Supabase, OAuth, Stripe</span></li>
+<li><b>Front-end et mobile</b><span>TypeScript, React, Next.js, React Native, Expo</span></li>
+<li><b>Mise en production</b><span>Docker, GitHub Actions (CI/CD), Vercel, Google Cloud Run, Playwright</span></li>
+<li><b>Product design</b><span>Parcours, interface, identité visuelle, prototypage</span></li>
+</ul>
 <h2>Projets à regarder</h2>
 <div class="pj">${main.map((p) => `<article><a href="projets/${p.id}"><img loading="lazy" src="${p.cover}" alt="${esc("Capture de " + name(p))}" width="1600" height="1000" /></a><h3><a href="projets/${p.id}">${esc(p.title)}</a></h3><p>${esc(p.desc)}</p></article>`).join("")}</div>
 <h2>Conditions</h2>

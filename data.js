@@ -208,7 +208,7 @@ window.MCS = {
         ["Le tableau de bord", "Une vue de pilotage par établissement : élèves, chiffre d’affaires, taux de recouvrement, alertes d’échéances et de retards de paiement."],
         ["Le suivi des élèves", "Saisie des présences et des heures de stage, synthèse d’assiduité par élève, notes et bulletins, attestations."],
         ["La facturation", "Factures, avoirs et règlements avec financements multiples (élève, région, employeur), relances et exports comptables."],
-        ["La fiabilité", "Droits par établissement, double authentification, limitation de débit, 28 vecteurs d’attaque passés en revue et 49 tests automatisés."]
+        ["La fiabilité", "Droits par établissement, double authentification, limitation de débit, revue de sécurité et suite de tests automatisés."]
       ],
       deliverables: ["Application multi-établissements", "Tableau de bord", "Facturation", "Site de présentation"],
       stack: ["React", "TypeScript", "Node", "Express", "Drizzle", "SQLite", "Docker"],

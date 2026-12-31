@@ -107,7 +107,7 @@ const graph = {
         { "@type": "Occupation", name: "Développeur IA", occupationLocation: { "@type": "City", name: "Paris" } },
         { "@type": "Occupation", name: "Creative Technologist", occupationLocation: { "@type": "City", name: "Paris" } },
       ],
-      knowsLanguage: ["fr", "pt", "en"],
+      knowsLanguage: ["fr", "en"],
       url: SITE + "/", email: "mailto:" + PERSON.email,
       address: { "@type": "PostalAddress", addressLocality: "Paris", addressCountry: "FR" },
       worksFor: { "@id": orgId }, knowsAbout: ["IA générative", "LLM", "Agents IA", "MCP (Model Context Protocol)", "Automatisation métier", "AI Product Development", "Évaluation de modèles de langage", "Développement avec Claude Code", "SaaS", "GEO (Generative Engine Optimization)", "Comptabilité", "Product design", "Design d’interface"].concat(skills),

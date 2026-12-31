@@ -229,8 +229,8 @@ window.MCS = {
       ],
       deliverables: ["App iPhone publiée", "Cartes 3D", "Calcul d’itinéraire", "Achats intégrés"],
       stack: ["React Native", "Expo", "TypeScript", "MapLibre", "RevenueCat", "PostHog"],
-      cover: "img/tech/alpine-1.webp", mobile: "img/tech/alpine-m.webp",
-      gallery: ["img/tech/alpine-1.webp", "img/tech/alpine-m.webp", "img/tech/alpine-suivi-m.webp", "videos/vertical/alpine-vertical.mp4"]
+      cover: "img/tech/alpine-cover.webp",
+      gallery: ["img/tech/alpine-cover.webp", "img/tech/alpine-carte-m.webp", "img/tech/alpine-route-m.webp", "img/tech/alpine-neige-m.webp", "img/tech/alpine-journee-m.webp", "img/tech/alpine-stations-m.webp", "videos/vertical/alpine-vertical.mp4"]
     },
     {
       id: "hextrace", side: "tech", group: "ia", title: "HexTrace", sub: "Carte des cyberattaques 2026", year: "2026", repo: "https://github.com/0Papitchu/HEXTRACE",

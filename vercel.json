@@ -2,8 +2,24 @@
   "cleanUrls": true,
   "redirects": [
     {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "mcs-studio-26.vercel.app"
+        }
+      ],
+      "destination": "https://www.mc-design-studio.com/",
+      "permanent": true
+    },
+    {
       "source": "/:path*",
-      "has": [{ "type": "host", "value": "mcs-studio-26.vercel.app" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "mcs-studio-26.vercel.app"
+        }
+      ],
       "destination": "https://www.mc-design-studio.com/:path*",
       "permanent": true
     }

@@ -323,7 +323,7 @@ footer{margin-top:80px;border-top:1px solid var(--line);padding-top:20px;font-si
 <li><b>Expérience</b><span>2 à 5 ans</span></li>
 <li><b>Lieu</b><span>Paris, hybride ou à distance</span></li>
 <li><b>Format</b><span>Mission freelance ou poste</span></li>
-<li><b>Langues</b><span>Français, portugais, anglais professionnel</span></li>
+<li><b>Langues</b><span>Français, anglais professionnel</span></li>
 </ul>
 <h2>Questions</h2>
 <div class="qa">${faq.map(([q, a]) => `<h3>${esc(q)}</h3><p>${esc(a)}</p>`).join("")}</div>
